@@ -11,7 +11,7 @@ A Reclaiming Sunstrider Isle|QID|8325|M|61.03,45.15|Z|467; Sunstrider Isle|N|Fro
 C Reclaiming Sunstrider Isle|QID|8325|M|59.77,54.64|Z|467; Sunstrider Isle|N|Slay Mana Wyrms|R|BloodElf|
 T Reclaiming Sunstrider Isle|QID|8325|M|61.03,45.12|Z|467; Sunstrider Isle|N|To Magistrix Erona.|R|BloodElf|
 A Unfortunate Measures|QID|8326|PRE|8325|M|61.03,45.12|Z|467; Sunstrider Isle|N|From Magistrix Erona.|R|BloodElf|
-C Unfortunate Measures|QID|8326|M|67.15,36.49|Z|467; Sunstrider Isle|N|Slay and loot Lynx for collars.|R|BloodElf|NC|
+C Unfortunate Measures|QID|8326|M|67.15,36.49|Z|467; Sunstrider Isle|N|Slay and loot Springpaw Lynx & cubs for collars.|R|BloodElf|
 T Unfortunate Measures|QID|8326|M|61.04,45.11|Z|467; Sunstrider Isle|N|To Magistrix Erona.|R|BloodElf|
 A Report to Lanthan Perilon|QID|8327|PRE|8326|M|61.04,45.11|Z|467; Sunstrider Isle|N|From Magistrix Erona.|R|BloodElf|
 A The Shrine of Dath'Remar|QID|37442|PRE|8326|M|63.96,42.82|Z|467; The Sunspire|N|From Well Watcher Solanian.|R|BloodElf|
