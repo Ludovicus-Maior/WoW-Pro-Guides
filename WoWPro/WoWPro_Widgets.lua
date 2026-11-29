@@ -274,10 +274,8 @@ function WoWPro:CreateLootIcon(parent, id, iconIndex, positionParent)
     iconIndex = iconIndex or 1
     local lootFrame = _G.CreateFrame("Button", "WoWPro_looticon"..id.."_"..iconIndex, parent)
     lootFrame:SetFrameStrata("MEDIUM")
-    lootFrame:SetHeight(24)
-    lootFrame:SetWidth(24)
-    -- Position based on iconIndex: 0 pixels for first, -26 for second, -52 for third, etc.
-    local xOffset = -(iconIndex - 1) * 26
+    lootFrame:SetSize(16, 16)
+    local xOffset = -(iconIndex - 1) * 18
     lootFrame:SetPoint("TOPRIGHT", positionParent, "TOPRIGHT", xOffset, -WoWPro.Layout.RowPaddingTop)
     lootFrame.ID = nil
     lootFrame:SetScript("OnEnter", function(this)
@@ -299,8 +297,6 @@ function WoWPro:CreateLootIcon(parent, id, iconIndex, positionParent)
 
     local lootIcon = lootFrame:CreateTexture(nil, "ARTWORK")
     lootFrame.lootIcon = lootIcon
-    lootIcon:SetWidth(24)
-    lootIcon:SetHeight(24)
     lootIcon:SetTexture("Interface\\Icons\\Ability_Marksmanship")
     lootIcon:SetAllPoints(lootFrame)
 
