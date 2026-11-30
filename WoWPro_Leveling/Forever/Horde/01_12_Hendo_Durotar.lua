@@ -16,14 +16,16 @@ C Wayward Weapons|QID|97279|M|45.70,59.87|Z|1411; Durotar|L|277653 6|N|They are 
 C Cutting Teeth|QID|788|M|44.23,66.39|Z|1411; Durotar|N|Kill Mottled boars.\n[color=FF0000]NOTE: [/color]They're all over the area.|S|
 C Vile Familiars|QID|1485|M|45.17,57.12|Z|1411; Durotar|L|6487 6|ITEM|6487|N|the Vile Familiars in front of the cave.\n[color=FF0000]NOTE: [/color]Don't worry about their level. They don't hit very hard if you're using your Demon Skin buff.|
 C Cutting Teeth|QID|788|M|44.23,66.39|Z|1411; Durotar|N|Kill Mottled boars.\n[color=FF0000]NOTE: [/color]They're all over the area.|US|
+C Wayward Weapons|QID|97279|M|41.40,59.25|Z|1411; Durotar|L|277653 6|N|Finish collecting them.|US|
+r Sell junk/reload|ACTIVE|788|M|42.59,67.34|Z|1411; Durotar|N|At Duokna to pay for your upcoming training.\n[color=FF0000]NOTE: [/color]Don't go to the vendors inside the Den, just in case you accidentally pay for any repairs; you'll need the extra money.\n\nManually check this step off to continue.|
+T Cutting Teeth|QID|788|M|42.06,68.33|Z|1411; Durotar|N|To Gornek.|
+A Sting of the Scorpid|QID|789|PRE|788|M|42.06,68.33|Z|1411; Durotar|N|From Gornek.|
+T Wayward Weapons|QID|97279|M|40.60,68.00|Z|1411; Durotar|N|To Kzan Thornslash, located a little further inside the Den near the vendors.|
 T Vile Familiars|QID|1485|M|42.59,69.00|Z|1411; Durotar|N|To Ruzan.|
 A Vile Familiars|QID|1499|PRE|1485|M|42.59,69.00|Z|1411; Durotar|N|From Ruzan.|R|Orc,Troll|C|Warlock|
 T Vile Familiars|QID|1499|M|42.85,69.15|Z|1411; Durotar|N|To Zureetha Fargaze.|
 A Burning Blade Medallion|QID|794|PRE|1499|M|42.85,69.15|Z|1411; Durotar|N|From Zureetha Fargaze.|C|Warlock|
-r Sell junk/reload|ACTIVE|788|M|42.59,67.34|Z|1411; Durotar|N|At Duokna to pay for your upcoming training.\n[color=FF0000]NOTE: [/color]Don't go to the vendors inside the Den, just in case you accidentally pay for any repairs; you'll need the extra money.\n\nManually check this step off to continue.|
-T Cutting Teeth|QID|788|M|42.06,68.33|Z|1411; Durotar|N|To Gornek.|
-A Sting of the Scorpid|QID|789|PRE|788|M|42.06,68.33|Z|1411; Durotar|N|From Gornek.|
-C Sting of the Scorpid|QID|789|M|41.61,63.61|Z|1411; Durotar|L|4862 10|ITEM|4862|N|Scorpid Workers.|S|
+C Sting of the Scorpid|QID|789|M|41.61,63.61|Z|1411; Durotar|ITEM|4862|N|Scorpid Workers.|S|
 
 ; --- First class quests
 A Simple Parchment|QID|2383|PRE|788|M|42.06,68.33|Z|1411; Durotar|N|From Gornek.|R|Orc|C|Warrior|
@@ -52,22 +54,19 @@ T Tainted Parchment|QID|3090|M|40.65,68.51|Z|1411; Durotar|N|To Nartok at the ve
 T Tainted Tablet|QID|98575|M|40.65,68.51|Z|1411; Durotar|N|To Nartok at the very back of the Den.|
 = Level 2 Training|AVAILABLE|4402|PRE|2383^3065^3082^3083^3084^3085^3086^3087^3088^3089^3090^98575|M|PLAYER|CC|N|Do your level 2 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|2|
 ; ---
+A Vile Familiars|QID|792|M|42.85,69.15|Z|1411; Durotar|N|From Zureetha Fargaze.|C|-Warlock| ; ** Warlocks should've already done this one - Hendo72
 A Galgar's Cactus Apple Surprise|QID|4402|PRE|788|M|42.73,67.24|Z|1411; Durotar|N|From Galgar.|
 C Galgar's Cactus Apple Surprise|QID|4402|M|43.30,64.23|Z|1411; Durotar|L|11583 10|N|Collect them from random cactuses around the area.|S|
-A Vile Familiars|QID|792|M|42.85,69.15|Z|1411; Durotar|N|From Zureetha Fargaze.|C|-Warlock| ; ** Warlocks should've already done this one - Hendo72
 A Sarkoth|QID|790|M|40.59,62.59|Z|1411; Durotar|N|From Hana'zua laying on the ground at the base of the big tree.|
 C Sarkoth|QID|790|M|40.66,65.73|Z|1411; Durotar|L|4905|ITEM|4905|N|Sarkoth.\n[color=FF0000]NOTE: [/color]He's a level 4 scorpid.|T|Sarkoth|
 T Sarkoth|QID|790|M|40.59,62.59|Z|1411; Durotar|N|To Hana'zua.|
 A Sarkoth|QID|804|PRE|790|M|40.59,62.59|Z|1411; Durotar|N|From Hana'zua.|
-C Sting of the Scorpid|QID|789|M|41.61,66.18|Z|1411; Durotar|L|4862 10|ITEM|4862|N|Scorpid Workers.\n[color=FF0000]NOTE: [/color]Unless this area is busy, finishing up here is best.|US|
+C Sting of the Scorpid|QID|789|M|41.61,63.61|Z|1411; Durotar|ITEM|4862|N|Scorpid Workers.|US|
 C Galgar's Cactus Apple Surprise|QID|4402|M|41.61,66.18|Z|1411; Durotar|L|11583 10|N|Collect them from random cactuses around the area.|US|
-C Wayward Weapons|QID|97279|M|41.40,59.25|Z|1411; Durotar|L|277653 6|N|Finish collecting them.|US|
-L Level 4|ACTIVE|4402|M|41.51,63.08|Z|1411; Durotar|N|Grind until your halfway to level 4.\n[color=FF0000]NOTE: [/color]The three quests you're about to turn in will make you level up.|LVL|3;-700|
 T Galgar's Cactus Apple Surprise|QID|4402|M|42.73,67.24|Z|1411; Durotar|N|To Galgar.\n[color=FF0000]NOTE: [/color]If you're in the area above the Den, you can safely drop to the Den's roof below.\nYour reward for this quest is to learn a collection profession for free. You'll still need to buy a tool if so needed.|
 r Sell junk/reload|ACTIVE|789^804|M|42.59,67.34|Z|1411; Durotar|N|At Duokna.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|
 T Sting of the Scorpid|QID|789|M|42.06,68.33|Z|1411; Durotar|N|To Gornek.|
 T Sarkoth|QID|804|M|42.06,68.33|Z|1411; Durotar|N|To Gornek.|
-T Wayward Weapons|QID|97279|M|40.60,68.00|Z|1411; Durotar|N|To Kzan Thornslash, located a little further inside the Den near the vendors.|
 = Level 4 Training|AVAILABLE|5441|M|PLAYER|CC|N|Do your level 4 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|4|
 = Level 4 Demon Training|AVAILABLE|5441|PRE|804|M|PLAYER|CC|N|Pick up your Grimoire of Blood Pact for 1s.\nCome back later if you can't afford it.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|4|SPELL|Blood Pact;6307|C|Warlock|
 A Call of Earth|QID|1516|M|42.41,69.16|Z|1411; Durotar|N|From Canaga Earthcaller.|R|Orc,Troll|C|Shaman|
@@ -85,24 +84,24 @@ A Burning Blade Medallion|QID|794|PRE|792|M|42.85,69.15|Z|1411; Durotar|N|From Z
 ; --- Shaman Earth Totem quest
 T Call of Earth|QID|1516|M|42.41,69.16|Z|1411; Durotar|N|To Canaga Earthcaller.|
 A Call of Earth|QID|1517|PRE|1516|M|42.41,69.16|Z|1411; Durotar|N|From Canaga Earthcaller.|R|Orc,Troll|C|Shaman|
-T Call of Earth|QID|1517|M|43.45,69.54;41.25,73.71;44.12,76.19|CS|Z|1411; Durotar|N|To Minor Manifestation of Earth.\n[color=FF0000]NOTE: [/color]Walk up the hidden path towards to Spirit Rock and drink the Earth Sapta when you get there.|U|6635|
+T Call of Earth|QID|1517|M|43.45,69.54;41.25,73.71;44.12,76.19|CS|Z|1411; Durotar|N|To Minor Manifestation of Earth.\n[color=FF0000]NOTE: [/color]Walk up the hidden path towards Spirit Rock and drink the Earth Sapta when you get there.|U|6635|
 A Call of Earth|QID|1518|PRE|1517|M|44.12,76.19|Z|1411; Durotar|N|From Minor Manifestation of Earth.|R|Orc,Troll|C|Shaman|
 T Call of Earth|QID|1518|M|42.41,69.16|Z|1411; Durotar|N|To Canaga Earthcaller.\n[color=FF0000]NOTE: [/color]You can walk down the side of the mountain instead of retracing your steps.|
 ; ---
-R Burning Blade Coven|ACTIVE|794|QO|1|M|45.35,55.81|Z|1411; Durotar|N|Head back to the cave entrance in the north.|
-C Thazz'ril's Pick|QID|6394|M|43.73,53.79|Z|1411; Durotar|L|16332|N|Pick up the Pick leaning against a spire on the far side of the pool.\n[color=FF0000]NOTE: [/color]When the entrance tunnel opens up at the fork, go though the center passage.|
-C Burning Blade Medallion|QID|794|M|42.70,52.91|Z|1411; Durotar|L|4859|ITEM|4859|N|Yarrog Baneshadow.\n[color=FF0000]NOTE: [/color]Head back out to the fork and go through the tunnel on your left as you come out. Continue past the stream and staying to the right at the next fork, continue to the opening at the end of the tunnel.|T|Yarrog Baneshadow|
+R Burning Blade Coven|ACTIVE|794|M|45.35,55.81|Z|1411; Durotar|N|Head back to the cave entrance in the north.|
+C Thazz'ril's Pick|QID|6394|M|43.73,53.79|Z|1411; Durotar|L|16332|N|Pick up the Pick leaning against a spire on the far side of the pool.\n[color=FF0000]NOTE: [/color]When the entrance tunnel opens up at the fork, go through the center passage.|
+K Yarrog Baneshadow|ACTIVE|794|QO|1|M|42.70,52.91|Z|1411; Durotar|N|Yarrog Baneshadow.\n[color=FF0000]NOTE: [/color]Head back out to the fork and go through the tunnel on your left as you come out. Continue past the stream and stay to the right at the next fork, continue to the opening at the end of the tunnel.|T|Yarrog Baneshadow|
 T Burning Blade Medallion|QID|794|M|42.85,69.15|Z|1411; Durotar|N|To Zureetha Fargaze.\n[color=FF0000]NOTE: [/color]Use your hearth to skip fighting your way out and the walk back.|U|6948|
 A Report to Sen'jin Village|QID|805|PRE|794|M|42.85,69.15|Z|1411; Durotar|N|From Zureetha Fargaze.|
 A The Adventurer|QID|96652|M|42.76,69.20|Z|1411; Durotar|N|From the Lost Journal sitting on the barrel near Zureetha.|
 r Repair/Sell Junk|ACTIVE|6394|M|40.61,67.81|Z|1411; Durotar|N|At one of the vendors inside the Den.|
-N Mage Trainer|ACTIVE|805|N|Mai'ah (Valley of Trials) and Un'Thuwa (Sen'jin Village) are the only Mage trainers in Durotar.\nAfter level 6, Mai'ah will no longer train you. You either have go to Orgrimmar, or return to Sen'jin Village.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Mage|
-L Level 6|ACTIVE|805|Z|1411; Durotar|N|Grind until you're within 5 bubbles of level 6.\n[color=FF0000]NOTE: [/color]You'll want to be level 6 before you leave Sen'jin because you won't be back here for a while, and you'll want to do your level 6 training before leaving.|LVL|5;-680|C|Mage|S|
+N Mage Trainer|ACTIVE|805|N|Mai'ah (Valley of Trials) and Un'Thuwa (Sen'jin Village) are the only Mage trainers in Durotar.\nAfter level 6, Mai'ah will no longer train you. You either have to go to Orgrimmar, or return to Sen'jin Village.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Mage|
+L Level 6|ACTIVE|805|Z|1411; Durotar|N|Grind until you're within 5 bubbles of level 6.\n[color=FF0000]NOTE: [/color]You'll want to be level 6 before you leave Sen'jin because you won't be back here for a while, and you'll want to do your level 6 training before leaving.|LVL|5;-700|C|Mage|S|
 T Thazz'ril's Pick|QID|6394|M|44.62,68.65|Z|1411; Durotar|N|To Foreman Thazz'ril.|
 R Exit Valley of Trials|ACTIVE|805|PRE|6394|M|50.79,68.42|Z|1411; Durotar|TZ|Sen'jin Village|N|Follow the road east out of Valley of Trials.|IZ|Valley of Trials|
 
 A A Peon's Burden|QID|2161|M|52.06,68.31|Z|1411; Durotar|N|From Ukor, at the sign post.|
-L Level 6|ACTIVE|805|N|Grind until you're within 1.5 bubbles of level 6.\n[color=FF0000]NOTE: [/color]You'll want to be level 6 before you leave Sen'jin because you won't be back here for a while, and you'll want to do your level 6 training before leaving.|LVL|5;-225|C|Mage|US|
+L Level 6|ACTIVE|805|N|Grind until you're within 1.5 bubbles of level 6.\n[color=FF0000]NOTE: [/color]You'll want to be level 6 before you leave Sen'jin because you won't be back here for a while, and you'll want to do your level 6 training before leaving.|LVL|5;-210|C|Mage|US|
 R Sen'jin Village|ACTIVE|805|M|54.30,72.84|Z|1411; Durotar|N|Continue east, taking the south road when you get to the road marker.|
 A Thwarting Kolkar Aggression|QID|786|M|54.29,73.23|Z|1411; Durotar|N|From Lar Prowltusk if you happen to pass him on the way to Sen'jin Village.|S|
 T Report to Sen'jin Village|QID|805|M|55.95,74.72|Z|1411; Durotar|N|To Master Gadrin.|
@@ -130,6 +129,7 @@ T The Adventurer|QID|96652|M|52.02,47.31|Z|1411; Durotar|N|To Brakk.|
 A The Great Outdoors|QID|96604|M|52.02,47.31|Z|1411; Durotar|N|From Brakk.|
 C The Great Outdoors|QID|96604|M|52.02,47.31|Z|1411; Durotar|N|Sit by the Basic Campfire for a minute.|T|/target [@player]\n/sit|
 T The Great Outdoors|QID|96604|M|52.02,47.31|Z|1411; Durotar|N|To Brakk.|
+
 A Camping 101: Tailoring|QID|96102|PRE|96604|M|52.02,47.30|Z|1411; Durotar|N|From Brakk.|P|Tailoring;197|SPELL|Tailoring; 3908; Flip|IZ|Durotar|
 A Camping 101: Cooking|QID|96655|PRE|96604|M|52.02,47.30|Z|1411; Durotar|N|From Brakk.|
 A Camping 101: Alchemy|QID|97899|PRE|96604|M|52.02,47.30|Z|1411; Durotar|N|From Brakk.|P|Alchemy;171|SPELL|Alchemy; 2259; Flip|IZ|Durotar|
@@ -149,6 +149,7 @@ A Dark Storms|QID|806|PRE|823|M|52.24,43.15|Z|1411; Durotar|N|From Orgnil Soulsc
 h Razor Hill|ACTIVE|2161|M|51.52,41.65|Z|1411; Durotar|N|At Innkeeper Grosk.|
 T A Peon's Burden|QID|2161|M|51.52,41.65|Z|1411; Durotar|N|To Innkeeper Grosk.|
 
+T Legging It|QID|96821|M|51.98,43.56|Z|1411; Durotar|N|To Gar'Thok in Razor Hill.|
 A Vanquish the Betrayers|QID|784|M|51.95,43.50|Z|1411; Durotar|N|From Gar'Thok.|
 A Encroachment|QID|837|M|51.95,43.50|Z|1411; Durotar|N|From Gar'Thok.|LVL|6|
 
@@ -178,36 +179,33 @@ A The Admiral's Orders|QID|830|M|PLAYER|CC|N|Open the Aged Envelope.|U|4881|O|
 C Vanquish the Betrayers|QID|784|QO|1;2|Z|1411; Durotar|N|Finish killing Kul Tiras Sailors & Marines.|US|
 C Carry Your Weight|QID|791|M|56.36,54.22|Z|1411; Durotar|L|4870 8|ITEM|4870|N|Kul Tiras Marines and Sailors in the area.\n[color=FF0000]NOTE: [/color]There's a chance of looting them with other kills, but the Kul Tiras Marines and Sailors have the highest drop rate.|US|
 C For Honor|QID|96822|M|59.60,58.20|Z|1411; Durotar|L|275713 1;275716 1;275717 1|ITEM|275713|N|Finish looting the Raider's weapons.|US|
-T Legging It|QID|96821|M|55.80,74.00|Z|1411; Durotar|N|To Vel'rin Fang in Sen'jin Village.|
 H Razor Hill|ACTIVE|784|M|51.52,41.65|Z|1411; Durotar|N|Use your hearth to return to Razor Hill.|
 T Vanquish the Betrayers|QID|784|M|51.95,43.50|Z|1411; Durotar|N|To Gar'Thok.|
 A From The Wreckage....|QID|825|PRE|784|M|51.95,43.50|Z|1411; Durotar|N|From Gar'Thok.|
 T The Admiral's Orders|QID|830|M|51.95,43.50|Z|1411; Durotar|N|To Gar'Thok.|
 A The Admiral's Orders|QID|831|PRE|830|M|51.95,43.50|Z|1411; Durotar|N|From Gar'Thok.|
 T Carry Your Weight|QID|791|M|49.88,40.39|Z|1411; Durotar|N|To Furl Scornbrow.|
-= Level 8 Training|ACTIVE|786|M|PLAYER|CC|N|Do your level 8 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|
 C A Solvent Spirit|QID|818|M|60.33,49.85|Z|1411; Durotar|N|Kill and loot Makrura for the Eyes and Crawlers for the Mucus.|S|
 C From The Wreckage....|QID|825|M|62.66,49.44|Z|1411; Durotar|L|4863 3|N|Look for the Gnomish Toolboxes amongst the ship wrecks in the water along Scuttle Coast.|
 C A Solvent Spirit|QID|818|M|60.33,49.85|Z|1411; Durotar|N|Kill Makrura to loot the Eyes and Crawlers to loot the Mucus.|US|
-R Razormane Grounds|ACTIVE|937|QO|1;2|M|51.06,49.06|Z|1411; Durotar|N|Make your south across the road to the Razormane Grounds (southwest of Razor Hill).|
+R Razormane Grounds|ACTIVE|837|QO|1;2|M|51.06,49.06|Z|1411; Durotar|N|Make your way south across the road to the Razormane Grounds (southwest of Razor Hill).|
+C This Fruit Could Bite Back|QID|96825|M|49.10,49.30|Z|1411; Durotar|L|275718 8|ITEM|275718|N|Prickly Pear Fruits from the cactus trees.|S|
 C Encroachment|QID|837|QO|1;2|M|51.03,48.31|Z|1411; Durotar|N|Kill Razormane Quillboars and Scouts in Razormane Grounds.\n[color=FF0000]NOTE: [/color]Loot the Prickly Pear Fruits from the cactus trees around 49.1, 49.3 as you go (This Fruit Could Bite Back).|
 
 R Razormane Grounds|ACTIVE|837|QO|3;4|M|45.58,40.75|Z|1411; Durotar|N|(north side of the road).|
 C Encroachment|QID|837|QO|3;4|M|43.94,40.46|Z|1411; Durotar|N|Kill Razormane Dustunners and Battleguards.\n[color=FF0000]NOTE: [/color]Don't get too close to the village (where the fire is); Captain Flat Tusk (lv 11 elite) may be in there.|
 
-L Level 8|QID|825|M|PLAYER|CC|N|Grind until you're within 3 bubbles of level 8.|LVL|7;-700|C|-Mage|
-L Level 8|QID|825|Z|1411; Durotar|N|Grind until you're within 6 bubbles of level 8.|LVL|7;-1330|C|Mage|
 T From The Wreckage....|QID|825|M|51.95,43.50|Z|1411; Durotar|N|To Gar'Thok.|
 T For Honor|QID|96822|M|54.00,42.60|Z|1411; Durotar|N|To Turroc.|
-T A Solvent Spirit|QID|818|M|55.94,74.39|Z|1411; Durotar|N|To Master Vornal.|C|Mage|
-A A Missing Hand |QID|99048|M|52.2,43.2|Z|1411; Durotar|N|To Orgnil Soulscar.
-A Threat From Below|QID|99049|M|58.60,45.60|Z|1411; Durotar|N|From Heglan Shadeeye.
+A A Missing Hand|QID|99048|M|52.2,43.2|Z|1411; Durotar|N|From Orgnil Soulscar.|
+T A Missing Hand|QID|99048|M|58.60,45.60|Z|1411; Durotar|N|To Heglan Shadeeye.|
+A Threat From Below|QID|99049|M|58.60,45.60|Z|1411; Durotar|N|From Heglan Shadeeye.|
 C Threat From Below|QID|99049|M|58.86,44.38;60.04,42.39;60.12,44.76|CN|Z|1411; Durotar|L|286012 1;286011 1;286010 1|ITEM|286012|N|Orcish Dagger at 58.86,44.38, Banner Scrap at 60.04,42.39, Broken Bone Trident at 60.12,44.76.|
 T Threat From Below|QID|99049|M|52.20,43.20|Z|1411; Durotar|N|To Orgnil Soulscar.|
 A Threat From Below|QID|99051|PRE|99049|M|52.20,43.20|Z|1411; Durotar|N|From Orgnil Soulscar.\n[color=FF8800]TODO: [/color]Real QID; follow-up objectives/turn-in steps not written yet.|
 r Repair/Restock|ACTIVE|786|M|51.90,41.14|Z|1411; Durotar|N|At Wuark.|
 
-K Ukor's Bane|ACTIVE|2161|M|50.60,56.40|Z|1411; Durotar|N|OPTIONAL: Ukor's Bane is a level 8 elite. Get help if you need it.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|T|Ukor's Bane|
+K Ukor's Bane|AVAILABLE|96876|M|50.60,56.40|Z|1411; Durotar|N|OPTIONAL: Ukor's Bane is a level 8 elite. Get help if you need it.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|T|Ukor's Bane|
 A Ukor's Lost Pack|QID|96876|M|50.60,56.40|Z|1411; Durotar|L|275722|ITEM|275722|N|Loot Ukor's Lost Pack from Ukor's Bane to start this quest. It's a 100% drop.\n[color=FF8800]TODO: [/color]This step only works if Ukor's Bane really is at 50.6, 56.4. Earlier notes put her through a mountain path northeast of the Den - send her coords and I'll split the kill into its own step.|O|
 T Ukor's Lost Pack|QID|96876|M|52.00,68.20|Z|1411; Durotar|N|To Ukor. This is the point where the centaur quest takes you past him, just before the destroy Kolkar plans step.|
 
@@ -216,10 +214,9 @@ R Kolkar Crag|ACTIVE|786|QO|1;2;3|M|50.84,79.13|Z|1411; Durotar|N|Make your way 
 C Thwarting Kolkar Aggression|QID|786|QO|1|M|49.82,81.30|Z|1411; Durotar|N|Clear the area and click on the 'Attack Plan: Valley of Trials' to destroy it.\n[color=FF0000]NOTE: [/color]It's on the ground inside the tent in the alcove to your left as you enter Kolkar Crag.|NC|
 C Thwarting Kolkar Aggression|QID|786|QO|2|M|47.66,77.33|Z|1411; Durotar|N|Clear the area and click on the 'Attack Plan: Sen'jin Village' to destroy it.\n[color=FF0000]NOTE: [/color]Further into Kolkar Crag, going right at the fork, to the canopy.|NC|
 C Thwarting Kolkar Aggression|QID|786|QO|3|M|46.22,78.96|Z|1411; Durotar|N|Clear the area and click on the 'Attack Plan: Orgrimmar' to destroy it.\n[color=FF0000]NOTE: [/color]Head back to the fork and go left this time to the canopy.\nThese guards are range attackers and need to be approached accordingly.\n\nUnless you can sneak around the side, there's a chance you may have to take out Warlord Kolkanis (lv 9 rare) to get to it. He'll aggro if either guard runs towards him.|NC|
-A Lost in the Shadows|QID|99123|M|46.20,78.60|Z|1411; Durotar|N|From Pal'juh. This is the escort quest.
-A Lost in the Shadows|QID|99123|M|46.20,78.60|Z|1411; Durotar|N|From Pal'juh. This is the escort quest.
+A Lost in the Shadows|QID|99123|M|46.20,78.60|Z|1411; Durotar|N|From Pal'juh. This is the escort quest.|
 R Sen'jin Village|ACTIVE|786|M|55.18,74.51|Z|1411; Durotar|N|Exit Kolkar Crag and make your way to Sen'jin Village.|
-T Lost in the Shadows|QID|99123|M|56.00,74.60|Z|1411; Durotar|N|To Master Vornal.
+T Lost in the Shadows|QID|99123|M|56.00,74.60|Z|1411; Durotar|N|To Master Vornal.|
 T Thwarting Kolkar Aggression|QID|786|M|54.43,75.00|Z|1411; Durotar|N|To Lar Prowltusk, just outside Sen'jin Village.\n[color=FF0000]NOTE: [/color]He likes to move around quite a bit, making stops at several locations between the fallen tree, the rocks and the tree by the road.|
 C Break a Few Eggs|QID|815|M|64.60,82.55|Z|1411; Durotar|L|4890 3|N|Loot them from the Raptor nests found all around the Echo Isles.|S|
 C Practical Prey|QID|817|M|64.68,80.84|Z|1411; Durotar|L|4892 4|ITEM|4892|N|Durotar Tigers.|S|
@@ -237,11 +234,11 @@ T Zalazane|QID|826|M|55.97,74.73|Z|1411; Durotar|N|To Master Gadrin.|
 r Repair/Restock|ACTIVE|817|M|56.39,73.53|Z|1411; Durotar|N|There are several vendors inside the hut.\nTrayexir can repair you.|
 T Practical Prey|QID|817|M|55.95,73.93|Z|1411; Durotar|N|To Vel'rin Fang.|
 
+T A Solvent Spirit|QID|818|M|55.94,74.39|Z|1411; Durotar|N|To Master Vornal.|
 T Forgotten Loa Idols|QID|97225|M|56.00,74.60|Z|1411; Durotar|N|To Master Vornal.|
 T Bloodtalon Matriarch|QID|97223|M|55.20,75.60|Z|1411; Durotar|N|To Xar'Ti.|
 H Razor Hill|ACTIVE|815|M|52.48,44.42|Z|1411; Durotar|N|Use your hearth, or run if it's still on cooldown.|
 T Break a Few Eggs|QID|815|M|51.11,42.45|Z|1411; Durotar|N|To Cook Torka in Razor Hill.|
-N Centaur quest|ACTIVE|823|N|You accepted the centaur quest from Sen'jin Village on your first pass through.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.
 
 R Tor'kren Farm|AVAILABLE|816|M|43.85,32.29|Z|1411; Durotar|N|Make your way to Tor'kren Farm (north of Razormane Grounds).|
 A Lost But Not Forgotten|QID|816|M|43.10,30.24|Z|1411; Durotar|N|From Misha Tor'kren.|
@@ -253,25 +250,15 @@ C Securing the Lines|QID|835|QO|1;2|M|53.99,27.78|Z|1411; Durotar|N|Kill Dustwin
 
 ; Dull storm orb
 T Securing the Lines|QID|835|M|46.37,22.94|Z|1411; Durotar|N|To Rezlak.\n[color=FF0000]NOTE: [/color]Going to the left is the fastest way out to the road.|
-
-A Stormy Potential
-
-
-L Level 10|ACTIVE|837|M|52.48,44.42|Z|1411; Durotar|N|Grind until you're within 2 bubbles of level 10.|LVL|9;-630|C|-Hunter|S|
 R Razor Hill|ACTIVE|837|M|52.48,44.42|Z|1411; Durotar|N|Follow the main road south to Razor Hill.\n[color=FF0000]NOTE: [/color]If you need to grind, cut through Razorwind Canyon on the west side of the road.|C|-Hunter|
 R Razor Hill|ACTIVE|837|M|52.48,44.42|Z|1411; Durotar|N|Return to Razor Hill.|C|Hunter| ; ** They are headed to Sen'jin next and can grind on the way there - Hendo72
-L Level 10|ACTIVE|837|M|52.48,44.42|Z|1411; Durotar|N|Grind until you're within 2 bubbles of level 10.|LVL|9;-630|C|-Hunter|US|
 T Encroachment|QID|837|M|51.95,43.50|Z|1411; Durotar|N|To Gar'Thok in Razor Hill.|
 C This Fruit Could Bite Back|QID|96825|M|51.20,42.40|Z|1411; Durotar|L|275718 8|ITEM|275718|N|Finish collecting the Prickly Pear Fruits.\n[color=FF8800]TODO: [/color]Do the pears drop for this quest before you accept it at Razor Hill? If not, the pears looted during the quillboar step must be moved or dropped.|US|
 T This Fruit Could Bite Back|QID|96825|M|51.20,42.40|Z|1411; Durotar|N|To Cook Torka.|
 ; ** Hunter lv 10
-L Level 10|PRE|837|AVAILABLE|6069|M|52.48,44.42|Z|1411; Durotar|N|Grind until you're level 10.|LVL|10|R|Orc,Troll|C|Hunter|S|
 R Sen'jin Village|AVAILABLE|6069|M|54.33,72.91|Z|1411; Durotar|N|Head to Sen'jin Village.|R|Orc,Troll|C|Hunter|
-L Level 10|PRE|837|AVAILABLE|6069|M|52.48,44.42|Z|1411; Durotar|N|Grind until you're level 10.|LVL|10|R|Orc,Troll|C|Hunter|US|
 A The Hunter's Path|QID|6069|M|56.2,74.2|Z|1411; Durotar|N|From Kali Remik.|R|Orc,Troll|C|Hunter|
 R Razor Hill|ACTIVE|6069|M|52.48,44.42|Z|1411; Durotar|N|Return to Razor Hill.|LVL|10|R|Orc,Troll|C|Hunter|
-= Level 10 Training|AVAILABLE|840|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|-Mage|
-= Level 10 Training|AVAILABLE|840|M|PLAYER|CC|N|There's no need to run to Sen'jin at this time because you're headed to Orgrimmar shortly and you can do your training there.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Mage|
 ; --- Level 10 Class Quests
 ; --- Hunter (Only quest chain that is done in Razor Hill)
 T The Hunter's Path|QID|6069|M|51.85,43.49|Z|1411; Durotar|N|To Thotar.|
@@ -285,7 +272,7 @@ A Taming the Beast|QID|6082|PRE|6083|M|51.85,43.49|Z|1411; Durotar|N|From Thotar
 C Taming the Beast|QID|6082|M|49.41,38.05|Z|1411; Durotar|N|Use the taming rod to tame an Armored Scorpid.|U|15920|
 T Taming the Beast|QID|6082|M|51.85,43.49|Z|1411; Durotar|N|To Thotar.|
 A Training the Beast|QID|6081|PRE|6082|M|51.85,43.49|Z|1411; Durotar|N|From Thotar.|R|Orc,Troll|C|Hunter|
-N Tame a Pet|QID|831|Z|1411; Durotar|N|You can tame your first pet now, but you won't be able to feed it until you go to Orgrimmar.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|R|Orc,Troll|C|Hunter|
+N Tame a Pet|Z|1411; Durotar|N|You can tame your first pet now, but you won't be able to feed it until you go to Orgrimmar.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|R|Orc,Troll|C|Hunter|
 ; --- Rogue
 A Therzok|QID|1859|LEAD|1963|M|51.98,43.69|Z|1411; Durotar|N|From Kaplak.|R|Orc,Troll|C|Rogue|
 ; --- Warlock
@@ -315,8 +302,8 @@ r Housekeeping|ACTIVE|5726&840|N|While in Orgrimmar, take a minute to visit the 
 = Alchemy|ACTIVE|840|M|55.80,32.91|Z|1454; Orgrimmar|N|Whuut, Journeyman Alchemist, The Drag.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|SPELL|Alchemy;2259|IZ|1454; Orgrimmar|RANK|3|
 = Herbalism|ACTIVE|840|M|55.61,39.46|Z|1454; Orgrimmar|N|Jandi, Herbalism Trainer, The Drag - 2nd level.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|SPELL|Herb Gathering;2366|IZ|1454; Orgrimmar|
 = Mining|ACTIVE|840|M|73.12,26.08|Z|1454; Orgrimmar|N|Makaru, Mining Trainer, Valley of Honor.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|SPELL|Mining;2575|IZ|1454; Orgrimmar|
-= Engineering|ACTIVE|840|M|75.95,24.18|Z|1454; Orgrimmar|N|Thund, Journey Engineer, Valley of Honor.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|SPELL|Engineering;4036|IZ|1454; Orgrimmar|RANK|3|
-= Blacksmithing|ACTIVE|840|M|80.76,23.70|Z|1454; Orgrimmar|N|Ug'thok, Journey Blacksmith, Valley of Honor.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|SPELL|Blacksmithing;2018|IZ|1454; Orgrimmar|RANK|3|
+= Engineering|ACTIVE|840|M|75.95,24.18|Z|1454; Orgrimmar|N|Thund, Journeyman Engineer, Valley of Honor.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|SPELL|Engineering;4036|IZ|1454; Orgrimmar|RANK|3|
+= Blacksmithing|ACTIVE|840|M|80.76,23.70|Z|1454; Orgrimmar|N|Ug'thok, Journeyman Blacksmith, Valley of Honor.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|SPELL|Blacksmithing;2018|IZ|1454; Orgrimmar|RANK|3|
 = Fishing|ACTIVE|840|M|69.81,29.20|Z|1454; Orgrimmar|N|Lumak, Fishing Trainer, Valley of Honor.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|SPELL|Fishing;7620|IZ|1454; Orgrimmar|
 = Weapon Masters|ACTIVE|840|M|81.70,19.53|Z|1454; Orgrimmar|N|Sayoc teaches bows, daggers, fist weapons, one & two-handed axes, and thrown weapons.\nHanashi teaches bows, one & two-handed axes, staves, and thrown weapons (both are inside Arms of Legend in Valley of Honor).\n[color=FF0000]NOTE: [/color]Skip this step if you wish or manually check it off to continue.|IZ|1454; Orgrimmar|RANK|2|
 = Weapon Masters|ACTIVE|840|M|57,32|Z|1458; Undercity|N|Archibald (in the War Quarter, Undercity) teaches crossbows, daggers, one & two handed swords and polearms.\n[color=FF0000]NOTE: [/color]Skip this step if you wish or manually check it off to continue.|IZ|1454; Orgrimmar|RANK|2|
@@ -341,13 +328,13 @@ R Exit Orgrimmar|ACTIVE|5726&816|AVAILABLE|812|M|11.56,67.02|Z|1454; Orgrimmar|N
 R Exit Orgrimmar|ACTIVE|5726&813|M|52.42,84.43|Z|1454; Orgrimmar|N|Exit Orgrimmar through the south gate.|IZ|1454; Orgrimmar|
 C Finding the Antidote|QID|813|ACTIVE|812|M|41.49,19.39|Z|1411; Durotar|N|Head back to the area around Rhinag and kill Venomtail Scorpids for their Venomtail Scorpid Sacs.|
 R Orgrimmar|ACTIVE|813|M|49.23,94.98|Z|1454; Orgrimmar|N|Head back to Orgrimmar.|
-R Cleft of Shadow|ACTIVE|813|M|47.24,53.58;51.75,57.85;56.03,41.16;59.91,49.37;51.26,46.39|CC|Z|Orgrimmar|
+R Cleft of Shadow|ACTIVE|813|M|47.24,53.58;51.75,57.85;56.03,41.16;59.91,49.37;51.26,46.39|CC|Z|1454; Orgrimmar|
 T Finding the Antidote|QID|813|ACTIVE|812|M|47.24,53.58|Z|1454; Orgrimmar|L|4904|N|Go back to Khorgan and turn in the quest for the Venomtail Antidote.\n[color=FF0000]NOTE: [/color]If you lose the Antidote, this quest is repeatable.|
 R Exit Orgrimmar|ACTIVE|5726&812|M|56.73,41.96;49.44,60.35;52.42,84.43|CC|Z|1454; Orgrimmar|N|Exit Orgrimmar through the south gate.|IZ|1454; Orgrimmar|
 A Need for a Cure|QID|812|M|41.54,18.60|Z|1411; Durotar|N|From Rhinag.|RANK|3|FAIL|
 T Need for a Cure|QID|812|M|41.54,18.60|Z|1411; Durotar|N|To Rhinag.|
 R Southfury River|ACTIVE|816|PRE|812|M|37.22,20.26|Z|1411; Durotar|N|Head west to the Southfury River.|
-C Lost But Not Forgotten|QID|816|M|38.54,71.82|Z|1411; Durotar|L|4891|ITEM|4891|N|Dreadmaw Crocolisks.\n[color=FF0000]NOTE: [/color]Depending on your luck, this quest may become a bit of a grind to complete.|T|Dreadmaw Crocolisk|
+C Lost But Not Forgotten|QID|816|M|38.54,21.82|Z|1411; Durotar|L|4891|ITEM|4891|N|Dreadmaw Crocolisks.\n[color=FF0000]NOTE: [/color]Depending on your luck, this quest may become a bit of a grind to complete.|T|Dreadmaw Crocolisk|
 T Conscript of the Horde|QID|840|M|62.27,19.37|Z|1413; The Barrens|N|To Kargal Battlescar at Far Watch Post, Barrens.\n[color=FF0000]NOTE: [/color]He's just on the other side of the Southfury Bridge.|
 A Crossroads Conscription|QID|842|PRE|840|M|62.27,19.37|Z|1413; The Barrens|N|From Kargal Battlescar.|
 ; --- Shaman/Warrior Class quests cont.
@@ -363,7 +350,7 @@ R Thunder Ridge|ACTIVE|806^1498|M|39.18,32.29|Z|1411; Durotar|N|Run to the entra
 C Path of Defense|QID|1498|Z|1411; Durotar|L|6486|ITEM|6486|N|While you're in Thunder Ridge get the scales from the Thunder Lizards.|S|
 R Dark Storms|ACTIVE|806|M|41.46,25.26|CC|Z|1411; Durotar|N|The path to Fizzle Darkstorm's camp is here.\n[color=FF0000]NOTE: [/color]If you wish to save some fighting, you can walk along the top ledge and drop down when you get there.|
 C Hidden Enemies|QID|5726|M|41.73,25.99|Z|1411; Durotar|L|14544|ITEM|14544|N|Burning Blade Apprentices and Fanatics in Thunder Ridge (or Skull Rock).|IZ|Thunder Ridge^Skull Rock|S|
-C Dark Storms|QID|806|M|42.12,26.62|Z|1411; Durotar|L|4869|ITEM|4869|N|Fizzle Darkstorm (Lv 12).\n[color=FF0000]NOTE: [/color]He pathes between the campfire and the alcove to the east.\Take out the guard circling the perimeter and when Fizzle moves away from the fire, pull the one beside the fire. Depending on how close you need to get, you may need to take out the mobs under the canopies.\nOnce you've cleared what you need to, pull Fizzle when he walks back to the fire.|
+C Dark Storms|QID|806|M|42.12,26.62|Z|1411; Durotar|L|4869|ITEM|4869|N|Fizzle Darkstorm (Lv 12).\n[color=FF0000]NOTE: [/color]He paths between the campfire and the alcove to the east.\nTake out the guard circling the perimeter and when Fizzle moves away from the fire, pull the one beside the fire. Depending on how close you need to get, you may need to take out the mobs under the canopies.\nOnce you've cleared what you need to, pull Fizzle when he walks back to the fire.|
 C Path of Defense|QID|1498|Z|1411; Durotar|L|6486|ITEM|6486|N|Finish collecting the scales from the Thunder Lizards.|US|
 R Exit Thunder Ridge|ACTIVE|806^1498|M|39.18,32.29|Z|1411; Durotar|N|Run back to the entrance of Thunder Ridge.|IZ|Thunder Ridge|
 T Lost But Not Forgotten|QID|816|M|43.11,30.22|Z|1411; Durotar|N|To Misha Tor'kren.|
@@ -376,20 +363,19 @@ T Speak with Un'thuwa|QID|1883|M|56.31,75.11|Z|1411; Durotar|N|To Un'Thuwa in Se
 A Ju-Ju Heaps|QID|1884|PRE|1883|M|56.31,75.11|Z|1411; Durotar|N|From Un'Thuwa.|R|Troll|C|Mage|
 C Ju-Ju Heaps|QID|1884|M|67.37,82.50;68.45,82.32;68.54,84.18;67.78,83.37;68.42,83.31|CN|Z|1411; Durotar|N|Click on the Ju-Ju Heaps located inside the 4 huts on the southeast side of the largest island in Echo Isles.\n[color=FF0000]NOTE: [/color]There are 2 of them inside the big hut if you need it.|NC|
 T Ju-Ju Heaps|QID|1884|M|56.31,75.11|Z|1411; Durotar|N|To Un'Thuwa.|
-H Razor Hill|ACTIVE|835|Z|1411; Durotar|N|Hearth back to Razor Hill.\n[color=FF0000]NOTE: [/color]If your hearth is on CD, run back.|R|Troll|C|Mage|
+H Razor Hill|ACTIVE|828|Z|1411; Durotar|N|Hearth back to Razor Hill.\n[color=FF0000]NOTE: [/color]If your hearth is on CD, run back.|R|Troll|C|Mage|
 ; ---
-R Drygulch Ravine|ACTIVE|835|M|54.26,39.79;53.51,28.68;53.76,27.72|CC|Z|1411; Durotar|N|Head to Drygulch Ravine.\n[color=FF0000]NOTE: [/color]You can go the long way around through Razorwind Canyon, or take the shortcut this way.|
+R Drygulch Ravine|ACTIVE|828|M|54.26,39.79;53.51,28.68;53.76,27.72|CC|Z|1411; Durotar|N|Head to Drygulch Ravine.\n[color=FF0000]NOTE: [/color]You can go the long way around through Razorwind Canyon, or take the shortcut this way.|
 
-R Razorwind Canyon|ACTIVE|835|M|53.71,27.77;51.74,27.41|CC|Z|1411; Durotar|N|Head back to Razor Hill.\n[color=FF0000]NOTE: [/color]There's a tunnel leading out to Razorwind Canyon if you go back to where you came in (this was the other way in).|
+R Razorwind Canyon|ACTIVE|828|M|53.71,27.77;51.74,27.41|CC|Z|1411; Durotar|N|Head back to Razor Hill.\n[color=FF0000]NOTE: [/color]There's a tunnel leading out to Razorwind Canyon if you go back to where you came in (this was the other way in).|
 
 T Margoz|QID|828|M|56.42,20.04|CC|Z|1411; Durotar|N|To Margoz at his camp on the other side of Razorwind Canyon (east).|
 A Skull Rock|QID|827|PRE|828|M|56.42,20.04|Z|1411; Durotar|N|From Margoz.|
 C Skull Rock|QID|827|M|55.07,9.94|Z|1411; Durotar|L|4871 6|ITEM|4871|N|Burning Blade mobs inside the cave.\n[color=FF0000]NOTE: [/color]Avoid going too deep into the cave if you don't have to.|
 A Burning Shadows|QID|832|Z|1411; Durotar|N|From the Eye of Burning Shadow.|U|4903|O|
-C Hidden Enemies|QID|5726|M|41.73,25.99|Z|1411; Durotar|L|14544|ITEM|14544|N|Burning Blade Apprentices and Fanatics in Skull Rock (or Thunder Ridge).\n[color=FF0000]NOTE: [/color]Avoid going too deep into the cave if you don't have to.|US|
+C Hidden Enemies|QID|5726|M|55.07,9.94|Z|1411; Durotar|L|14544|ITEM|14544|N|Burning Blade Apprentices and Fanatics in Skull Rock (or Thunder Ridge).\n[color=FF0000]NOTE: [/color]Avoid going too deep into the cave if you don't have to.|US|
 T Skull Rock|QID|827|M|56.42,20.04|Z|1411; Durotar|N|To Margoz.|
 A Neeru Fireblade|QID|829|PRE|827|M|56.42,20.04|Z|1411; Durotar|N|From Margoz.|
-L Level 12|ACTIVE|5726|N|Grind until you're within  bubbles of level .|LVL|11;-1820|
 R Orgrimmar|ACTIVE|5726|M|49.23,94.98|Z|1454; Orgrimmar|N|Head to Orgrimmar.|
 R Grommash Hold|ACTIVE|5726|M|40.38,37.00|Z|1454; Orgrimmar|N|Make your way to Grommash Hold.|
 T Hidden Enemies|QID|5726|M|31.76,37.81|Z|1454; Orgrimmar|N|To Thrall.|
@@ -403,7 +389,6 @@ R Grommash Hold|ACTIVE|5727|M|40.38,37.00|Z|1454; Orgrimmar|N|Exit Cleft of Shad
 T Hidden Enemies|QID|5727|M|31.76,37.81|Z|1454; Orgrimmar|N|To Thrall.|
 A Hidden Enemies|QID|5728|PRE|5727|M|31.75,37.82|Z|1454; Orgrimmar|ELITE|N|[color=E6CC80]Dungeon: Ragefire Chasm[/color]\nFrom Thrall.|DUNGEON|NA|
 * Lieutenant's Insignia|PRE|5727|N|You can safely destroy the Lieutenant's Insignia now.|U|14544|
-= Level 12 Training|ACTIVE|809|M|PLAYER|CC|N|Do your level 12 training (ask a guard if you don't know where they are).\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|IZ|1454; Orgrimmar|
 r Housekeeping|ACTIVE|809|PRE|5727|N|While in Orgrimmar, take a minute to visit the bank to pick up or drop off items, the Auction House, or any of the profession trainers before you leave.\n[color=FF0000]NOTE: [/color]Manually check this step off when you are done.|IZ|1454; Orgrimmar|
 ]]
 end)

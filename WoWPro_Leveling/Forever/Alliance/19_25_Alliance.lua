@@ -392,10 +392,6 @@ A The Tower of Althalaxx|QID|966|M|54.9,24.9|Z|1439; Darkshore|N|From Balthule S
 C The Tower of Althalaxx|QID|966|M|55.41,26.86|Z|1439; Darkshore|N|Do not enter the tower. Kill fanatics around the outside.|
 T The Tower of Althalaxx|QID|966|M|54.9,24.9|Z|1439; Darkshore|N|To Balthule Shadowstrike.|
 A The Tower of Althalaxx|QID|967|M|54.9,24.9|Z|1439; Darkshore|N|From Balthule Shadowstrike.|PRE|966|
-A The Sleeper Has Awakened|QID|5321|M|44.39,76.43|Z|1439; Darkshore|N|Get to the road and travel south, occasionally he will start to sleep, just use your Horn of Awakening on him. You'll face two ambushes, both will consist of three Twilight mobs. They can be very hard to solo, and that is why this is optional. Keep escorting him south along the road until you get to Maestra's Post.|
-C The Sleeper Has Awakened|QID|5321|QO|1|M|44.38,76.31|Z|1439; Darkshore|N|Loot the Horn of awakening from the box on the ground|
-C The Sleeper Has Awakened|QID|5321|M|27.2,35.7|Z|1440; Ashenvale|N|Escort Kerlonian, use the horn if he falls asleep.|U|13536|
-T The Sleeper Has Awakened|QID|5321|M|27.26,35.59|Z|1440; Ashenvale|N|If you took it, otherwise close this step.|
 T The Tower of Althalaxx|QID|967|M|26.2,38.7|Z|1440; Ashenvale|N|To Delgren the Purifier. Do not get follow-up.|
 F Astranaar|AVAILABLE|1008|M|36.37,45.55|Z|1439; Darkshore|N|Fly to Astranaar|TAXI|Astranaar|
 f Astranaar|M|34.39,48.03|Z|1440; Ashenvale|N|Get the flight path.|TAXI|-Astranaar|
@@ -415,7 +411,7 @@ A Raene's Cleansing|QID|1023|M|20.3,42.3|Z|1440; Ashenvale|N|From Teronis' Corps
 C Raene's Cleansing|QID|1023|M|20.30,44.40|Z|1440; Ashenvale|N|Kill saltspittle murlocs until you get a Glowing Gem. They are all around the pool.|
 A The Ancient Statuette|QID|1007|M|14.80,31.29|Z|1440; Ashenvale|N|From Talen near the Zoram Strand.|
 C The Zoram Strand|QID|1008|M|14.10,20.7|Z|1440; Ashenvale|N|Kill Wrathtail Nagas until you get 20 Wrathtail Heads.|S|
-C The Ancient Statuette|QID|1007|M|14.21,20.64|Z|1440; Ashenvale|N|Loot the ancient statuette.|
+C The Ancient Statuette|QID|1007|M|14.21,20.64|Z|1440; Ashenvale|N|Loot the ancient statuette.|NC|
 T The Ancient Statuette|QID|1007|M|14.80,31.29|Z|1440; Ashenvale|N|To Talen.|
 A Ruuzel|QID|1009|M|14.80,31.29|Z|1440; Ashenvale|N|From Talen.|LVL|20|PRE|1007|
 C Ruuzel|QID|1009|M|6.58,13.57|Z|1440; Ashenvale|N|Find Ruuzel patrolling around the island|T|Ruuzel|
@@ -438,6 +434,10 @@ T On Guard in Stonetalon|QID|1070|M|60.50,70.00;58.80,68.20;59.90,66.84|Z|1442; 
 A On Guard in Stonetalon|QID|1085|M|59.90,66.84|Z|1442; Stonetalon Mountains|N|From Kaela Shadowspear.|
 T On Guard in Stonetalon|QID|1085|M|59.52,67.14|Z|1442; Stonetalon Mountains|N|To Gaxim Rustfizzle.|
 A A Gnome's Respite|QID|1071|M|59.52,67.14|Z|1442; Stonetalon Mountains|N|From Gaxim Rustfizzle.|PRE|1085|
+A Gerenzo's Orders|QID|1090|M|71.84,60.05|Z|1442; Stonetalon Mountains|N|From Piznik.|
+C Gerenzo's Orders|QID|1090|M|71.84,60.05|Z|1442; Stonetalon Mountains|N|Survive the waves.|
+T Gerenzo's Orders|QID|1090|M|71.84,60.05|Z|1442; Stonetalon Mountains|N|To Piznik.|
+
 C Pridewings of Stonetalon|QID|1134|M|55,63|Z|1442; Stonetalon Mountains|N|Kill Pridewing Wyverns as you go.|S|
 C Super Reaper 6000|QID|1093|M|62.70,54.01|Z|1442; Stonetalon Mountains|N|Kill Venture co. Operators until you get the blueprints needed for Super Reaper 6000.|S|
 C A Gnome's Respite|QID|1071|M|69.5,54.5|Z|1442; Stonetalon Mountains|N|Kill Loggers and Deforesters around the area.|
