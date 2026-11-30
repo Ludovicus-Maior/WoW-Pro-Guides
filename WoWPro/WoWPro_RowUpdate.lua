@@ -23,11 +23,24 @@ function WoWPro.RowSizeSet()
             row.note:SetPoint("TOPLEFT", row.step, "BOTTOMLEFT", 0, -3)
             local trackAnchor = row.note:IsShown() and row.note:GetText() ~= "" and row.note or row.step
             row.track:SetPoint("TOPLEFT", trackAnchor, "BOTTOMLEFT", 0, -3)
-            row.step:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
+            row.step:ClearAllPoints()
+            row.step:SetPoint("TOPLEFT", row.iconTexture, "TOPRIGHT", 3, 0)
+            row.step:SetPoint("TOPRIGHT", row, "TOPRIGHT", -rightPadding, -WoWPro.Layout.RowPaddingTop)
+            row.step:SetHeight(0)
+            local stepHeight = row.step:GetStringHeight()
+            local _, fontSize = row.step:GetFont()
+            local lootSize = math.max(16, math.min(20, fontSize))
+            for index, loot in ipairs(row.looticons) do
+                loot.frame:SetSize(lootSize, lootSize)
+                loot.frame:SetPoint("TOPRIGHT", row, "TOPRIGHT", -(index - 1) * (lootSize + 2), -WoWPro.Layout.RowPaddingTop)
+                if loot.frame:IsShown() then
+                    stepHeight = math.max(stepHeight, lootSize)
+                end
+            end
+            row.step:SetHeight(stepHeight)
             row.note:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
             row.track:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
 
-            local stepHeight = row.step:GetHeight() or 0
             local noteHeight = row.note:IsShown() and row.note:GetHeight() or 0
             local trackHeight = row.track:IsShown() and row.track:GetHeight() or 0
             local contentHeight = stepHeight + (row.TextPaddingTop or 0)
