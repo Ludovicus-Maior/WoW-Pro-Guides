@@ -839,13 +839,8 @@ _G.StaticPopupDialogs["WOWPRO_DELETE_ITEM"] = {
             WoWPro:print("WoWPro:WOWPRO_DELETE_ITEM OnAccept: missing step data for item %s", tostring(self.data and self.data.itemName))
         end
     end,
-    OnCancel = function (self, data, why)
+    OnCancel = function ()
         _G.ClearCursor()
-        if self.data and self.data.step then
-            WoWPro.CompleteStep(self.data.step, "Canceled Item trash: " .. self.data.itemName)
-        else
-            WoWPro:print("WoWPro:WOWPRO_DELETE_ITEM OnCancel: missing step data for item %s", tostring(self.data and self.data.itemName))
-        end
     end
 }
 
@@ -866,18 +861,19 @@ function WoWPro.TrashItem(use, step)
     end
 end
 
-function WoWPro.BindKeysToButton(step)
+function WoWPro.BindKeysToButton(step, trash)
     if _G.InCombatLockdown() then
         WoWPro:dbp("Punting: WoWPro.BindKeysToButton() in combat")
         return
     end
 
     local key1, key2 = _G.GetBindingKey("CLICK WoWPro_FauxItemButton:LeftButton")
+    local buttonName = (trash and "WoWPro_itembutton" or "WoWPro_itembuttonSecure")..step
     if key1 then
-        _G.SetOverrideBindingClick(WoWPro.MainFrame, false, key1, "WoWPro_itembuttonSecure"..step, "LeftButton")
+        _G.SetOverrideBindingClick(WoWPro.MainFrame, false, key1, buttonName, "LeftButton")
     end
     if key2 then
-        _G.SetOverrideBindingClick(WoWPro.MainFrame, false, key2, "WoWPro_itembuttonSecure"..step, "LeftButton")
+        _G.SetOverrideBindingClick(WoWPro.MainFrame, false, key2, buttonName, "LeftButton")
     end
 end
 

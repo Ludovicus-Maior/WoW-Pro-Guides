@@ -493,10 +493,10 @@ end
 -- Item Button Helpers
 
 -- Helper: Bind keys to a visible item button (only once per RowUpdate pass)
-local SetupItemKeybind = function(i, currentRow)
+local SetupItemKeybind = function(i, currentRow, trash)
     -- Only bind if button is visible and not in combat
     if currentRow.itembutton:IsVisible() and not InCombatLockdown() then
-        WoWPro.BindKeysToButton(i)
+        WoWPro.BindKeysToButton(i, trash)
         return true
     end
     return false
@@ -524,17 +524,16 @@ local SetupTrashItemButton = function(currentRow, use, k)
     end
 
     currentRow.itembutton:Show()
+    currentRow.itembuttonSecured:Hide()
+    WoWPro:PositionTargetUseButtons(currentRow)
+    currentRow.itemcooldown:Hide()
     currentRow.itemicon:SetTexture(_G.C_Item.GetItemIconByID(use))
 
-    -- Clicking the button destroys the item
-    currentRow.itembutton:SetAttribute("type1", "click1")
-    currentRow.itembutton:SetAttribute("click", "clickbutton")
+    currentRow.itembutton:SetAttribute("type", nil)
+    currentRow.itembutton:SetAttribute("type1", nil)
     currentRow.itembutton:SetScript("OnClick", function()
         WoWPro.TrashItem(use, k)
     end)
-
-    -- Secured overlay
-    SetupItemSecuredOverlay(currentRow, "click1", "clickbutton")
 end
 
 -- Helper: Track cooldown + icon changes for item-use button
@@ -1548,12 +1547,12 @@ function WoWPro:RowUpdate(offset)
         currentRow.useItemTag = nil
         currentRow.selectedUseItemID = nil
         if WoWProDB.profile.showItemButton and use and use ~= "" then
-            if use:sub(1, 1) == "*" then
-                SetupTrashItemButton(currentRow, use:sub(2), k)
+            if action == "*" then
+                SetupTrashItemButton(currentRow, use, k)
             else
                 SetupUseItemButton(currentRow, use, k)
             end
-            SetupItemKeybind(i, currentRow)
+            SetupItemKeybind(i, currentRow, action == "*")
         else
             if not InCombatLockdown() then
                 currentRow.itembutton:Hide()
