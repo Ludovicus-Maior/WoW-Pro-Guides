@@ -720,10 +720,12 @@ function WoWPro:OnEnable()
         module:Enable()
     end
     WoWPro:QueueTutorial()
+    WoWPro.QueueQuestReportPrompt()
 end
 
 -- Called when the addon is disabled --
 function WoWPro:OnDisable()
+    _G.StaticPopup_Hide("WOWPRO_QUEST_REPORT_OPT_IN")
     WoWPro:StopTutorial()
     -- Module Disabling --
     for name, module in WoWPro:IterateModules() do

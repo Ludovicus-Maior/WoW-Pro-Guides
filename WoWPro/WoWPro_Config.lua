@@ -1102,6 +1102,18 @@ local function createMainConfig()
                                 set = function(info,val) WoWProDB.profile.autoload = val end,
                                 relWidth = 0.5,
                             },
+                            questDifferenceReports = {
+                                order = 3,
+                                type = "toggle",
+                                name = L["Quest Difference Reports"],
+                                desc = L["Highlight possible quest differences and offer a copyable Discord report. Nothing is sent automatically. This setting applies to all characters."],
+                                width = "full",
+                                get = function() return WoWProDB.global.questDifferenceReports == true end,
+                                set = function(_, val)
+                                    WoWProDB.global.questDifferenceReports = val
+                                    _G.StaticPopup_Hide("WOWPRO_QUEST_REPORT_OPT_IN")
+                                end,
+                            },
                         },
                     },
                 },
@@ -1470,7 +1482,7 @@ local function createAboutConfig()
                         type = "description",
                         fontSize = "medium",
                         width = "full",
-                        name = "Tip: Include your guide name or ID and a short log snippet when asking for help in Discord.",
+                        name = "Possible quest/guide differences may open a report. Copy it into a Discord ticket for developer verification; no report is sent automatically.",
                     },
                 },
             },
