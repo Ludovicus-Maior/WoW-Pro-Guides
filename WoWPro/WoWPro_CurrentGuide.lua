@@ -271,7 +271,8 @@ local function BuildStepReport(k, iconText)
 end
 
 local reportFrame
-local function ShowStepReport(k, iconText)
+local reportQueue = {}
+local function ShowReport(title, text, automatic)
     if not reportFrame then
         local f = _G.CreateFrame("Frame", "WoWProStepReport", _G.UIParent, "BackdropTemplate")
         f:SetSize(560, 420)
@@ -302,7 +303,7 @@ local function ShowStepReport(k, iconText)
         help:SetPoint("TOPLEFT", 16, -38)
         help:SetPoint("RIGHT", -16, 0)
         help:SetJustifyH("LEFT")
-        help:SetText("1. Copy the Discord invite below (Ctrl+C) and open it in your browser.\n2. Copy the details below and paste them into Discord, then describe what went wrong.")
+        help:SetText("1. Copy the Discord invite below and open it in your browser.\n2. Copy the details into a Discord ticket. Possible differences need developer verification.")
 
         local url = _G.CreateFrame("EditBox", nil, f, "InputBoxTemplate")
         url:SetPoint("TOPLEFT", help, "BOTTOMLEFT", 6, -8)
@@ -339,15 +340,44 @@ local function ShowStepReport(k, iconText)
         selectUrl:SetText("Select invite")
         selectUrl:SetScript("OnClick", function() url:SetFocus() url:HighlightText() end)
 
+        f:Hide()
         reportFrame = f
+        f:SetScript("OnHide", function()
+            if #reportQueue > 0 then
+                _G.C_Timer.After(0, function()
+                    while not reportFrame:IsShown() and #reportQueue > 0 do
+                        local report = _G.table.remove(reportQueue, 1)
+                        if not report.automatic or _G.WoWProDB.global.questDifferenceReports == true then
+                            ShowReport(report.title, report.text, report.automatic)
+                        end
+                    end
+                end)
+            end
+        end)
     end
-    local title, text = BuildStepReport(k, iconText)
+    if reportFrame:IsShown() then
+        reportQueue[#reportQueue + 1] = { title = title, text = text, automatic = automatic }
+        return
+    end
     reportFrame.urlText = REPORT_URL
     reportFrame.url:SetText(reportFrame.urlText)
-    reportFrame.box:SetText("**" .. title .. "**\n\n" .. text .. "\n\nWhat went wrong:\n")
+    reportFrame.box:SetText("**" .. title .. "**\n\n" .. text)
     reportFrame:Show()
     reportFrame.box:SetFocus()
     reportFrame.box:HighlightText()
+end
+
+local function ShowStepReport(k, iconText)
+    local title, text = BuildStepReport(k, iconText)
+    ShowReport(title, text .. "\n\nWhat went wrong:\n")
+end
+
+function WoWPro.ShowQuestMismatchReport(questTitle, details)
+    local gid = _G.WoWProDB.char.currentguide
+    local guideName = WoWPro.Guides[gid] and WoWPro.Guides[gid].name or gid
+    local text = ("Guide: %s (%s)\nQuest: %s\n\nPossible differences (please verify):\n%s")
+        :format(guideName, gid, questTitle, details)
+    ShowReport("Quest difference", text, true)
 end
 
 function WoWPro.UpdateCurrentGuidePanel()
