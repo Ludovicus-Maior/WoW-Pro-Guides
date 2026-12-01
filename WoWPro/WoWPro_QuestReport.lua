@@ -223,7 +223,7 @@ function WoWPro.CheckQuestReport(action, qid)
     end
     if WoWPro.action[index] == action and (idMatched and tonumber(WoWPro.QID[index]) == qid or matchReason) and
         title and title ~= "" and title ~= WoWPro.step[index] then
-        lines[#lines + 1] = ("Step %d quest name: guide %s; game %s.")
+        lines[#lines + 1] = ("Step %d quest name: guide %q; game %q.")
             :format(index, WoWPro.step[index], title)
     end
     if context and WoWPro.action[index] == action and (IsVisibleStep(index) or matchReason) then

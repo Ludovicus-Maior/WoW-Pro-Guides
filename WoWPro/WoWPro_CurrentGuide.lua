@@ -375,7 +375,7 @@ end
 function WoWPro.ShowQuestMismatchReport(questTitle, details)
     local gid = _G.WoWProDB.char.currentguide
     local guideName = WoWPro.Guides[gid] and WoWPro.Guides[gid].name or gid
-    local text = ("Guide: %s (%s)\nQuest: %s\n\nPossible differences (please verify):\n%s")
+    local text = ("Guide: %s (%s)\nQuest: %q\n\nPossible differences (please verify):\n%s")
         :format(guideName, gid, questTitle, details)
     ShowReport("Quest difference", text, true)
 end
