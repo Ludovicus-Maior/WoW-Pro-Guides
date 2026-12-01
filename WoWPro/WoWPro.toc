@@ -49,6 +49,7 @@ WoWPro_Broker.lua
 WoWPro_RowUpdate.lua
 WoWPro_AutoComplete.lua
 WoWPro_Events.lua
+WoWPro_QuestReport.lua
 WoWPro_Markup.lua
 WoWPro_NilGuide.lua
 WoWPro_Parser.lua

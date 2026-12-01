@@ -506,7 +506,7 @@ WoWPro.RegisterEventHandler("CHAT_MSG_ADDON", function (event,...)
 					WoWPro.myGroupTrack = {}
 					for index,gvalue in pairs(WoWPro.playerGroup) do
 						for gkey,gval in pairs(gvalue["track"]) do
-							WoWPro.myGroupTrack[tonumber(gkey)] = (WoWPro.myGroupTrack[tonumber(gkey)] or "") .. "\n" .. gname .. ": " .. gval
+							WoWPro.myGroupTrack[tonumber(gkey)] = (WoWPro.myGroupTrack[tonumber(gkey)] or "") .. "\n" .. gvalue.pname .. ": " .. gval
 						end
 					end
 				else
@@ -688,6 +688,7 @@ function WoWPro.QUEST_GREETING_PUNTED(event, ...)
 end
 
 WoWPro.RegisterEventHandler("QUEST_DETAIL", function(event, ...)
+    WoWPro.CaptureQuestReportContext("A")
     _G.C_Timer.After(WoWProDB.global.QuestEngineDelay, function()
         WoWPro.QUEST_DETAIL_PUNTED(event.."_PUNTED")
         end)
@@ -761,6 +762,7 @@ end
 
 -- Noting that a quest is being completed for AutoTurnin --
 WoWPro.RegisterEventHandler("QUEST_COMPLETE", function(event, ...)
+    WoWPro.CaptureQuestReportContext("T")
     local qidx = WoWPro.ActiveStepIndex()
     if not qidx then return end
     local questtitle = _G.GetTitleText();
@@ -785,6 +787,7 @@ WoWPro.RegisterEventHandler("QUEST_COMPLETE", function(event, ...)
 WoWPro.RegisterEventHandler("QUEST_TURNED_IN", function(event, ...)
     local qid, exp, money = ...
     WoWPro:dbp("%s(qid=%s,exp=%s,money=%s)",event,tostring(qid),tostring(exp),tostring(money))
+    WoWPro.CheckQuestReport("T", qid)
     WoWPro.CompletingQuest = true
     local qidx = WoWPro.ActiveStepIndex()
     if qidx and WoWPro.action[qidx] == "T" and not WoWPro.nocache[qidx] then
@@ -793,11 +796,10 @@ WoWPro.RegisterEventHandler("QUEST_TURNED_IN", function(event, ...)
     WoWPro:AutoCompleteQuestUpdate(qid)
 end)
 
--- A steps complete when the quest shows up in the quest log (QUEST_LOG_UPDATE -> NextStep),
--- so QUEST_ACCEPTED only needs to log.
 WoWPro.RegisterEventHandler("QUEST_ACCEPTED", function(event, ...)
     local qlidx, qid = ...
     WoWPro:dbp("%s(qidx=%s,qid=%s)",event,tostring(qlidx),tostring(qid))
+    WoWPro.CheckQuestReport("A", qid or qlidx)
 end)
 
 -- scan skill lines when they change

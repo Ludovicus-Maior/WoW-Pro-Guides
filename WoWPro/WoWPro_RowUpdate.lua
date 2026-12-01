@@ -23,11 +23,24 @@ function WoWPro.RowSizeSet()
             row.note:SetPoint("TOPLEFT", row.step, "BOTTOMLEFT", 0, -3)
             local trackAnchor = row.note:IsShown() and row.note:GetText() ~= "" and row.note or row.step
             row.track:SetPoint("TOPLEFT", trackAnchor, "BOTTOMLEFT", 0, -3)
-            row.step:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
+            row.step:ClearAllPoints()
+            row.step:SetPoint("TOPLEFT", row.iconTexture, "TOPRIGHT", 3, 0)
+            row.step:SetPoint("TOPRIGHT", row, "TOPRIGHT", -rightPadding, -WoWPro.Layout.RowPaddingTop)
+            row.step:SetHeight(0)
+            local stepHeight = row.step:GetStringHeight()
+            local _, fontSize = row.step:GetFont()
+            local lootSize = math.max(16, math.min(20, fontSize))
+            for index, loot in ipairs(row.looticons) do
+                loot.frame:SetSize(lootSize, lootSize)
+                loot.frame:SetPoint("TOPRIGHT", row, "TOPRIGHT", -(index - 1) * (lootSize + 2), -WoWPro.Layout.RowPaddingTop)
+                if loot.frame:IsShown() then
+                    stepHeight = math.max(stepHeight, lootSize)
+                end
+            end
+            row.step:SetHeight(stepHeight)
             row.note:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
             row.track:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
 
-            local stepHeight = row.step:GetHeight() or 0
             local noteHeight = row.note:IsShown() and row.note:GetHeight() or 0
             local trackHeight = row.track:IsShown() and row.track:GetHeight() or 0
             local contentHeight = stepHeight + (row.TextPaddingTop or 0)
@@ -493,10 +506,10 @@ end
 -- Item Button Helpers
 
 -- Helper: Bind keys to a visible item button (only once per RowUpdate pass)
-local SetupItemKeybind = function(i, currentRow)
+local SetupItemKeybind = function(i, currentRow, trash)
     -- Only bind if button is visible and not in combat
     if currentRow.itembutton:IsVisible() and not InCombatLockdown() then
-        WoWPro.BindKeysToButton(i)
+        WoWPro.BindKeysToButton(i, trash)
         return true
     end
     return false
@@ -508,15 +521,13 @@ local function SetupItemSecuredOverlay(currentRow, attributeType, attributeValue
         return
     end
 
-    if currentRow.itembutton:IsVisible() and currentRow.itembutton:IsShown() then
-        local secured = currentRow.itembuttonSecured
-        secured:Show()
-        secured:SetAttribute("type1", attributeType)
-        secured:SetAttribute("item1", attributeValue)
-        secured:ClearAllPoints()
-        secured:SetPoint("BOTTOMLEFT", currentRow.itembutton, "BOTTOMLEFT", 0, 0)
-        secured:SetFrameLevel(currentRow.itembutton:GetFrameLevel() + 1)
-    end
+    local secured = currentRow.itembuttonSecured
+    secured:Show()
+    secured:SetAttribute("type1", attributeType)
+    secured:SetAttribute("item1", attributeValue)
+    secured:ClearAllPoints()
+    secured:SetPoint("BOTTOMLEFT", currentRow.itembutton, "BOTTOMLEFT", 0, 0)
+    secured:SetFrameLevel(currentRow.itembutton:GetFrameLevel() + 1)
 end
 
 -- Helper: Setup trash-item button (action "*")
@@ -526,17 +537,16 @@ local SetupTrashItemButton = function(currentRow, use, k)
     end
 
     currentRow.itembutton:Show()
-    currentRow.itemicon:SetTexture(WoWPro.C_Item_GetItemIconByID(use))
+    currentRow.itembuttonSecured:Hide()
+    WoWPro:PositionTargetUseButtons(currentRow)
+    currentRow.itemcooldown:Hide()
+    currentRow.itemicon:SetTexture(_G.C_Item.GetItemIconByID(use))
 
-    -- Clicking the button destroys the item
-    currentRow.itembutton:SetAttribute("type1", "click1")
-    currentRow.itembutton:SetAttribute("click", "clickbutton")
+    currentRow.itembutton:SetAttribute("type", nil)
+    currentRow.itembutton:SetAttribute("type1", nil)
     currentRow.itembutton:SetScript("OnClick", function()
         WoWPro.TrashItem(use, k)
     end)
-
-    -- Secured overlay
-    SetupItemSecuredOverlay(currentRow, "click1", "clickbutton")
 end
 
 -- Helper: Track cooldown + icon changes for item-use button
@@ -550,8 +560,8 @@ local function SetupItemCooldown(currentRow, itemID)
         end
         timeElapsed = 0
 
-        local icon = WoWPro.C_Item_GetItemIconByID(itemID)
-        local count = WoWPro.C_Item_GetItemCount(itemID)
+        local icon = _G.C_Item.GetItemIconByID(itemID)
+        local count = _G.C_Item.GetItemCount(itemID)
         local start, duration, enabled = WoWPro.GetItemCooldown(itemID)
 
         -- Update icon visibility
@@ -649,8 +659,9 @@ local SetupUseItemButton = function(currentRow, use, k)
     currentRow.itemcooldown.ActiveItem = nil
 
     -- Setup secure item-use
-    currentRow.itembutton:SetAttribute("type1", "item")
-    currentRow.itembutton:SetAttribute("item1", "item:" .. itemID)
+    currentRow.itembutton:SetAttribute("type", nil)
+    currentRow.itembutton:SetAttribute("type1", nil)
+    currentRow.itembutton:SetScript("OnClick", currentRow.itembutton.actionOnClick)
 
     -- Cooldown + icon tracking
     SetupItemCooldown(currentRow, itemID)
@@ -1549,12 +1560,12 @@ function WoWPro:RowUpdate(offset)
         currentRow.useItemTag = nil
         currentRow.selectedUseItemID = nil
         if WoWProDB.profile.showItemButton and use and use ~= "" then
-            if use:sub(1, 1) == "*" then
-                SetupTrashItemButton(currentRow, use:sub(2), k)
+            if action == "*" then
+                SetupTrashItemButton(currentRow, use, k)
             else
                 SetupUseItemButton(currentRow, use, k)
             end
-            SetupItemKeybind(i, currentRow)
+            SetupItemKeybind(i, currentRow, action == "*")
         else
             if not InCombatLockdown() then
                 currentRow.itembutton:Hide()
