@@ -63,6 +63,7 @@ local function RefreshTextLayout()
 end
 
 function WoWPro:RefreshConfig()
+    WoWProDB.profile.independentBordersMigrated = true
     WoWPro.HasRestoredThisSession = false
     WoWPro:LoadGuide()
     WoWPro:Trace("CustomizeFrames:FROM_CONFIG")
@@ -82,6 +83,16 @@ local soundfiles = {
     ["Map Ping"] = 567416,
     ["Boat Docked"] = 566652,
 }
+
+local function BorderTextures()
+    local values = {}
+    local list = LSM:List("border")
+    local hashtable = LSM:HashTable("border")
+    for _, handle in ipairs(list) do
+        values[hashtable[handle]] = handle
+    end
+    return values
+end
 
 local function createDisplayConfig()
     return {
@@ -563,33 +574,80 @@ local function createDisplayConfig()
                         inline = true,
                         args = {
                             bordertexture = {
-                                order = 3,
+                                order = 1,
                                 type = "select",
-                                name = L["Border Texture"],
-                                desc = L["Texture used for the guide window border."],
-                                values = function() local values = {}
-                                    local list = LSM:List("border")
-                                    local hashtable = LSM:HashTable("border")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    return values end,
+                                name = L["Outer Border Texture"],
+                                desc = L["Texture used for the outer border."],
+                                values = BorderTextures,
                                 get = function(info)
                                     return WoWProDB.profile.bordertexture end,
                                 set = function(info,val) WoWProDB.profile.bordertexture = val
-                                    WoWPro.border = true
                                     WoWPro.BackgroundSet() end,
                                 width = "relative",
                                 relWidth = 0.5,
                             },
                             border = {
-                                order = 4,
+                                order = 2,
                                 type = "toggle",
-                                name = L["Enable Border"],
-                                desc = L["Enables/disables the border around the guide window."],
+                                name = L["Enable Outer Border"],
+                                desc = L["Enables/disables the border around the entire guide window."],
                                 get = function(info) return WoWProDB.profile.border end,
                                 set = function(info,val) WoWProDB.profile.border = val
                                     WoWPro.BackgroundSet() end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            buttonbarbordertexture = {
+                                order = 3,
+                                type = "select",
+                                name = L["Button Bar Border Texture"],
+                                desc = L["Texture used for the button bar border."],
+                                values = BorderTextures,
+                                get = function() return WoWProDB.profile.buttonbarbordertexture end,
+                                set = function(_, val)
+                                    WoWProDB.profile.buttonbarbordertexture = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            buttonbarborder = {
+                                order = 4,
+                                type = "toggle",
+                                name = L["Enable Button Bar Border"],
+                                desc = L["Enables/disables the border around the button bar."],
+                                get = function() return WoWProDB.profile.buttonbarborder end,
+                                set = function(_, val)
+                                    WoWProDB.profile.buttonbarborder = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            guidebordertexture = {
+                                order = 5,
+                                type = "select",
+                                name = L["Guide Frame Border Texture"],
+                                desc = L["Texture used for the guide steps border."],
+                                values = BorderTextures,
+                                get = function() return WoWProDB.profile.guidebordertexture end,
+                                set = function(_, val)
+                                    WoWProDB.profile.guidebordertexture = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            guideborder = {
+                                order = 6,
+                                type = "toggle",
+                                name = L["Enable Guide Frame Border"],
+                                desc = L["Enables/disables the border around the guide steps."],
+                                get = function() return WoWProDB.profile.guideborder end,
+                                set = function(_, val)
+                                    WoWProDB.profile.guideborder = val
+                                    WoWPro.BackgroundSet()
+                                end,
                                 width = "relative",
                                 relWidth = 0.5,
                             },
