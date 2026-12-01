@@ -292,9 +292,9 @@ local function ShowReport(title, text, automatic)
         f:SetBackdropColor(0, 0, 0, 0.95)
         _G.table.insert(_G.UISpecialFrames, "WoWProStepReport")
 
-        local title = f:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
-        title:SetPoint("TOP", 0, -12)
-        title:SetText("WoWPro - Report Step Problem")
+        local heading = f:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
+        heading:SetPoint("TOP", 0, -12)
+        heading:SetText("WoWPro - Report Step Problem")
 
         local close = _G.CreateFrame("Button", nil, f, "UIPanelCloseButton")
         close:SetPoint("TOPRIGHT", -4, -4)
