@@ -410,7 +410,8 @@ local function CreateTutorial()
         if pending then
             if not WoWPro.InitLockdown and Visible(WoWPro.MainFrame)
                 and not _G.StaticPopup_Visible("WOWPRO_MISSING_ARROW")
-                and not _G.StaticPopup_Visible("WOWPRO_ENABLE_SECONDARIES") then
+                and not _G.StaticPopup_Visible("WOWPRO_ENABLE_SECONDARIES")
+                and not _G.StaticPopup_Visible("WOWPRO_QUEST_REPORT_OPT_IN") then
                 WoWPro:StartTutorial()
             end
         elseif activeStep then

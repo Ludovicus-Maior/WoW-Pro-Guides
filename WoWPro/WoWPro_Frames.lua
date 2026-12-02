@@ -372,6 +372,17 @@ function WoWPro:BackgroundSet()
         insets   = insets
     })
 
+    if BB and BB.SetBackdrop then
+        BB:SetBackdrop({
+            bgFile   = Profile.bgtexture,
+            edgeFile = Profile.buttonbarbordertexture,
+            tile     = true,
+            tileSize = 16,
+            edgeSize = 16,
+            insets   = { left = 4, right = 3, top = 4, bottom = 3 }
+        })
+    end
+
     -- StickyHeader backdrop (optional)
     if SH then
         if type(SH.SetBackdrop) == "function" then
@@ -386,8 +397,10 @@ function WoWPro:BackgroundSet()
     if GF and GF.SetBackdrop then
         GF:SetBackdrop({
             bgFile   = Profile.bgtexture,
+            edgeFile = Profile.guidebordertexture,
             tile     = true,
-            tileSize = 16
+            tileSize = 16,
+            edgeSize = 16
         })
     end
 
@@ -445,13 +458,25 @@ function WoWPro:BackgroundSet()
         end
     end
 
-    -- Border enable/disable
-    local alpha = Profile.border and 1 or 0
     if MF and type(MF.SetBackdropBorderColor) == "function" then
-        MF:SetBackdropBorderColor(1, 1, 1, alpha)
+        MF:SetBackdropBorderColor(1, 1, 1, Profile.border and 1 or 0)
     end
     if BB and type(BB.SetBackdropBorderColor) == "function" then
-        BB:SetBackdropBorderColor(1, 1, 1, alpha)
+        BB:SetBackdropBorderColor(1, 1, 1, Profile.buttonbarborder and 1 or 0)
+    end
+    if GF and type(GF.SetBackdropBorderColor) == "function" then
+        GF:SetBackdropBorderColor(1, 1, 1, Profile.guideborder and 1 or 0)
+    end
+    if GF and WoWPro.rows then
+        local inset = Profile.guideborder and 8 or 0
+        for i, row in ipairs(WoWPro.rows) do
+            row:SetPoint("LEFT", GF, "LEFT", inset, 0)
+            row:SetPoint("RIGHT", GF, "RIGHT", -inset, 0)
+            if i == 1 then
+                row:SetPoint("TOPLEFT", GF, "TOPLEFT", inset, -inset)
+                row:SetPoint("TOPRIGHT", GF, "TOPRIGHT", -inset, -inset)
+            end
+        end
     end
 
     -- Recorder customization (optional)
@@ -1000,7 +1025,8 @@ function WoWPro:GuideWindowLayout()
         totalHeight = minHeight
     end
 
-    GF:SetHeight(totalHeight + (WoWProDB.profile.space or 0))
+    local borderPadding = WoWProDB.profile.guideborder and 16 or 0
+    GF:SetHeight(totalHeight + (WoWProDB.profile.space or 0) + borderPadding)
 end
 
 -- Create Dialog Box --
@@ -1396,7 +1422,7 @@ function WoWPro:CreateButtonBar()
     -- Backdrop
     BB:SetBackdrop({
         bgFile   = Profile.bgtexture,
-        edgeFile = Profile.bordertexture,
+        edgeFile = Profile.buttonbarbordertexture,
         tile     = true,
         tileSize = 16,
         edgeSize = 16,
@@ -1404,7 +1430,7 @@ function WoWPro:CreateButtonBar()
     })
 
     BB:SetBackdropColor(Profile.bgcolor[1], Profile.bgcolor[2], Profile.bgcolor[3], 0)
-    BB:SetBackdropBorderColor(1, 1, 1, Profile.border and 1 or 0)
+    BB:SetBackdropBorderColor(1, 1, 1, Profile.buttonbarborder and 1 or 0)
 
     -- Button container
     BB.Buttons = {}

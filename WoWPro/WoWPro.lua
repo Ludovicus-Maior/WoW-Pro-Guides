@@ -356,6 +356,10 @@ local defaults = { profile = {
     bgcolor = {0, 0, 0, 0.8},
     bordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
     border = false,
+    buttonbarbordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
+    buttonbarborder = false,
+    guidebordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
+    guideborder = false,
     stickytexture = [[Interface\Tooltips\UI-Tooltip-Background]],
     stickycolor = {0.8, 0.8, 0.8, 0.7},
     stepfont = [[Fonts\FRIZQT__.TTF]],
@@ -395,6 +399,15 @@ local function MigrateProfileSettings()
 
     for _, profile in pairs(savedData.profiles) do
         if type(profile) == "table" then
+            if not profile.independentBordersMigrated then
+                if profile.buttonbarborder == nil then
+                    profile.buttonbarborder = profile.border == true
+                end
+                if profile.buttonbarbordertexture == nil then
+                    profile.buttonbarbordertexture = profile.bordertexture or [[Interface\Tooltips\UI-Tooltip-Border]]
+                end
+                profile.independentBordersMigrated = true
+            end
             if profile.userPad == nil and profile.pad ~= nil then
                 profile.userPad = profile.pad
             end
@@ -430,6 +443,7 @@ local function RegisterThemeProfile()
         space = 6,
         titlecolor = {0.5019607843137255, 0.5019607843137255, 0.5019607843137255, 0},
         bordertexture = [[Interface\AddOns\WoWPro\Textures\Eli-Edge.tga]],
+        buttonbarbordertexture = [[Interface\AddOns\WoWPro\Textures\Eli-Edge.tga]],
         stickytitlefontsize = 14,
         stepfont = [[Fonts\MORPHEUS_CYR.TTF]],
         stickycolor = {1, 1, 1, 0.162651002407074},
@@ -451,6 +465,7 @@ function WoWPro:OnInitialize()
     -- Seed presets before AceDB caches the active profile and applies defaults.
     RegisterThemeProfile()
     WoWProDB = _G.LibStub("AceDB-3.0"):New("WoWProData", defaults, true) -- Creates DB object to use with Ace
+    WoWProDB.profile.independentBordersMigrated = true
     WoWPro:InitializeTutorial(isNewInstall)
     -- Setting up callbacks for use with profiles --
     WoWProDB.RegisterCallback(self, "OnProfileChanged", "RefreshConfig")
@@ -720,10 +735,12 @@ function WoWPro:OnEnable()
         module:Enable()
     end
     WoWPro:QueueTutorial()
+    WoWPro.QueueQuestReportPrompt()
 end
 
 -- Called when the addon is disabled --
 function WoWPro:OnDisable()
+    _G.StaticPopup_Hide("WOWPRO_QUEST_REPORT_OPT_IN")
     WoWPro:StopTutorial()
     -- Module Disabling --
     for name, module in WoWPro:IterateModules() do
