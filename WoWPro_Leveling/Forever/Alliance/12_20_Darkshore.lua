@@ -272,7 +272,7 @@ A Return to Onu|QID|950|PRE|949|M|38.55,86.05|Z|1439; Darkshore|N|From Twilight 
 
 C It's All Fun and Games Until...|QID|98042|M|39.4,85.4|Z|1439; Darkshore|N|From Twilight Tome.|QO|1|
 
-N Leftover quest item|QID|950|N|As you no longer need it, you can safely destroy the Phial of Scrying to free up bag space.|
+N Trash the Phial|PRE|949|N|As you no longer need it, you can safely destroy the Phial of Scrying to free up bag space.|
 
 L Book: The Powers Below|QID|968|M|38.64,87.33|Z|1439; Darkshore|L|5352|N|The Twilight around here have a small chance to drop the book, turn in is in ironforge which we will head to later. Skip if you're not interested.|
 A The Powers Below|QID|968|M|38.64,87.33|Z|1439; Darkshore|N|Click the book to accept the quest.|U|5352|
@@ -287,6 +287,7 @@ C A Lost Master|QID|986|M|43.50,76.30|N|Finish up with your Pelts.|US|
 C Buzzbox 525|QID|1003|M|41,80|N|Finish up with your scalps.|US|
 T Buzzbox 525|QID|1003|M|41.40,80.56|N|Finish up with your scalps.|US|
 A Mathystra Relics|QID|951|PRE|950|M|43.5,76.5|Z|1439; Darkshore|N|From Onu.|
+A Swelling Forces|QID|98013|M|43.74,76.49|Z|1439; Darkshore|N|From Arbal.|
 
 H Auberdine|ACTIVE|4740|N|Time to head back and turn stuff in.|
 T WANTED: Murkdeep!|QID|4740|M|37.70,43.40|Z|1439; Darkshore|N|To Sentinel Glynda Nal'Shea.|
@@ -300,8 +301,11 @@ T Beached Sea Turtle|QID|4731|M|36.62,45.58|Z|1439; Darkshore|N|To Gwennyth Bly'
 T Beached Sea Turtle|QID|4732|M|36.62,45.58|Z|1439; Darkshore|N|To Gwennyth Bly'Leggonde.|
 T Beached Sea Creature|QID|4733|M|36.62,45.58|Z|1439; Darkshore|N|To Gwennyth Bly'Leggonde.|
 
+A Holy Diver|QID|87760|PRE|4722&4723&4727&4725&4728&4730&4731&4732&4733|M|36.62,45.58|Z|1439; Darkshore|N|From Gwennyth Bly'Leggonde.|
+
 N Visit Darnassus|QID|1002|N|If you are level 18 take this opportunity to go visit your trainers, the bank, AH, etc.|
-N Escorts may need group|QID|741|N|You will be doing 5 escort quests in a row here. You can take the opportunity to look for others to assist you as it will make the next steps a lot easier.|
+
+N Escorts may need group|QID|741|N|You will be doing several escort quests in a row here. You can take the opportunity to look for others to assist you as it will make the next steps a lot easier.|
 
 T The Absent Minded Prospector|QID|729|M|35.69,83.63|Z|1439; Darkshore|N|If you are doing this quest with a group. DON'T accept next quest until all of your group has turned this in. Warn your group as well, so you can all start the escort together.|
 A The Absent Minded Prospector|QID|731|PRE|729|M|35.69,83.63|Z|1439; Darkshore|N|This NPC will only stop to assist in combat if he gets hit first. If you are doing this quest solo be sure to let him walk ahead to engage in combat.|
@@ -353,6 +357,14 @@ A Gyromast's Retrieval|QID|2098|M|56.67,13.49|Z|1439; Darkshore|N|From Gelkak Gy
 C Gyromast's Retrieval|QID|2098|QO|2|M|55.41,12.52|Z|1439; Darkshore|N|Swim to the boat wreckage ahead of you and kill murlocs until you find the Middle of Gelkak's Key.|
 C Gyromast's Retrieval|QID|2098|QO|3|N|Kill Raging Reef Crawlers until you find the Bottom of Gelkak's Key.|
 C Mathystra Relics|QID|951|QO|1|M|59.55,15.66|Z|1439; Darkshore|N|Look for the relics on the ground in the area of the Ruins of Mathystra.|S|NC|
+C Swelling Forces|QID|98013|M|43.54,76.69|Z|1439; Darkshore|QO|1;2;3|N|Kill Stormscale Myrmidon, Sorceress, and Warriors.|S|
+
+l Baron Marinous|ACTIVE|98013|N|Kill nagas and collect 20 Mathystral Amulet Fragment Mathystral Amulet Fragment.|L|279276 20|ITEM|279276|
+N Baron Marinous|ACTIVE|98013|N|Combine the fragments into an amulet.|U|279276|NC|
+N Baron Marinous|ACTIVE|98013|M|59.2,22.6|Z|1439; Darkshore|N|Use amulet at Fathom Stone (same structure type as BFD entrance). This spawns an elite elemental named Baron Marinous.|U|279275|NC|
+K Baron Marinous|AVAILABLE|98028|M|59.2,22.6|Z|1439; Darkshore|N|Kill Baron Marious and loot the Clouded Water Globe to start a new quest.|L|279275|ITEM|279275|
+A Baron Marinous|QID|98028|M|59.2,22.6|Z|1439; Darkshore|N|Get the quest from the Clouded Water Globe.|U|279275|
+
 C Gyromast's Retrieval|QID|2098|QO|1|M|58.45,13.34|Z|1439; Darkshore|N|Head east of Gelkak Gyromast and slay Giant Foreststrider until you get Top of Gelkak's Key.|
 T Gyromast's Retrieval|QID|2098|M|56.7,13.5|Z|1439; Darkshore|N|To Gelkak Gyromast.|
 A Gyromast's Revenge|QID|2078|PRE|2098|M|56.7,13.5|Z|1439; Darkshore|N|From Gelkak Gyromast.|
@@ -362,18 +374,56 @@ T Gyromast's Revenge|QID|2078|M|56.7,13.5|Z|1439; Darkshore|N|To Gelkak Gyromast
 N Trash the key|QID|951|N|Destroy Gyromast's Key, it is useless and wastes precious bag space. Check off this step when done.|
 
 C Mathystra Relics|QID|951|QO|1|M|59.55,15.66|Z|1439; Darkshore|N|Look for the relics on the ground in the area of the Ruins of Mathystra.|US|NC|
+C Swelling Forces|QID|98013|M|43.54,76.69|Z|1439; Darkshore|QO|1;2;3|N|Kill Stormscale Myrmidon, Sorceress, and Warriors.|US|
+C Holy Diver|QID|87760|M|50.0,13.4|Z|1439; Darkshore|QO|1|N|Kill Stormscale Beastmistress and loot her Rod of Deep Dominion.|
 
-H Auberdine|ACTIVE|4763|N|Hearth or run back to Auberdine.|
+H Auberdine|ACTIVE|87760|N|Hearth or run back to Auberdine.|
 
 T The Blackwood Corrupted|QID|4763|M|37.40,40.13|Z|1439; Darkshore|N|To Thundris Windweaver|
 A Researching the Corruption|QID|1275|M|38.33,43.04|Z|1439; Darkshore|N|This is a dungeon quest for BFD. If you're not interested skip this step, this guide won't follow through with this quest.|DUNGEON|
+T Holy Diver|QID|87760|M|36.62,45.58|Z|1439; Darkshore|N|To Gwennyth Bly'Leggonde.|
 T Fruit of the Sea|QID|1138|M|36.10,44.93|Z|1439; Darkshore|N|To Gubber Blump.|
 
 F Rut'theran Village|ACTIVE|951|M|36.34,45.58|Z|1439; Darkshore|N|Time to head back to Darnassus to do your professions, bank, repair, sell. If you're level 20, be sure to visit your trainer.|
-R Darnassus|ACTIVE|951|M|55.88,89.55|Z|1438;Teldrassil|
-F Auberdine|ACTIVE|951|N|When you are done in Darnassus, go back through the portal to Vesprystus and fly back to Auberdine.|
+
+; -- if 20, Druid Cat form quests
+
+A The Great Cat Spirit|QID|98393|M|35.36,08.39|Z|1457;Darnassus|N|From Mathrengyl Bearwalker on the second floor.|C|Druid|
+P Moonglade|ACTIVE|98393|M|PLAYER|CC|N|Teleport to Moonglade.|C|Druid|LVL|20|
+T The Great Cat Spirit|QID|98393|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze.|C|Druid|
+
+A The Great Windborne Cat Spirit|QID|98341|PRE|98393|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|C|Druid|R|Skyborne|
+T The Great Windborne Cat Spirit|QID|98341|M|44.0,73.6|Z|1450;Moonglade|N|To Avatar of Saeyleenan.|C|Druid|R|Skyborne|
+A The Great Windborne Cat Spirit|QID|98404|PRE|98341|M|44.0,73.6|Z|1450;Moonglade|N|From Avatar of Saeyleenan.|C|Druid|R|Skyborne|
+N Don't forget Stealth|ACTIVE|98404|M|72.11,62.03|Z|1450;Moonglade|N|Click the statue at the entrance to gain stealth. (Stay humanoid)|C|Druid|R|Skyborne|
+C The Great Windborne Cat Spirit|QID|98404|M|75.16,67.40|Z|1450;Moonglade|QO|2|N|Head straight over the bridge to collect the Relic of the Claw.|C|Druid|R|Skyborne|
+C The Great Windborne Cat Spirit|QID|98404|M|74.46,65.12|Z|1450;Moonglade|QO|3|N|Head one level downstairs to collect the Relic of the Silent Shadow.|C|Druid|R|Skyborne|
+C The Great Windborne Cat Spirit|QID|98404|M|72.43,65.61|Z|1450;Moonglade|QO|1|N|Finally, go further down to the end of the cave to collect the Relic of the Fang.|C|Druid|R|Skyborne|
+T The Great Windborne Cat Spirit|QID|98404|M|44.0,73.6|Z|1450;Moonglade|N|To Avatar of Saeyleenan.|C|Druid|R|Skyborne|
+A Blessings of the Great Windborne Cat Spirit|QID|98738|PRE|98404|M|44.0,73.6|Z|1450;Moonglade|N|From Avatar of Saeyleenan.|C|Druid|R|Skyborne|
+T Blessings of the Great Windborne Cat Spirit|QID|98738|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze. (You can cheat and use your Moonglade portal to cross the zone faster.)|C|Druid|
+
+A The Great Cat Spirit|QID|98394|PRE|98393|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|C|Druid|R|Night Elf|
+T The Great Cat Spirit|QID|98394|M|54.6,75.0|Z|1450;Moonglade|N|To Great Cat Spirit.|C|Druid|R|Night Elf|
+A The Great Cat Spirit|QID|98396|PRE|98394|M|44.0,73.6|Z|1450;Moonglade|N|From Great Cat Spirit.|C|Druid|R|Night Elf|
+N Don't forget Stealth|ACTIVE|98396|M|72.5,66.0|Z|1450;Moonglade|N|Click the statue at the entrance to gain stealth. (Stay humanoid)|C|Druid|R|Night Elf|
+C The Great Cat Spirit|QID|98396|M|75.16,67.40|Z|1450;Moonglade|QO|2|N|Head straight over the bridge to collect the Relic of the Claw.|C|Druid|R|Night Elf|
+C The Great Cat Spirit|QID|98396|M|74.46,65.12|Z|1450;Moonglade|QO|3|N|Head one level downstairs to collect the Relic of the Silent Shadow.|C|Druid|R|Night Elf|
+C The Great Cat Spirit|QID|98396|M|72.43,65.61|Z|1450;Moonglade|QO|1|N|Finally, go further down to the end of the cave to collect the Relic of the Fang.|C|Druid|R|Night Elf|
+T The Great Cat Spirit|QID|98396|M|44.0,73.6|Z|1450;Moonglade|N|To Great Cat Spirit.|C|Druid|R|Night Elf|
+A Blessings of the Great Cat Spirit|QID|98731|PRE|98396|M|44.0,73.6|Z|1450;Moonglade|N|From Great Cat Spirit.|C|Druid|R|Night Elf|
+T Blessings of the Great Cat Spirit|QID|98731|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze. (You can cheat and use your Moonglade portal to cross the zone faster.)|C|Druid|R|Night Elf|
+
+A To Darnassus|QID|98397|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|C|Druid|
+T To Darnassus|QID|98397|M|35.36,08.39|Z|1457;Darnassus|N|To Mathrengyl Bearwalker on the second floor.|C|Druid|
+
+F Rut'theran Village|ACTIVE|942|M|36.34,45.58|Z|1439; Darkshore|N|Head back to Rut'theran Village, then to Auberdine.|C|Druid|
+R Darnassus|ACTIVE|951|M|55.88,89.55|Z|1438;Teldrassil|C|-Druid|
+F Auberdine|ACTIVE|951|N|Head to Vesprystus and fly back to Auberdine.|
 
 T Mathystra Relics|QID|951|M|43.5,76.3|Z|1439; Darkshore|N|To Onu.|
+T Baron Marinous|QID|98028|M|43.5,76.3|Z|1439; Darkshore|N|To Onu.|
+T Swelling Forces|QID|98013|M|43.74,76.49|Z|1439; Darkshore|N|To Arbal.|
 
 L Book: The Powers Below|QID|968|M|38.64,87.33|Z|1439; Darkshore|L|5352|N|If you haven't gotten the book yet you can grind here one last time as we will be moving to Ironforge next where the quest turn in is. Otherwise go ahead and skip again.|
 
