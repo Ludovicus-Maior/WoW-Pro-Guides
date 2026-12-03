@@ -36,6 +36,8 @@ T Clear 'em Out|QID|95792|M|30.21,69.07|Z|2548; Riverglades|N|To Gelinda Copperg
 T Proof of Profit|QID|95934|M|30.21,69.07|Z|2548; Riverglades|N|To Gelinda Coppergleam.|
 R Southern Watch|ACTIVE|95147|M|39.57,74.67|Z|2548; Riverglades|N|Head east to Southern Watch.|
 T The Lost Scout|QID|95147|M|39.57,74.67|Z|2548; Riverglades|N|To Cedric Dalton.|
+; flags: ELITE, optional
+t Hail the Dragonslayer|QID|95935|M|39.57,74.67|Z|2548; Riverglades|ELITE|N|To Cedric Dalton.|RANK|3|
 A Southern Watch Gnoll Report|QID|95148|PRE|95147|M|39.57,74.67|Z|2548; Riverglades|N|From Cedric Dalton.|
 A Gnoll Infestation|QID|94678|M|39.57,74.67|Z|2548; Riverglades|N|From Cedric Dalton.|RANK|3|
 ; flags: ELITE, optional
@@ -74,8 +76,6 @@ R Southern Watch|ACTIVE|94678|M|39.57,74.67|Z|2548; Riverglades|N|Go back east t
 T Gnoll Infestation|QID|94678|M|39.57,74.67|Z|2548; Riverglades|N|To Cedric Dalton.|RANK|3|
 ; flags: ELITE, optional
 t Snargl's Snout|QID|94679|M|39.57,74.67|Z|2548; Riverglades|ELITE|N|To Cedric Dalton.|RANK|3|
-; flags: ELITE, optional
-t Hail the Dragonslayer|QID|95935|M|39.57,74.67|Z|2548; Riverglades|ELITE|N|To Cedric Dalton.|RANK|3|
 R Turner's Logging Camp|ACTIVE|94931^94842^94861|M|41.3,63.7|Z|2548; Riverglades|N|Head north to Turner's Logging Camp.|RANK|3|
 T Stolen Saws|QID|94931|M|41.18,62.92|Z|2548; Riverglades|N|To Halligan Turner.|RANK|3|
 T Helping Hands|QID|94861|M|41.18,62.92|Z|2548; Riverglades|N|To Halligan Turner.|RANK|3|
