@@ -65,8 +65,7 @@ C Unsavory Plant Food|QID|94842|M|50.8,74.6;53.1,81.2|CS|Z|2548; Riverglades|L|2
 C Unsavory Plant Food|QID|94842|M|50.3,78.4|Z|2548; Riverglades|L|267266 8|N|Loot 8 Mudfin Murloc Heads from the same Mudfin Oracles and Warriors (about 1 in 4).|US|RANK|3|
 C Freshwater Fiends|QID|94614|M|50.3,78.4|Z|2548; Riverglades|N|Kill 8 Mudfin Oracles and 8 Mudfin Warriors. Nearly all the Mudfin on this side of the zone are on the stretch of river around this waypoint, south-west of the Grange.|US|RANK|3|
 T Hats Off|QID|94923|M|43.33,82.68|Z|2548; Riverglades|N|To Robbie Holmsby, back at the house on the west bank.|RANK|3|
-R Southern Watch|ACTIVE|94999|M|39.57,74.67|Z|2548; Riverglades|N|Go back west to Southern Watch.|RANK|3|
-T Eyes for the Watchman|QID|94999|M|36.38,75.75|Z|2548; Riverglades|N|To Watcher Fredericks.|RANK|3|
+T Eyes for the Watchman|QID|94999|M|36.38,75.75|Z|2548; Riverglades|N|To Watcher Fredericks, back west at Southern Watch.|RANK|3|
 C Gnoll Infestation|QID|94678|M|30.7,66.5;19.7,68.7|CS|Z|2548; Riverglades|N|Kill 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes. There is a camp just north of Gelinda Coppergleam (first waypoint), on your way back west; the biggest camp on your path is in the far west (second waypoint), where the saw blades and Snargl are.|S|RANK|3|
 C Stolen Saws|QID|94931|M|20.8,65.1;19.0,70.6|CS|Z|2548; Riverglades|L|266897 8|N|Loot 8 Saw Blades from the Stolen Tools crates in the western gnoll camps: 6 crates in the north group (first waypoint) and 9 in the big camp (second).|RANK|3|
 ; flags: ELITE, optional
