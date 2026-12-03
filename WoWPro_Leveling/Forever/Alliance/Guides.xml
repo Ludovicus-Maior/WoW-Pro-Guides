@@ -8,6 +8,7 @@
 	<Script file="19_25_Alliance.lua"/>
 	<Script file="25_30_Alliance.lua"/>
 	<Script file="30_41_Alliance.lua"/>
+	<Script file="40_44_Riverglades.lua"/>
 	<Script file="42_50_Alliance.lua"/>
 	<Script file="50_55_Alliance.lua"/>
 	<Script file="55_60_Alliance.lua"/>
