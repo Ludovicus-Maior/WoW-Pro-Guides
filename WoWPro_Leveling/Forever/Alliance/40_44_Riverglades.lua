@@ -23,14 +23,14 @@ R Bristle Hills|AVAILABLE|95147|M|44.0,8.0|Z|1433; Redridge Mountains|N|Take the
 
 ; --- L1. South-west start: Bristle Hills, Southern Watch, Logging Camp, Mudfin river ---
 A The Lost Scout|QID|95147|M|23.66,67.82|Z|2548; Riverglades|N|From Scout Bolain, a short way east of where you come in. Go past the gnolls for now: their quest comes from Southern Watch.|
-A Clear 'em Out|QID|95792|M|30.21,69.07|Z|2548; Riverglades|N|From Gelinda Coppergleam, east along the hills. Clear her cave now, before Southern Watch.|
-A Proof of Profit|QID|95934|M|30.21,69.07|Z|2548; Riverglades|N|From Gelinda Coppergleam.|
+A Proof of Profit|QID|95934|M|30.21,69.07|Z|2548; Riverglades|N|From Gelinda Coppergleam, east along the hills.|
+A Clear 'em Out|QID|95792|M|30.21,69.07|Z|2548; Riverglades|N|From Gelinda Coppergleam. Clear her cave now, before Southern Watch.|
 C Clear 'em Out|QID|95792|M|30.0,70.0;30.02,72.97|CS|Z|2548; Riverglades|N|Kill 8 Cinderscale Whelps and 4 Cinderscale Warriors in the cave (entrance at 30,70).|S|
 C Proof of Profit|QID|95934|M|30.0,70.0;30.14,73.35|CS|Z|2548; Riverglades|L|271611 1|N|Go straight in, turn left at the little pool at the end and follow the path that spirals up. Use the stone at the very top to get the Cubic Draconia.|
 ; flags: ELITE, optional
-K Scaldaron|ACTIVE|95792|AVAILABLE|95935|M|30.0,70.0;31.48,73.2|CS|Z|2548; Riverglades|L|271612 1|ELITE|N|[color=ff8000]Elite: [/color]Scaldaron (43, two whelp guards) is deep in this cave: drop through the hole in the floor near the top. He respawns every 1-2 hours and drops his head about 1 time in 3. Only fight him with a group that is already here.|S!US|RANK|3|
+K Scaldaron|ACTIVE|95792|AVAILABLE|95935|M|30.0,70.0;30.53,72.33;31.50,73.30|CS|Z|2548; Riverglades|L|271612 1|ELITE|N|[color=ff8000]Elite: [/color]Scaldaron (43, two whelp guards) is deep in this cave: drop through the hole in the floor a little way back down the ramp from the Proof of Profit stone (second waypoint). He respawns every 1-2 hours and drops his head about 1 time in 3. Only fight him with a group that is already here.|S!US|RANK|3|
 ; flags: ELITE, optional
-A Hail the Dragonslayer|QID|95935|M|31.48,73.2|Z|2548; Riverglades|U|271612|O|ELITE|N|If you looted the Head of Scaldaron, right-click it to start this quest.|RANK|3|
+A Hail the Dragonslayer|QID|95935|M|31.50,73.30|Z|2548; Riverglades|U|271612|O|ELITE|N|If you looted the Head of Scaldaron, right-click it to start this quest.|RANK|3|
 C Clear 'em Out|QID|95792|M|30.0,70.0;30.02,72.97|CS|Z|2548; Riverglades|N|Kill 8 Cinderscale Whelps and 4 Cinderscale Warriors in the cave (entrance at 30,70).|US|
 T Clear 'em Out|QID|95792|M|30.21,69.07|Z|2548; Riverglades|N|To Gelinda Coppergleam.|
 T Proof of Profit|QID|95934|M|30.21,69.07|Z|2548; Riverglades|N|To Gelinda Coppergleam.|
