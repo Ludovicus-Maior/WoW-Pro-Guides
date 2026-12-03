@@ -28,7 +28,7 @@ A Clear 'em Out|QID|95792|M|30.21,69.07|Z|2548; Riverglades|N|From Gelinda Coppe
 C Clear 'em Out|QID|95792|M|30.0,70.0;30.02,72.97|CS|Z|2548; Riverglades|N|Kill 8 Cinderscale Whelps and 4 Cinderscale Warriors in the cave (entrance at 30,70).|S|
 C Proof of Profit|QID|95934|M|30.0,70.0;30.14,73.35|CS|Z|2548; Riverglades|L|271611 1|N|Go straight in, turn left at the little pool at the end and follow the path that spirals up. Use the stone at the very top to get the Cubic Draconia.|
 ; flags: ELITE, optional
-K Scaldaron|ACTIVE|95792|AVAILABLE|95935|M|30.0,70.0;30.53,72.33;31.50,73.30|CS|Z|2548; Riverglades|L|271612 1|ELITE|N|[color=ff8000]Elite: [/color]Scaldaron (43, two whelp guards) is deep in this cave: drop through the hole in the floor a little way back down the ramp from the Proof of Profit stone (second waypoint). He respawns every 1-2 hours and drops his head about 1 time in 3. Look for at least two more players or a healer before you fight him.|S!US|RANK|3|
+K Scaldaron|ACTIVE|95792|AVAILABLE|95935|M|30.0,70.0;30.53,72.33;31.50,73.30|CS|Z|2548; Riverglades|L|271612 1|ELITE|N|[color=ff8000]Elite: [/color]Scaldaron (43, two whelp guards) is deep in this cave: drop through the hole in the floor a little way back down the ramp from the Proof of Profit stone (second waypoint). He respawns every 1-2 hours and drops his head about 1 time in 3. Look for at least two more players or a healer before you fight him.|T|Scaldaron|S!US|RANK|3|
 ; flags: ELITE, optional
 A Hail the Dragonslayer|QID|95935|M|31.50,73.30|Z|2548; Riverglades|U|271612|O|ELITE|N|If you looted the Head of Scaldaron, right-click it to start this quest.|RANK|3|
 C Clear 'em Out|QID|95792|M|30.0,70.0;30.02,72.97|CS|Z|2548; Riverglades|N|Kill 8 Cinderscale Whelps and 4 Cinderscale Warriors in the cave (entrance at 30,70).|US|
@@ -69,7 +69,7 @@ T Eyes for the Watchman|QID|94999|M|36.38,75.75|Z|2548; Riverglades|N|To Watcher
 C Gnoll Infestation|QID|94678|M|30.7,66.5;19.7,68.7|CS|Z|2548; Riverglades|N|Kill 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes. There is a camp just north of Gelinda Coppergleam (first waypoint), on your way back west; the biggest camp on your path is in the far west (second waypoint), where the saw blades and Snargl are.|S|RANK|3|
 C Stolen Saws|QID|94931|M|20.8,65.1;19.0,70.6|CS|Z|2548; Riverglades|L|266897 8|N|Loot 8 Saw Blades from the Stolen Tools crates in the western gnoll camps: 6 crates in the north group (first waypoint) and 9 in the big camp (second).|RANK|3|
 ; flags: ELITE, optional
-C Snargl's Snout|QID|94679|ACTIVE|94678|M|16.5,72.7;16.0,73.2|CS|Z|2548; Riverglades|L|265357 1|ELITE|N|[color=ff8000]Elite: [/color]Snargl (40) is in a cave with two Redridge Mystics. Deal with the guards first; he hits hard. Skip him if it is not working: nothing depends on this quest.|S!US|RANK|3|
+C Snargl's Snout|QID|94679|ACTIVE|94678|M|16.5,72.7;16.0,73.2|CS|Z|2548; Riverglades|L|265357 1|ELITE|N|[color=ff8000]Elite: [/color]Snargl (40) is in a cave with two Redridge Mystics. Deal with the guards first; he hits hard. Skip him if it is not working: nothing depends on this quest.|T|Snargl|S!US|RANK|3|
 C Gnoll Infestation|QID|94678|M|30.7,66.5;19.7,68.7|CS|Z|2548; Riverglades|N|Kill 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes. There is a camp just north of Gelinda Coppergleam (first waypoint), on your way to the cave; the biggest camp on your path is in the far west (second waypoint), where the saw blades and Snargl are.|US|RANK|3|
 R Southern Watch|ACTIVE|94678|M|39.57,74.67|Z|2548; Riverglades|N|Go back east to Southern Watch.|RANK|3|
 T Gnoll Infestation|QID|94678|M|39.57,74.67|Z|2548; Riverglades|N|To Cedric Dalton.|RANK|3|
@@ -133,7 +133,7 @@ C Saving Sunnyglade|QID|94877|QO|1|M|51.14,57.21|Z|2548; Riverglades|N|Kill 8 Tw
 C Foreman's Plight|QID|95943|M|51.14,57.21|Z|2548; Riverglades|L|271620 1|N|Head north along the river. The Foreman's Crate is in the broken cart on the field; skip the burnt house.|RANK|3|
 C Saving Sunnyglade|QID|94877|QO|1|M|51.14,57.21|Z|2548; Riverglades|N|Kill 8 Twilight Raiders around the cart while you look for the crate. Plenty camp here.|RANK|3|US|
 ; flags: ELITE, optional
-C WANTED: Ghostmaw|QID|95991|ACTIVE|94618^94992|M|42.49,67.5;64.63,36.23|CS|Z|2548; Riverglades|L|271828 1|ELITE|N|[color=ff8000]Elite: [/color]Ghostmaw (42) swims the whole river and respawns in about 3 minutes. Ghostmaw patrols between these two points. Join a group if one is hunting him; otherwise leave him for later.|S!US|RANK|2|
+C WANTED: Ghostmaw|QID|95991|ACTIVE|94618^94992|M|42.49,67.5;64.63,36.23|CS|Z|2548; Riverglades|L|271828 1|ELITE|N|[color=ff8000]Elite: [/color]Ghostmaw (42) swims the whole river and respawns in about 3 minutes. Ghostmaw patrols between these two points. Join a group if one is hunting him; otherwise leave him for later.|T|Ghostmaw|S!US|RANK|2|
 T Wheeler's Fleeing Steeds|QID|94618|M|53.8,66.4|Z|2548; Riverglades|U|267178|N|Find the Lost Horse north of the Grange and give it the feed.|
 A Rescue Roundup|QID|94992|PRE|94618|M|53.8,66.4|Z|2548; Riverglades|N|From the Lost Horse.|
 T Rescue Roundup|QID|94992|M|54.89,73.0|Z|2548; Riverglades|N|Lead the horse back to Benjy Wheeler at the Grange.|
@@ -173,7 +173,7 @@ R Rog'mar training camps|ACTIVE|95064^95426|M|59.6,37.3|CC|Z|2548; Riverglades|N
 C Preventative Measures|QID|95064|M|59.5,36.9|Z|2548; Riverglades|N|Kill 12 Rog'mar Trainees.|S|
 C Rog'mar Supplies|QID|95426|M|59.9,37.7;61.1,33.4|CS|Z|2548; Riverglades|L|274975 8|N|Loot 8 Rog'mar Supply Crates. Most are among the trainees' tents (first waypoint), a few at the tents further north-east (second). They respawn in about 3 minutes.|
 ; flags: ELITE, optional
-C WANTED: Blademaster Kaijo|QID|95912|AVAILABLE|94829|M|57.58,35.26;59.66,41.56|CS|Z|2548; Riverglades|L|271425 1|ELITE|N|[color=ff8000]Elite: [/color]Kaijo (42) patrols between these two points. One report calls him an easy solo for a level 40 druid: try him if he is up, or leave him for the second pass.|S!US|RANK|2|
+C WANTED: Blademaster Kaijo|QID|95912|AVAILABLE|94829|M|57.58,35.26;59.66,41.56|CS|Z|2548; Riverglades|L|271425 1|ELITE|N|[color=ff8000]Elite: [/color]Kaijo (42) patrols between these two points. One report calls him an easy solo for a level 40 druid: try him if he is up, or leave him for the second pass.|T|Blademaster Kaijo|S!US|RANK|2|
 C Preventative Measures|QID|95064|M|59.5,36.9|Z|2548; Riverglades|N|Kill 12 Rog'mar Trainees.|US|
 
 ; --- L5. Elbrim's Farm and Sunnyglade ---
@@ -206,7 +206,7 @@ T Indiscriminate Purge|QID|95643|M|47.7,47.3|Z|2548; Riverglades|N|To Apprentice
 ; flags: ELITE, optional
 A Cut Off the Heads|QID|95562|PRE|95642&95643|M|47.7,47.3|Z|2548; Riverglades|ELITE|N|[color=ff8000]Elite: [/color]From Apprentice Claire.|
 ; flags: ELITE, optional
-C Cut Off the Heads|QID|95562|ACTIVE|94961|M|44.85,51.2|Z|2548; Riverglades|L|265750 1;265751 1|ELITE|N|[color=ff8000]Elite: [/color]Chogg'Zac (41). From Claire's room drop off the ledge on the right, then turn right into the tunnel. The two Empowered Brutes in front of him are not linked: clear them first. Reported as an easy solo at 40; both heads are needed and neither is a certain drop.|S!US|
+C Cut Off the Heads|QID|95562|ACTIVE|94961|M|44.85,51.2|Z|2548; Riverglades|L|265750 1;265751 1|ELITE|N|[color=ff8000]Elite: [/color]Chogg'Zac (41). From Claire's room drop off the ledge on the right, then turn right into the tunnel. The two Empowered Brutes in front of him are not linked: clear them first. Reported as an easy solo at 40; both heads are needed and neither is a certain drop.|T|Chogg'Zac|S!US|
 ; flags: ELITE, optional
 t Cut Off the Heads|QID|95562|M|47.7,47.3|Z|2548; Riverglades|ELITE|N|To Apprentice Claire.|
 ; flags: optional (behind elite 95562)
@@ -285,7 +285,7 @@ C Saltwater Savages|QID|95118|M|72.9,64.8;75.8,73.0|CS|Z|2548; Riverglades|N|Kil
 C A Taste of the Sea|QID|95121|M|72.9,64.8;75.8,73.0|CS|Z|2548; Riverglades|L|268344 12|N|Loot 12 Saltwater Murloc Eyes from the shore murlocs (about 1 in 3 from Tideskimmers and 1 in 4 from Oracles and Warriors; a kill can give two). Same two murloc groups.|S|RANK|2|
 C A Taste of the Sea|QID|95121|M|73.9,63.2;74.7,75.1|CS|Z|2548; Riverglades|L|268345 6|N|Loot Sand Crawler Meat from Sand Crawlers (about 2 in 5) and Shore Crawlers (1 in 5): they are on the same two stretches of beach as the murlocs.|S|RANK|2|
 ; flags: ELITE, optional
-C WANTED: Old Rot-Chum|QID|95120|ACTIVE|95118^95121|M|77.22,72.78|Z|2548; Riverglades|L|268341 1|ELITE|N|[color=ff8000]Elite: [/color]Old Rot-Chum (42) stands in the bigger, climbable murloc hut on the eastern island with three murlocs around the fire. 3 minute respawn. Group up if others are here.|S!US|RANK|2|
+C WANTED: Old Rot-Chum|QID|95120|ACTIVE|95118^95121|M|77.22,72.78|Z|2548; Riverglades|L|268341 1|ELITE|N|[color=ff8000]Elite: [/color]Old Rot-Chum (42) stands in the bigger, climbable murloc hut on the eastern island with three murlocs around the fire. 3 minute respawn. Group up if others are here.|T|Old Rot-Chum|S!US|RANK|2|
 C A Taste of the Sea|QID|95121|M|73.9,63.2;74.7,75.1|CS|Z|2548; Riverglades|L|268345 6|N|Loot Sand Crawler Meat from Sand Crawlers (about 2 in 5) and Shore Crawlers (1 in 5): they are on the same two stretches of beach as the murlocs.|US|RANK|2|
 C A Taste of the Sea|QID|95121|M|72.9,64.8;75.8,73.0|CS|Z|2548; Riverglades|L|268344 12|N|Loot 12 Saltwater Murloc Eyes from the shore murlocs (about 1 in 3 from Tideskimmers and 1 in 4 from Oracles and Warriors; a kill can give two). Same two murloc groups.|US|RANK|2|
 C Saltwater Savages|QID|95118|M|72.9,64.8;75.8,73.0|CS|Z|2548; Riverglades|N|Kill 8 Murloc Oracles and 8 Murloc Warriors on the southern Eastwind Shore. The murlocs are in two big groups on your loop: around the skinning rack where you found the Painted Hide (first waypoint) and down the coast near Old Rot-Chum (second).|US|RANK|2|
@@ -304,7 +304,7 @@ C Unfriendly Competition|QID|95119|M|83.3,43.5;86.5,37.5|CS|Z|2548; Riverglades|
 C Smuggler's Paradise|QID|95288|M|83.3,43.5;86.5,37.5|CS|Z|2548; Riverglades|L|268796 8|N|Loot 8 Smuggled Goods from Eastsea Buccaneers and Musketeers (about 1 in 4). The Eastsea pirates on the beach before the main camp (first waypoint) are usually enough; the main camp (second) is a little further on if others are killing them.|US|RANK|2|
 ; flags: COORDS INFERRED
 C Goes Down Smooth|QID|95988|M|82.2,47.3;87.8,40.0|CS|Z|2548; Riverglades|L|271650 3|N|Loot Crawler Spittle from Shore Crawlers (about 1 in 9, so expect a lot of kills). The nearest are on the beach north of the port (first waypoint), where you also find the first pirates; there are more beside the main Eastsea camp (second) and north of it at 87,30 if you run short.|US|RANK|3|
-C WANTED: Trapclaw|QID|95254|M|86.2,49.2;80.4,52.8|CS|Z|2548; Riverglades|L|268586 1|N|Trapclaw (42, not elite) walks the sea floor east of the docks, from about 87,50 south-west toward the port. Trapclaw patrols between these two points. Long respawn: you may have to wait.|RANK|2|
+C WANTED: Trapclaw|QID|95254|M|86.2,49.2;80.4,52.8|CS|Z|2548; Riverglades|L|268586 1|N|Trapclaw (42, not elite) walks the sea floor east of the docks, from about 87,50 south-west toward the port. Trapclaw patrols between these two points. Long respawn: you may have to wait.|T|Trapclaw|RANK|2|
 R Powderfuse Port|ACTIVE|95988^95119^95288^95254|M|78.3,53.5|Z|2548; Riverglades|N|Return to Powderfuse Port.|RANK|2|
 T Goes Down Smooth|QID|95988|M|78.77,53.98|Z|2548; Riverglades|N|To Innkeeper Zizplink.|RANK|3|
 A Drink Up!|QID|95957|PRE|95988|M|78.77,53.98|Z|2548; Riverglades|N|From Innkeeper Zizplink.|RANK|3|
@@ -343,7 +343,7 @@ T A Miner Problem|QID|96015|M|30.71,49.06|Z|2548; Riverglades|N|To Sergeant Rift
 ; flags: ELITE, optional
 A Bring Me His Head|QID|94890|PRE|94888&94889|LVL|38|M|30.71,49.06|Z|2548; Riverglades|ELITE|N|[color=ff8000]Elite: [/color]From Sergeant Riftan.|
 ; flags: ELITE, optional
-C Bring Me His Head|QID|94890|ACTIVE|94907|M|25.95,44.24|Z|2548; Riverglades|L|265837 1|ELITE|N|[color=ff8000]Elite: [/color]Overlord Kilgar (46). Bring a group. His head opens two dungeon quests and a Stormwind delivery, so take any group that forms; if none does, go on.|S!US|
+C Bring Me His Head|QID|94890|ACTIVE|94907|M|25.95,44.24|Z|2548; Riverglades|L|265837 1|ELITE|N|[color=ff8000]Elite: [/color]Overlord Kilgar (46). Bring a group. His head opens two dungeon quests and a Stormwind delivery, so take any group that forms; if none does, go on.|T|Overlord Kilgar|S!US|
 ; flags: ELITE, optional
 t Bring Me His Head|QID|94890|M|30.71,49.06|Z|2548; Riverglades|ELITE|N|To Sergeant Riftan.|
 ; flags: optional (behind elite 94890)
@@ -372,9 +372,9 @@ r Sell and Repair|ACTIVE|96125|M|64.33,82.01|Z|2548; Riverglades|N|Sell and repa
 
 ; --- L10. Last circuit: Krol'dok Stronghold, Rog'mar north, Bolder'ok, Eastsea pirates, south shore ---
 ; flags: ELITE, optional
-C Bring Me His Head|QID|94890|ACTIVE|96125|M|25.95,44.24|Z|2548; Riverglades|L|265837 1|ELITE|N|[color=ff8000]Elite: [/color]Before the run: if your Krol'dok group will help, kill Overlord Kilgar (46) first. The guide then sends you to Sergeant Riftan to hand in his head and take Twilight Mementos for the run. Eye of Mugg is given only by Demar Brant in Farholde Keep once the head is handed in: fetch it before the run only if your group will wait for that trip; the guide does not send you there. Without a group, go on: this reminder ends at Bolder'ok.|S!US|RANK|2|
+C Bring Me His Head|QID|94890|ACTIVE|96125|M|25.95,44.24|Z|2548; Riverglades|L|265837 1|ELITE|N|[color=ff8000]Elite: [/color]Before the run: if your Krol'dok group will help, kill Overlord Kilgar (46) first. The guide then sends you to Sergeant Riftan to hand in his head and take Twilight Mementos for the run. Eye of Mugg is given only by Demar Brant in Farholde Keep once the head is handed in: fetch it before the run only if your group will wait for that trip; the guide does not send you there. Without a group, go on: this reminder ends at Bolder'ok.|T|Overlord Kilgar|S!US|RANK|2|
 ; flags: ELITE, optional
-C Bring Me His Head|QID|94890|ACTIVE|94984|M|25.95,44.24|Z|2548; Riverglades|L|265837 1|ELITE|N|[color=ff8000]Elite: [/color]Before the run: if your Krol'dok group will help, kill Overlord Kilgar (46) first. The guide then sends you to Sergeant Riftan to hand in his head and take Twilight Mementos for the run. Eye of Mugg is given only by Demar Brant in Farholde Keep once the head is handed in: fetch it before the run only if your group will wait for that trip; the guide does not send you there. Without a group, go on.|S!US|RANK|-1|
+C Bring Me His Head|QID|94890|ACTIVE|94984|M|25.95,44.24|Z|2548; Riverglades|L|265837 1|ELITE|N|[color=ff8000]Elite: [/color]Before the run: if your Krol'dok group will help, kill Overlord Kilgar (46) first. The guide then sends you to Sergeant Riftan to hand in his head and take Twilight Mementos for the run. Eye of Mugg is given only by Demar Brant in Farholde Keep once the head is handed in: fetch it before the run only if your group will wait for that trip; the guide does not send you there. Without a group, go on.|T|Overlord Kilgar|S!US|RANK|-1|
 ; flags: DUNGEON, optional
 N Krol'dok Stronghold|AVAILABLE|94981|M|37.45,37.3|Z|2548; Riverglades|DUNGEON|N|[color=e6cc80]Dungeon: Krol'dok Stronghold[/color]\nIf you have a group, run it now (5 players, best at 43 or higher). The entrance is north-east of Sergeant Riftan's camp. If no group forms, check this step off and move on; come back if one forms before you leave the zone.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|RANK|2|
 ; flags: DUNGEON, optional
@@ -404,13 +404,13 @@ A Lingering Essence|QID|94997|PRE|94983|LVL|38|M|30.71,49.06|Z|2548; Riverglades
 ; flags: MOB LEVEL UNKNOWN
 C Upstream Contamination|QID|96085|M|59.42,29.3|Z|2548; Riverglades|N|Head to the head of the river, north of the Rog'mar training camps, and kill Krek the Noxious.|RANK|3|
 ; flags: ELITE, optional
-K Komuk|ACTIVE|96125^96126^94927|AVAILABLE|94926|M|66.39,38.18;73.02,32.56|CS|Z|2548; Riverglades|L|266889 1|ELITE|N|[color=ff8000]Elite: [/color]Komuk (45, two Bolder'ok Brutes) patrols between these two points. Join a group if one is on him. His warmaul starts a quest.|S!US|RANK|3|
+K Komuk|ACTIVE|96125^96126^94927|AVAILABLE|94926|M|66.39,38.18;73.02,32.56|CS|Z|2548; Riverglades|L|266889 1|ELITE|N|[color=ff8000]Elite: [/color]Komuk (45, two Bolder'ok Brutes) patrols between these two points. Join a group if one is on him. His warmaul starts a quest.|T|Komuk|S!US|RANK|3|
 ; flags: ELITE, optional
 A Drop the Hammer|QID|94926|LVL|38|M|73.02,32.56;66.39,38.18|CS|Z|2548; Riverglades|U|266889|O|ELITE|N|If you looted Komuk's Warmaul, right-click it to start this quest. Komuk patrols between these two points.|RANK|3|
 R Bolder'ok|ACTIVE|96125|M|68.5,12.85|Z|2548; Riverglades|N|Head north to the ogre town of Bolder'ok.|RANK|2|
 T In Need of Relief|QID|96125|M|68.5,12.85|Z|2548; Riverglades|N|To Dunston Willis, held among the ogres.|RANK|2|
 A An Ogre's Captive|QID|96126|PRE|96125|LVL|38|M|68.5,12.85|Z|2548; Riverglades|N|From Dunston Willis.|RANK|2|
-C An Ogre's Captive|QID|96126|M|67.2,15.21;66.19,21.03|CS|Z|2548; Riverglades|L|272190 1|N|Kill Gronok the Butcher (44) in one of the big ogre buildings and loot Gronok's Key. Gronok patrols between these two points. A second ogre near the door comes with him.|RANK|2|
+C An Ogre's Captive|QID|96126|M|67.2,15.21;66.19,21.03|CS|Z|2548; Riverglades|L|272190 1|N|Kill Gronok the Butcher (44) in one of the big ogre buildings and loot Gronok's Key. Gronok patrols between these two points. A second ogre near the door comes with him.|T|Gronok the Butcher|RANK|2|
 T An Ogre's Captive|QID|96126|M|68.5,12.85|Z|2548; Riverglades|N|To Dunston Willis.|RANK|2|
 A Dunston Checks Out|QID|94927|PRE|96126|LVL|38|M|68.5,12.85|Z|2548; Riverglades|N|From Dunston Willis. If he is not there someone else is escorting him: wait, it can take 10 minutes.|RANK|2|
 ; flags: MECHANICS UNVERIFIED
