@@ -129,7 +129,9 @@ A Coyote Huntin'|QID|94617|PRE|94615|M|54.89,73.0|Z|2548; Riverglades|N|From Ben
 A Wheeler's Fleeing Steeds|QID|94618|PRE|94615|M|54.89,73.0|Z|2548; Riverglades|N|From Benjy Wheeler.|
 C Coyote Huntin'|QID|94617|M|55.14,83.18;55.01,87.4|CS|Z|2548; Riverglades|L|265738 1|N|Kill Sootfur in the coyote den and loot his pelt. The quest text says west; the den is due south. Sootfur patrols between these two points.|T|Sootfur|
 T Coyote Huntin'|QID|94617|M|54.89,73.0|Z|2548; Riverglades|N|To Benjy Wheeler.|
+C Saving Sunnyglade|QID|94877|QO|1|M|51.14,57.21|Z|2548; Riverglades|N|Kill 8 Twilight Raiders around the cart while you look for the crate. Plenty camp here.|RANK|3|S|
 C Foreman's Plight|QID|95943|M|51.14,57.21|Z|2548; Riverglades|L|271620 1|N|Head north along the river. The Foreman's Crate is in the broken cart on the field; skip the burnt house.|RANK|3|
+C Saving Sunnyglade|QID|94877|QO|1|M|51.14,57.21|Z|2548; Riverglades|N|Kill 8 Twilight Raiders around the cart while you look for the crate. Plenty camp here.|RANK|3|US|
 ; flags: ELITE, optional
 C WANTED: Ghostmaw|QID|95991|ACTIVE|94618^94992|M|42.49,67.5;64.63,36.23|CS|Z|2548; Riverglades|L|271828 1|ELITE|N|[color=ff8000]Elite: [/color]Ghostmaw (42) swims the whole river and respawns in about 3 minutes. Ghostmaw patrols between these two points. Join a group if one is hunting him; otherwise leave him for later.|S!US|RANK|2|
 T Wheeler's Fleeing Steeds|QID|94618|M|53.8,66.4|Z|2548; Riverglades|U|267178|N|Find the Lost Horse north of the Grange and give it the feed.|
