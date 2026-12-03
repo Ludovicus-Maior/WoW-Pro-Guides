@@ -136,7 +136,8 @@ C Saving Sunnyglade|QID|94877|QO|1|M|51.14,57.21|Z|2548; Riverglades|N|Kill 8 Tw
 C WANTED: Ghostmaw|QID|95991|ACTIVE|94618^94992|M|42.49,67.5;64.63,36.23|CS|Z|2548; Riverglades|L|271828 1|ELITE|N|[color=ff8000]Elite: [/color]Ghostmaw (42) swims the whole river and respawns in about 3 minutes. Ghostmaw patrols between these two points. Join a group if one is hunting him; otherwise leave him for later.|T|Ghostmaw|S!US|RANK|2|
 T Wheeler's Fleeing Steeds|QID|94618|M|53.8,66.4|Z|2548; Riverglades|U|267178|N|Find the Lost Horse north of the Grange and give it the feed.|
 A Rescue Roundup|QID|94992|PRE|94618|M|53.8,66.4|Z|2548; Riverglades|N|From the Lost Horse.|
-T Rescue Roundup|QID|94992|M|54.89,73.0|Z|2548; Riverglades|N|Lead the horse back to Benjy Wheeler at the Grange.|
+A Rescue Roundup|QID|94992|PRE|94618|M|53.8,66.4|Z|2548; Riverglades|N|[color=CC00FF]QUEST FAILED [/color]\nAbandon Rescue Roundup, then take it again from the Lost Horse north of the Grange.|FAIL|
+T Rescue Roundup|QID|94992|M|54.89,73.0|Z|2548; Riverglades|N|Lead the horse back to Benjy Wheeler at the Grange. Stay with it: mounting up and riding ahead fails the quest.|
 H Farholde Keep|ACTIVE|95156^95943|M|65.0,82.0|Z|2548; Riverglades|N|Hearth to Farholde Keep. If your hearthstone is on cooldown, follow the road east instead: a short way, about a minute and a half on foot.|
 T Stuff 'Em and Stick 'Em|QID|95156|M|66.15,79.62|Z|2548; Riverglades|N|To Ember Bladewhisper.|
 A The Sharpest of Blades|QID|95184|PRE|95156|M|66.15,79.62|Z|2548; Riverglades|N|From Ember Bladewhisper. It needs 8 Solid Sharpening Stones. If you do not have them, check this step off instead of accepting: the guide then skips the hand-in too.|
