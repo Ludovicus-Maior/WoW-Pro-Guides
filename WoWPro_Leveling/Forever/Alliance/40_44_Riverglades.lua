@@ -23,7 +23,7 @@ R Bristle Hills|AVAILABLE|95147|M|44.0,8.0|Z|1433; Redridge Mountains|N|Take the
 
 ; --- L1. South-west start: Bristle Hills, Southern Watch, Logging Camp, Mudfin river ---
 A The Lost Scout|QID|95147|M|23.66,67.82|Z|2548; Riverglades|N|From Scout Bolain, a short way east of where you come in. Go past the gnolls for now: their quest comes from Southern Watch.|
-A Clear 'em Out|QID|95792|M|30.21,69.07|Z|2548; Riverglades|N|From Gelinda Coppergleam, east along the hills. Her cave is just south of her: you clear it now, before Southern Watch.|
+A Clear 'em Out|QID|95792|M|30.21,69.07|Z|2548; Riverglades|N|From Gelinda Coppergleam, east along the hills. Clear her cave now, before Southern Watch.|
 A Proof of Profit|QID|95934|M|30.21,69.07|Z|2548; Riverglades|N|From Gelinda Coppergleam.|
 C Clear 'em Out|QID|95792|M|30.0,70.0;30.02,72.97|CS|Z|2548; Riverglades|N|Kill 8 Cinderscale Whelps and 4 Cinderscale Warriors in the cave (entrance at 30,70).|S|
 C Proof of Profit|QID|95934|M|30.0,70.0;30.14,73.35|CS|Z|2548; Riverglades|L|271611 1|N|Go straight in, turn left at the little pool at the end and follow the path that spirals up. Use the stone at the very top to get the Cubic Draconia.|
