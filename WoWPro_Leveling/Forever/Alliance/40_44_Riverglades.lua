@@ -48,13 +48,13 @@ A Hats Off|QID|94923|M|43.33,82.68|Z|2548; Riverglades|N|From Robbie Holmsby.|RA
 A Eyes for the Watchman|QID|94999|M|43.43,82.42|Z|2548; Riverglades|N|From Eleanor Holmsby.|RANK|3|
 C Hats Off|QID|94923|M|49.28,78.65|Z|2548; Riverglades|L|266884 1|N|Robbie's Hat is in a Hollow Clam Shell on the river bank east of the house, among the murlocs. Kill only what is in your way: you come back here shortly with three quests for this stretch of river.|RANK|3|
 A If a Tree Falls, and No One Hears...|QID|94857|M|46.1,71.02|Z|2548; Riverglades|N|From Curly, north along the river.|RANK|3|
-R Turner's Logging Camp|ACTIVE|94857|M|41.3,63.7|Z|2548; Riverglades|N|Head north-west to Turner's Logging Camp.|RANK|3|
-T If a Tree Falls, and No One Hears...|QID|94857|M|41.41,64.46|Z|2548; Riverglades|N|To Hurley.|RANK|3|
+T If a Tree Falls, and No One Hears...|QID|94857|M|41.41,64.46|Z|2548; Riverglades|N|To Hurley, north-west at Turner's Logging Camp.|RANK|3|
 A Unsavory Plant Food|QID|94842|M|41.18,62.92|Z|2548; Riverglades|N|From Halligan Turner.|RANK|3|
 A Stolen Saws|QID|94931|M|41.18,62.92|Z|2548; Riverglades|N|From Halligan Turner.|RANK|3|
 A Helping Hands|QID|94861|PRE|94857|M|41.41,64.46|Z|2548; Riverglades|N|From Hurley.|RANK|3|
+A Helping Hands|QID|94861|PRE|94857|M|41.41,64.46|Z|2548; Riverglades|N|[color=CC00FF]QUEST FAILED [/color]\nAbandon Helping Hands, then take it again from Hurley at the Logging Camp.|FAIL|RANK|3|
 ; flags: MECHANICS UNVERIFIED
-C Helping Hands|QID|94861|M|46.1,71.02|Z|2548; Riverglades|N|Go with Hurley to save Curly.|RANK|3|
+C Helping Hands|QID|94861|M|46.1,71.02|Z|2548; Riverglades|N|Escort Hurley to Curly, then fend off the Freshwater Crocolisks until the quest completes.|RANK|3|
 R Wheeler's Grange|AVAILABLE|94614|M|54.89,73.0|Z|2548; Riverglades|N|From Curly, cross the river east to Wheeler's Grange for one more murloc quest before you start killing.|RANK|3|
 A Freshwater Fiends|QID|94614|M|54.89,73.0|Z|2548; Riverglades|N|From Benjy Wheeler. His horse trouble needs a quest from Farholde Keep first; you come back for it.|RANK|3|
 C Freshwater Fiends|QID|94614|M|50.3,78.4|Z|2548; Riverglades|N|Kill 8 Mudfin Oracles and 8 Mudfin Warriors. Nearly all the Mudfin on this side of the zone are on the stretch of river around this waypoint, south-west of the Grange.|S|RANK|3|
