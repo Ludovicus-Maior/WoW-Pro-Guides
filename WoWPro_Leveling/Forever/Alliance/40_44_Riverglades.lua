@@ -127,7 +127,7 @@ C Foal Play|QID|94615|M|54.53,78.08|Z|2548; Riverglades|L|267223 1|N|Click the T
 T Foal Play|QID|94615|M|54.89,73.0|Z|2548; Riverglades|N|To Benjy Wheeler.|
 A Coyote Huntin'|QID|94617|PRE|94615|M|54.89,73.0|Z|2548; Riverglades|N|From Benjy Wheeler.|
 A Wheeler's Fleeing Steeds|QID|94618|PRE|94615|M|54.89,73.0|Z|2548; Riverglades|N|From Benjy Wheeler.|
-C Coyote Huntin'|QID|94617|M|55.14,83.18;55.01,87.4|CS|Z|2548; Riverglades|L|265738 1|N|Kill Sootfur in the coyote den and loot his pelt. The quest text says west; the den is due south. Sootfur patrols between these two points.|
+C Coyote Huntin'|QID|94617|M|55.14,83.18;55.01,87.4|CS|Z|2548; Riverglades|L|265738 1|N|Kill Sootfur in the coyote den and loot his pelt. The quest text says west; the den is due south. Sootfur patrols between these two points.|T|Sootfur|
 T Coyote Huntin'|QID|94617|M|54.89,73.0|Z|2548; Riverglades|N|To Benjy Wheeler.|
 C Foreman's Plight|QID|95943|M|51.14,57.21|Z|2548; Riverglades|L|271620 1|N|Head north along the river. The Foreman's Crate is in the broken cart on the field; skip the burnt house.|RANK|3|
 ; flags: ELITE, optional
