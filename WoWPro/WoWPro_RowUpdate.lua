@@ -1076,8 +1076,6 @@ local function BuildTargetMacro(target)
         "\n/tm [@target,exists,nodead] 0\n/tm [@target,exists,nodead] 8"
 end
 
-end
-
 -- Helper: Setup secured overlay for target button
 local function SetupTargetSecuredOverlay(currentRow, macroText)
     if InCombatLockdown() then
