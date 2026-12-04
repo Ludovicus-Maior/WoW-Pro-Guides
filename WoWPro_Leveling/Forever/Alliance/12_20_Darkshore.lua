@@ -347,7 +347,10 @@ U The Blackwood Corrupted|ACTIVE|4763|M|50.65,34.99|Z|1439; Darkshore|L|12342|N|
 U The Blackwood Corrupted|ACTIVE|4763|M|51.79,33.46|Z|1439; Darkshore|L|12343|N|Interact with the Blackwood Nut Stores. Be prepared for 1 or 2 Furbolgs to spawn when you loot.|
 U The Blackwood Corrupted|ACTIVE|4763|M|52.88,33.39|Z|1439; Darkshore|L|12341|N|Interact with the Blackwood Fruit Stores. Be prepared for 1 or 2 Furbolgs to spawn when you loot.|
 
-C The Blackwood Corrupted|QID|4763|M|52.50,33.50|Z|1439; Darkshore|N|Clear the furbolgs at the center of the camp and use your Filled Cleansing Bowel on the bonfire, all the furbolgs near by will run to the bonfire but don't panic. \nA hostile Satyr named Xabraxxis will spawn who you need to kill and then loot his bag. \nDo note, if you die you have a short amount of time to run back before he despawns. Otherwise you will have to abandon and start the quest again in Auberdine or wait for someone else to spawn him. \nYou do not have be the one to kill him to get the bag. As long as you are there when he dies and get to it before it despawns.|U|12347|
+C The Blackwood Corrupted|QID|4763|M|52.50,33.50|Z|1439; Darkshore|N|Clear the furbolgs at the center of the camp and use your Filled Cleansing Bowl on the bonfire, all the furbolgs near by will run to the bonfire but don't panic. \nA hostile Satyr named Xabraxxis will spawn who you need to kill and then loot his bag. \nDo note, if you die you have a short amount of time to run back before he despawns. Otherwise you will have to abandon and start the quest again in Auberdine or wait for someone else to spawn him. \nYou do not have be the one to kill him to get the bag. As long as you are there when he dies and get to it before it despawns.|U|12347|
+
+N Trash the bowl|QID|4763|N|Filled Cleansing Bowl, it is no longer needed and wastes bag space. Check off this step when done.|ITEM|12347|
+
 C Fruit of the Sea|QID|1138|M|50.00,22.00|Z|1439; Darkshore|N|Kill Reef Crawlers and Encrusted Tide Crawlers until you have 6 Fine Crab Chunks.|US|
 
 ; -- Druid class quest line for swim form
@@ -359,10 +362,10 @@ C Gyromast's Retrieval|QID|2098|QO|3|N|Kill Raging Reef Crawlers until you find 
 C Mathystra Relics|QID|951|QO|1|M|59.55,15.66|Z|1439; Darkshore|N|Look for the relics on the ground in the area of the Ruins of Mathystra.|S|NC|
 C Swelling Forces|QID|98013|M|43.54,76.69|Z|1439; Darkshore|QO|1;2;3|N|Kill Stormscale Myrmidon, Sorceress, and Warriors.|S|
 
-l Baron Marinous|ACTIVE|98013|N|Kill nagas and collect 20 Mathystral Amulet Fragment Mathystral Amulet Fragment.|L|279276 20|ITEM|279276|
-N Baron Marinous|ACTIVE|98013|N|Combine the fragments into an amulet.|U|279276|NC|
-N Baron Marinous|ACTIVE|98013|M|59.2,22.6|Z|1439; Darkshore|N|Use amulet at Fathom Stone (same structure type as BFD entrance). This spawns an elite elemental named Baron Marinous.|U|279275|NC|
-K Baron Marinous|AVAILABLE|98028|M|59.2,22.6|Z|1439; Darkshore|N|Kill Baron Marious and loot the Clouded Water Globe to start a new quest.|L|279275|ITEM|279275|
+l Baron Marinous|AVAILABLE|98028|N|Kill nagas and collect 20 Mathystral Amulet Fragment Mathystral Amulet Fragment.|L|279276 20|ITEM|279276|
+N Baron Marinous|AVAILABLE|98028|N|Combine the fragments into an amulet.|U|279276|L|279277|ITEM|279277|NC|
+N Baron Marinous|AVAILABLE|98028|M|59.09,22.93|Z|1439; Darkshore|N|Use amulet at Fathom Stone (bottom of the stairs, only shows when you have an amulet). This spawns an elite elemental named Baron Marinous. Note: The Amulet is a one-use item, if you don't kill him, you will need to loot fragments to make a new one.|U|279277|NC|
+K Baron Marinous|AVAILABLE|98028|M|59.09,22.93|Z|1439; Darkshore|N|Kill Baron Marious (21 Elite) and loot the Clouded Water Globe to start a new quest.|L|279275|ITEM|279275|
 A Baron Marinous|QID|98028|M|59.2,22.6|Z|1439; Darkshore|N|Get the quest from the Clouded Water Globe.|U|279275|
 
 C Gyromast's Retrieval|QID|2098|QO|1|M|58.45,13.34|Z|1439; Darkshore|N|Head east of Gelkak Gyromast and slay Giant Foreststrider until you get Top of Gelkak's Key.|
@@ -371,11 +374,11 @@ A Gyromast's Revenge|QID|2078|PRE|2098|M|56.7,13.5|Z|1439; Darkshore|N|From Gelk
 C Gyromast's Revenge|QID|2078|QO|1|M|55.8,18.2|Z|1439; Darkshore|N|Robot will attack you as you are about to finish quest. Be ready. He is a level 20 elite. You will probably need a group.|
 T Gyromast's Revenge|QID|2078|M|56.7,13.5|Z|1439; Darkshore|N|To Gelkak Gyromast.|
 
-N Trash the key|QID|951|N|Destroy Gyromast's Key, it is useless and wastes precious bag space. Check off this step when done.|
+N Trash the key|QID|2078|N|Destroy Gyromast's Key, it is useless and wastes precious bag space. Check off this step when done.|
 
 C Mathystra Relics|QID|951|QO|1|M|59.55,15.66|Z|1439; Darkshore|N|Look for the relics on the ground in the area of the Ruins of Mathystra.|US|NC|
 C Swelling Forces|QID|98013|M|43.54,76.69|Z|1439; Darkshore|QO|1;2;3|N|Kill Stormscale Myrmidon, Sorceress, and Warriors.|US|
-C Holy Diver|QID|87760|M|50.0,13.4|Z|1439; Darkshore|QO|1|N|Kill Stormscale Beastmistress and loot her Rod of Deep Dominion.|
+C Holy Diver|QID|87760|M|49.57,13.86|Z|1439; Darkshore|QO|1|N|Kill Stormscale Beastmistress and loot her Rod of Deep Dominion.|
 
 H Auberdine|ACTIVE|87760|N|Hearth or run back to Auberdine.|
 
@@ -427,13 +430,18 @@ T Swelling Forces|QID|98013|M|43.74,76.49|Z|1439; Darkshore|N|To Arbal.|
 
 L Book: The Powers Below|QID|968|M|38.64,87.33|Z|1439; Darkshore|L|5352|N|If you haven't gotten the book yet you can grind here one last time as we will be moving to Ironforge next where the quest turn in is. Otherwise go ahead and skip again.|
 
-N Next steps|QID|942|N|At this point, you should be done with every zone in the zone. The guide from this point will direct you on how to travel to Ironforge to turn in the Prospector and Powers Below quests. If you are already 20+ and do not wish to go to Ironforge yet you can finish the guide here and move to Ashenvale.|
+N Next steps|QID|942|N|At this point, you should be done with every quest in the zone. The guide from this point will direct you on how to travel to Ironforge to turn in the Prospector and Powers Below (if you have it) quests. If you are already 20+ and do not wish to go to Ironforge yet you can finish the guide here and move to Ashenvale.|
 
 H Auberdine|ACTIVE|942|N|Hearth back to Auberdine or run to Astranaar and fly back to Auberdine.|
+
+A Unrequited Love|QID|98461|M|37.44,41.84|Z|1439; Darkshore|N|From Archaeologist Hollee.|
+
 b Wetlands|ACTIVE|942|M|32.42,43.74|Z|1439; Darkshore|N|Get on the boat to Menethil Harbor (read the sign post).|
 f Menethil Harbor, Wetlands|ACTIVE|942|M|9.48,59.68|Z|1437;Wetlands|N|Grab the flightpath.|TAXI|-Menethil Harbor|
 
 T The Absent Minded Prospector|QID|942|M|10.84,60.43|Z|1437;Wetlands|N|To Archaeologist Flagongut, on the 2nd floor of the Deepwater Tavern. Don't take follow up, too high level for now.|
+
+T Unrequited Love|QID|98461|M|11.6,52.2|Z|1437; Wetlands|N|To Tarrel Rockweaver.|
 
 F Ironforge|AVAILABLE|971|N|Fly to Ironforge|TAXI|Ironforge|
 
