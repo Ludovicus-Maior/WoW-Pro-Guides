@@ -576,9 +576,10 @@ end
 
 function WoWPro:RESET()
     -- Lets try to get things back on track
+    -- WoWProData is the actual SavedVariable behind the AceDB object (WoWProDB)
+    _G.WoWProData = nil
     WoWProDB = nil
     WoWProCharDB = nil
-    WoWPro:OnInitialize()
     _G.ReloadUI()
 end
 
