@@ -374,12 +374,23 @@ function WoWPro:BackgroundSet()
 
     if BB and BB.SetBackdrop then
         BB:SetBackdrop({
-            bgFile   = Profile.bgtexture,
+            bgFile   = Profile.buttonbarbgtexture,
             edgeFile = Profile.buttonbarbordertexture,
             tile     = true,
             tileSize = 16,
             edgeSize = 16,
             insets   = { left = 4, right = 3, top = 4, bottom = 3 }
+        })
+    end
+
+    if TB and TB.SetBackdrop then
+        TB:SetBackdrop({
+            bgFile   = Profile.titlebgtexture,
+            edgeFile = Profile.titlebarbordertexture,
+            edgeSize = Profile.titlebarborderedgesize,
+            tile     = true,
+            tileSize = 16,
+            insets   = { left = 0, right = 0, top = 0, bottom = 0 }
         })
     end
 
@@ -396,7 +407,7 @@ function WoWPro:BackgroundSet()
 
     if GF and GF.SetBackdrop then
         GF:SetBackdrop({
-            bgFile   = Profile.bgtexture,
+            bgFile   = Profile.guidebgtexture,
             edgeFile = Profile.guidebordertexture,
             tile     = true,
             tileSize = 16,
@@ -416,10 +427,10 @@ function WoWPro:BackgroundSet()
 
     if BB and type(BB.SetBackdropColor) == "function" then
         BB:SetBackdropColor(
-            Profile.bgcolor[1],
-            Profile.bgcolor[2],
-            Profile.bgcolor[3],
-            0
+            Profile.buttonbarbgcolor[1],
+            Profile.buttonbarbgcolor[2],
+            Profile.buttonbarbgcolor[3],
+            Profile.buttonbarbgcolor[4]
         )
     end
 
@@ -445,10 +456,10 @@ function WoWPro:BackgroundSet()
 
     if GF and type(GF.SetBackdropColor) == "function" then
         GF:SetBackdropColor(
-            Profile.bgcolor[1],
-            Profile.bgcolor[2],
-            Profile.bgcolor[3],
-            0
+            Profile.guidebgcolor[1],
+            Profile.guidebgcolor[2],
+            Profile.guidebgcolor[3],
+            Profile.guidebgcolor[4]
         )
     end
 
@@ -463,6 +474,9 @@ function WoWPro:BackgroundSet()
     end
     if BB and type(BB.SetBackdropBorderColor) == "function" then
         BB:SetBackdropBorderColor(1, 1, 1, Profile.buttonbarborder and 1 or 0)
+    end
+    if TB and type(TB.SetBackdropBorderColor) == "function" then
+        TB:SetBackdropBorderColor(1, 1, 1, Profile.titlebarborder and 1 or 0)
     end
     if GF and type(GF.SetBackdropBorderColor) == "function" then
         GF:SetBackdropBorderColor(1, 1, 1, Profile.guideborder and 1 or 0)
@@ -492,7 +506,7 @@ function WoWPro:SetRowBackdrop(row)
     if not row or not row.SetBackdrop then return end
     local Profile = WoWProDB.profile
     local sticky = row.index and WoWPro.sticky and WoWPro.sticky[row.index]
-    local texture = sticky and (Profile.stickytexture or Profile.bgtexture) or Profile.bgtexture
+    local texture = sticky and (Profile.stickytexture or Profile.guidebgtexture) or Profile.guidebgtexture
     local color = sticky and Profile.stickycolor or Profile.bgcolor
 
     row:SetBackdrop({
@@ -877,6 +891,7 @@ function WoWPro.CustomizeFrames()
     WoWPro.DragSet()
     WoWPro:ButtonBarSet()
     WoWPro:TitleBarSet()
+    WoWPro:StickyHeaderSet()
     if WoWPro.OptionButton then
         WoWPro.OptionButton:SetSize(WoWProDB.profile.buttoniconsize, WoWProDB.profile.buttoniconsize)
     end
@@ -1421,7 +1436,7 @@ function WoWPro:CreateButtonBar()
 
     -- Backdrop
     BB:SetBackdrop({
-        bgFile   = Profile.bgtexture,
+        bgFile   = Profile.buttonbarbgtexture,
         edgeFile = Profile.buttonbarbordertexture,
         tile     = true,
         tileSize = 16,
@@ -1429,7 +1444,12 @@ function WoWPro:CreateButtonBar()
         insets   = { left = 4, right = 3, top = 4, bottom = 3 }
     })
 
-    BB:SetBackdropColor(Profile.bgcolor[1], Profile.bgcolor[2], Profile.bgcolor[3], 0)
+    BB:SetBackdropColor(
+        Profile.buttonbarbgcolor[1],
+        Profile.buttonbarbgcolor[2],
+        Profile.buttonbarbgcolor[3],
+        Profile.buttonbarbgcolor[4]
+    )
     BB:SetBackdropBorderColor(1, 1, 1, Profile.buttonbarborder and 1 or 0)
 
     -- Button container
@@ -1559,16 +1579,17 @@ function WoWPro:CreateTitleBar()
 
     -- Backdrop
     TB:SetBackdrop({
-        bgFile = "Interface\\Tooltips\\UI-Tooltip-Background",
-        edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border",
-        edgeSize = 1,
+        bgFile = Profile.titlebgtexture,
+        edgeFile = Profile.titlebarbordertexture,
+        edgeSize = Profile.titlebarborderedgesize,
         tile = true,
         tileSize = 16,
         insets = { left = 0, right = 0, top = 0, bottom = 0 }
     })
+    TB:SetBackdropBorderColor(1, 1, 1, Profile.titlebarborder and 1 or 0)
 
     -- User font settings
-    local fontName  = Profile.titlefont or "Fonts\\FRIZQT__.TTF"
+    local fontName  = WoWPro:GetProfileFont("titlefont")
     local fontSize  = Profile.titlefontsize or 14
     local fontColor = Profile.titletextcolor or {1, 1, 1, 1}
 
@@ -1611,7 +1632,7 @@ function WoWPro:TitleBarLayout()
     local GBM = WoWPro:GetBorderMetrics()
     local leftInset = Profile.border and GBM.titleInsets.left or 0
     local rightInset = Profile.border and GBM.titleInsets.right or 0
-    local fontName = Profile.titlefont or "Fonts\\FRIZQT__.TTF"
+    local fontName = WoWPro:GetProfileFont("titlefont")
     local fontSize = math.max(10, Profile.titlefontsize or 14)
     local availableWidth = TB:GetWidth() - leftInset - rightInset
     local title = TB.title
@@ -1651,7 +1672,7 @@ function WoWPro:TitleBarSet()
     if not TB then return end
 
     -- User settings
-    local fontName  = WoWProDB.profile.titlefont or "Fonts\\FRIZQT__.TTF"
+    local fontName  = WoWPro:GetProfileFont("titlefont")
     local fontSize  = WoWProDB.profile.titlefontsize or 14
     local fontColor = WoWProDB.profile.titletextcolor or {1, 1, 1, 1}
     local bgColor   = WoWProDB.profile.titlecolor or {0, 0, 0, 0.85}
@@ -1709,7 +1730,7 @@ function WoWPro:StickyHeaderSet()
     local SH = WoWPro.StickyHeader
     if not SH then return end
 
-    local fontName  = WoWProDB.profile.stickytitlefont or "Fonts\\FRIZQT__.TTF"
+    local fontName  = WoWPro:GetProfileFont("stickytitlefont")
     local fontSize  = WoWProDB.profile.stickytitlefontsize or 14
     local textColor = WoWProDB.profile.stickytitletextcolor or {1, 1, 1, 1}
     local bgColor   = WoWProDB.profile.stickycolor or {0, 0, 0, 0.85}

@@ -101,15 +101,18 @@ end
 
 function WoWPro:RowFontSet(row)
     local profile = WoWProDB.profile
+    local stepFont = WoWPro:GetProfileFont("stepfont")
+    local noteFont = WoWPro:GetProfileFont("notefont")
+    local trackFont = WoWPro:GetProfileFont("trackfont")
     ForEachRow(row, function(currentRow)
-        if profile.stepfont and profile.stepfontsize then
-            currentRow.step:SetFont(profile.stepfont, profile.stepfontsize)
+        if profile.stepfontsize then
+            currentRow.step:SetFont(stepFont, profile.stepfontsize)
         end
-        if profile.notefont and profile.notefontsize then
-            currentRow.note:SetFont(profile.notefont, profile.notefontsize)
+        if profile.notefontsize then
+            currentRow.note:SetFont(noteFont, profile.notefontsize)
         end
-        if profile.trackfont and profile.trackfontsize then
-            currentRow.track:SetFont(profile.trackfont, profile.trackfontsize)
+        if profile.trackfontsize then
+            currentRow.track:SetFont(trackFont, profile.trackfontsize)
         end
     end)
 end
@@ -276,7 +279,11 @@ function WoWPro.SetActionTexture(currentRow)
     currentRow.iconTexture.tooltip = currentRow.iconTexture.tooltip or {text = ""}
     local tooltipText = currentRow.iconTexture.tooltip
 
-    currentRow.iconTexture:SetTexture(WoWPro.actiontypes[action])
+    local function setTexture(path)
+        currentRow.iconTexture:SetTexture(path)
+        currentRow.iconTexture:SetTexCoord(0, 1, 0, 1)
+    end
+    WoWPro.SetActionIcon(currentRow.iconTexture, action)
     tooltipText.text = WoWPro.actionlabels[action] or ""
     if action == "C" then
         local tex, label = WoWPro.GetQuestIconActive(QID)
@@ -284,28 +291,28 @@ function WoWPro.SetActionTexture(currentRow)
         tooltipText.text = label or ""
     end
     if WoWPro.noncombat[k] and (action == "C" or action == "N") then
-        currentRow.iconTexture:SetTexture("Interface\\AddOns\\WoWPro\\Textures\\Config.tga")
+        setTexture("Interface\\AddOns\\WoWPro\\Textures\\Config.tga")
         tooltipText.text = "No Combat"
     elseif WoWPro.hand[k] and (action == "C" or action == "N") then
-        currentRow.iconTexture:SetTexture(WoWPro.actiontypes["HAND TAG"])
+        setTexture(WoWPro.actiontypes["HAND TAG"])
         tooltipText.text = WoWPro.actionlabels["HAND TAG"]
     elseif WoWPro.inspect[k] and (action == "C" or action == "N") then
-        currentRow.iconTexture:SetTexture(WoWPro.actiontypes["INSPECT TAG"])
+        setTexture(WoWPro.actiontypes["INSPECT TAG"])
         tooltipText.text = WoWPro.actionlabels["INSPECT TAG"]
     elseif WoWPro.lootitem[k] and action == "C" then
-        currentRow.iconTexture:SetTexture(WoWPro.actiontypes.l)
+        WoWPro.SetActionIcon(currentRow.iconTexture, "l")
         tooltipText.text = "Loot Complete"
     elseif WoWPro.chat[k] then
-        currentRow.iconTexture:SetTexture("Interface\\GossipFrame\\Gossipgossipicon")
+        setTexture("Interface\\GossipFrame\\Gossipgossipicon")
         tooltipText.text = "Chat"
     elseif WoWPro.jump[k] then
-        currentRow.iconTexture:SetTexture("Interface\\Icons\\spell_arcane_teleportironforge")
+        setTexture("Interface\\Icons\\spell_arcane_teleportironforge")
         tooltipText.text = "Jump"
     elseif WoWPro.vehichle[k] then
-        currentRow.iconTexture:SetTexture("Interface\\CURSOR\\vehichleCursor")
+        setTexture("Interface\\CURSOR\\vehichleCursor")
         tooltipText.text = "Take Vehicle"
     elseif WoWPro.elite[k] and action == "A" then
-        currentRow.iconTexture:SetTexture(WoWPro.actiontypes[action .. " ELITE"])
+        setTexture(WoWPro.actiontypes[action .. " ELITE"])
         tooltipText.text = "Elite Quest"
     elseif action == "A" then
         local tex, label = WoWPro.GetQuestIconOffer(QID)
@@ -1071,8 +1078,10 @@ local function BuildTargetMacro(target)
         return "/target " .. tar .. "\n/" .. emote
     end
 
-    -- Default: clear dead target, target mob, set skull marker
-    return "/cleartarget[dead]\n/target " .. tar .. "\n/tm [@target,exists,nodead] 8"
+    -- Default: clear the previous target, target mob, set skull marker.
+    -- /tm toggles when the mark is already set, so clear it first to always end on skull.
+    return "/cleartarget\n/target " .. tar ..
+        "\n/tm [@target,exists,nodead] 0\n/tm [@target,exists,nodead] 8"
 end
 
 -- Helper: Setup secured overlay for target button
