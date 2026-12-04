@@ -339,7 +339,7 @@ T Farsen's Watch|QID|96392|M|64.88,58.47|Z|1426; Dun Morogh|N|To Earthseer Farse
 A Nip 'Em in the Bud|QID|96390|PRE|96392|M|64.88,58.47|Z|1426; Dun Morogh|N|From Earthseer Farsen.|
 A The Public Servant|QID|433|M|68.67,55.97|Z|1426; Dun Morogh|N|From Senator Mehr Stonehallow in the camp at Gol'Bolar Quarry.|
 A The Quarry's Smith|QID|95217|M|68.87,55.95|Z|1426; Dun Morogh|N|From Frost Dokner.|P|Blacksmithing;164|SPELL|Blacksmithing; 2018; Flip|
-C The Quarry's Smith|QID|95217|QO|1;2|M|68.87,55.95|Z|1426; Dun Morogh|L|67416 4|ITEM|67416|N|Scarred Crag Boars and loot/smelt the Copper bars.|S!US|
+C The Quarry's Smith|QID|95217|M|68.87,55.95|Z|1426; Dun Morogh|L|267416 4|ITEM|267416|N|Scarred Crag Boars.\n[color=FF0000]NOTE: [/color]You can loot/smelt the Copper bars later.|S|
 A Those Blasted Troggs!|QID|432|M|69.09,56.33|Z|1426; Dun Morogh|N|From Foreman Stonebrow standing at the edge of the quarry.|
 l Stolen Blasting Powder|AVAILABLE|95213|M|70.62,53.18|Z|1426; Dun Morogh|L|268548|ITEM|268548|N|any Rockjaw in Gol'Bolar Quarry.|S|
 A Stolen Blasting Powder|QID|95213|M|PLAYER|CC|N|from the Empty Powder Keg.|U|268548|O|
@@ -356,49 +356,59 @@ C The Public Servant|QID|433|M|80.09,55.47|Z|1426; Dun Morogh|N|Kill Rockjaw Bon
 C Nip 'Em in the Bud|QID|96390|M|76.89,61.32|Z|1426; Dun Morogh|N|Kill Dark Iron Spies at Ironband's Compound (southeast of Helm's Bed Lake).|
 l Underground Map|AVAILABLE|96391|M|77.15,61.62|Z|1426; Dun Morogh|L|274268|ITEM|274268|N|Dark Iron Spies.|US|
 C Stolen Blasting Powder|QID|95214|M|73.62,52.63|Z|1426; Dun Morogh|L|267415 16|ITEM|267415|N|Rockjaw Ambushers and/or Backbreakers.|US|
-C Never Saddle on Quality|QID|95212|M|75.52,61.86|Z|1426; Dun Morogh|L|267414 6|ITEM|267414|N|Elder Snow Leopards.|T|Elder Snow Leopard|US|
+C The Quarry's Smith|QID|95217|M|77.32,53.19|Z|1426; Dun Morogh|L|267416 4|ITEM|267416|N|Scarred Crag Boars.\n[color=FF0000]NOTE: [/color]You can loot/smelt the Copper bars later.|T|Scarred Crag Boar|US|
+C Never Saddle on Quality|QID|95212|M|72.56,60.80|Z|1426; Dun Morogh|L|267414 6|ITEM|267414|N|Elder Snow Leopards.\n[color=FF0000]NOTE: [/color]Depending on how busy it is, you may have to travel to find them.|T|Elder Snow Leopard|US|
 C The Public Servant|QID|433|M|80.09,55.47|Z|1426; Dun Morogh|N|Finish killing Rockjaw Bonesnappers.|T|Rockjaw Bonesnapper|US|
 T Stolen Blasting Powder|QID|95214|M|69.16,54.80|Z|1426; Dun Morogh|N|To Quarrymaster Thesten.|
 T The Public Servant|QID|433|M|68.67,55.97|Z|1426; Dun Morogh|N|To Senator Mehr Stonehallow.|
-T Nip 'Em in the Bud|QID|96390|M|64.83,58.40|Z|1426; Dun Morogh|N|To Earthseer Farsen.|
-T Underground Map|QID|96391|M|64.83,58.40|Z|1426; Dun Morogh|N|To Earthseer Farsen.|
-A Old Ironforge Incursion|QID|96393|PRE|96391|M|64.83,58.40|Z|1426; Dun Morogh|ELITE|N|[color=E6CC80]Dungeon: 'The Hall of Thanes'[/color]\nFrom Earthseer Farsen.|DUNGEON|
+T Nip 'Em in the Bud|QID|96390|M|64.88,58.47|Z|1426; Dun Morogh|N|To Earthseer Farsen.\n[color=FF0000]NOTE: [/color]The southwest corner of the mountain is the only way up.|
+T Underground Map|QID|96391|M|64.88,58.47|Z|1426; Dun Morogh|N|To Earthseer Farsen.|
+A Old Ironforge Incursion|QID|96393|PRE|96391|M|64.88,58.47|Z|1426; Dun Morogh|ELITE|N|[color=E6CC80]Dungeon: 'The Hall of Thanes'[/color]\nFrom Earthseer Farsen.|DUNGEON|
 T Never Saddle on Quality|QID|95212|M|63.08,49.85|Z|1426; Dun Morogh|N|To Rudra Amberstill.|
 R Ironforge|AVAILABLE|419|PRE|95212|M|33.67,48.37|Z|1455; Ironforge|N|Return to Ironforge to do your lv 12 training.|
-= Level 12 Training|AVAILABLE|419|PRE|95212|M|PLAYER|CC|N|Do your level 12 training in Ironforge.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|IZ|Ironforge^City of Ironforge|
+= Level 12 Training|AVAILABLE|419|PRE|95212|M|PLAYER|CC|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|IZ|Ironforge^City of Ironforge|
 ; -- Paladin Lv 12 Class quest cont.
-A The Tome of Divinity|QID|1645|AVAILABLE|3000|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge in the Mystic Ward (on the upper deck).|C|Paladin|R|Dwarf|
-A The Tome of Divinity|QID|1646|AVAILABLE|3000|M|PLAYER|CC|N|Use the book you were just given to start the quest.|U|6916|C|Paladin|R|Dwarf|O|
-T The Tome of Divinity|QID|1646|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge in the Mystic Ward.|C|Paladin|R|Dwarf|
+l Linen Cloth|AVAILABLE|1648|M|PLAYER|CC|L|2589 10|N|You're going to need these for your level 12 class quest.|LVL|12|C|Paladin|R|Dwarf|S!US|IZ|Ironforge|
+A Tome of Divinity|QID|2999|AVAILABLE|2997&3000|LEAD|1646|M|27.64,12.17|Z|1455;Ironforge|N|From Brandur Ironhammer inside the Hall of Mysteriesin the Mystic Ward.\n[color=FF0000]NOTE: [/color]This breadcrumb can be picked up from 3 different locations, Ironforge, Kharanos, or Stormwind.|C|Paladin|R|Dwarf|
+T Tome of Divinity|QID|29997^2999^3000|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge on the upper floor of the Hall of Mysteries.\n[color=FF0000]NOTE: [/color]There's a ramp along the back wall to get up there.|
+T The Tome of Divinity|AVAILABLE|1646|M|27.64,12.17|Z|1455;Ironforge|L|6916|N|To Tiza Battleforge.|LVL|12|C|Paladin|R|Dwarf|IZ|Ironforge| ;** This will allow for the T step to activate without it in the log. - Hendo72
+A The Tome of Divinity|QID|1646|M|PLAYER|CC|N|From the Tome of Divinity.|U|6916|O|
+T The Tome of Divinity|QID|1646|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge.|
 A The Tome of Divinity|QID|1647|PRE|1646|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge.|C|Paladin|R|Dwarf|
-T The Tome of Divinity|QID|1647|M|21.40,53.40;42.60,84.20|CC|Z|1455;Ironforge|N|To John Turner pathing between the two waypoints.|C|Paladin|R|Dwarf|
+T The Tome of Divinity|QID|1647|M|42.60,84.20;21.40,53.40|CC|Z|1455;Ironforge|N|To John Turner pathing between the two waypoints.|T|John Turner|
 A The Tome of Divinity|QID|1648|PRE|1647|M|PLAYER|CC|Z|1455;Ironforge|N|From John Turner.|C|Paladin|R|Dwarf|
-N Linen Cloth|ACTIVE|1648|M|PLAYER|CC|Z|1455;Ironforge|L|2589 10|N|Beg, borrow, or steal the Linen Cloth.|C|Paladin|R|Dwarf|
-T The Tome of Divinity|QID|1648|M|21.40,53.40;42.60,84.20|CC|Z|1455;Ironforge|N|To John Turner pathing between the two waypoints.|T|John Turner|C|Paladin|R|Dwarf|
+l Linen Cloth|ACTIVE|1648|M|PLAYER|CC|Z|1455;Ironforge|L|2589 10|N|[color=FF0000]NOTE: [/color]I warned you earlier.|C|Paladin|R|Dwarf|
+T The Tome of Divinity|QID|1648|M|42.60,84.20;21.40,53.40|CC|Z|1455;Ironforge|N|To John Turner.|T|John Turner|
 A The Tome of Divinity|QID|1778|PRE|1648|M|PLAYER|CC|Z|1455;Ironforge|N|From John Turner.|C|Paladin|R|Dwarf|
-T The Tome of Divinity|QID|1778|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge in the Mystic Ward.|C|Paladin|R|Dwarf|
+T The Tome of Divinity|QID|1778|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge in the Mystic Ward.|
 A The Tome of Divinity|QID|1779|PRE|1778|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge.|C|Paladin|R|Dwarf|
-T The Tome of Divinity|QID|1779|M|23.54,8.31|Z|1455;Ironforge|N|To Muiredon Battleforge just behind you.|C|Paladin|R|Dwarf|
+T The Tome of Divinity|QID|1779|M|23.54,8.31|Z|1455;Ironforge|N|To Muiredon Battleforge just behind you.|
 A The Tome of Divinity|QID|1783|PRE|1779|M|23.54,8.31|Z|1455;Ironforge|N|From Muiredon Battleforge.|C|Paladin|R|Dwarf|
+T The Tome of Divinity|QID|1783|M|78.32,58.09|Z|1426; Dun Morogh|N|To Narm Faulk after you resurrect him using the Symbol of Life.\n[color=FF0000]NOTE: [/color]He's on top of a rock on the southeast corner of the lake.|T|Narm Faulk|U|6866|
+A The Tome of Divinity|QID|1784|PRE|1783|M|78.32,58.09|Z|1426; Dun Morogh|N|From Narm Faulk.|C|Paladin|R|Dwarf|
+C The Tome of Divinity|QID|1784|M|77.15,61.62|Z|1426; Dun Morogh|L|6847|ITEM|6847|N|Dark Iron Spies.|T|Dark Iron Spy|
+T The Tome of Divinity|QID|1784|M|23.54,8.31|Z|1455;Ironforge|N|To Muiredon Battleforge in Mystic Ward.|
+A The Tome of Divinity|QID|1785|PRE|1784|M|23.54,8.31|Z|1455;Ironforge|N|From Muiredon Battleforge.|C|Paladin|R|Dwarf|
+T The Tome of Divinity|QID|1785|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge.|
 ; --
 r Housekeeping|AVAILABLE|419|PRE|95212|N|Before leaving Ironforge, take a minute to visit the bank to pick up or drop off items, the Auction House, or any of the profession trainers.\n[color=FF0000]NOTE: [/color]Manually check this step off when you are done.|IZ|Ironforge|
+C The Quarry's Smith|QID|95217|QO|1|PRE|95212|M|PLAYER|CC|L|2840 12|N|Prepare your 12 Copper Bars.|
+R Gol'Bolar Quarry|ACTIVE|95217|PRE|95212|M|67.59,54.60|Z|1426; Dun Morogh|N|Follow the road east to Gol'Bolar Quarry.|
+T The Quarry's Smith|QID|95217|PRE|95212|M|68.87,55.95|Z|1426; Dun Morogh|N|To Frost Dokner.|
 R North Gate Pass|AVAILABLE|419|PRE|95212|M|81.16,42.72|Z|1426; Dun Morogh|N|Follow the the road east until you reach the tunnel.|
-A The Lost Pilot|QID|419|PRE|95212|M|83.82,39.23|Z|1426; Dun Morogh|N|From Pilot Hammerfoot in North Gate Outpost, on the other side of the tunnel.|
-T The Lost Pilot|QID|419|M|79.75,36.19|Z|1426; Dun Morogh|
-A A Pilot's Revenge|QID|417|PRE|419|M|79.75,36.19|Z|1426; Dun Morogh|
-C A Pilot's Revenge|QID|417|M|79.48,36.42|Z|1426; Dun Morogh|N|Mangy Claw.|
-T A Pilot's Revenge|QID|417|M|83.85,39.08|Z|1426; Dun Morogh|N|To Pilot Hammerfoot.|
-T Shimmer Stout|QID|413|M|86.27,48.94|Z|1426; Dun Morogh|N|To Mountaineer Barleybrew.|
+A The Lost Pilot|QID|419|PRE|95212|M|83.89,39.19|Z|1426; Dun Morogh|N|From Pilot Hammerfoot in North Gate Outpost, on the other side of the tunnel.|
+T The Lost Pilot|QID|419|M|79.67,36.17|Z|1426; Dun Morogh|N|To a Dwarven Corpse.|
+A A Pilot's Revenge|QID|417|PRE|419|M|79.67,36.17|Z|1426; Dun Morogh|N|From a Dwarven Corpse.|
+C A Pilot's Revenge|QID|417|M|78.97,37.05|Z|1426; Dun Morogh|L|3183|ITEM|3183|N|Mangeclaw.|T|Mangeclaw|
+T A Pilot's Revenge|QID|417|M|83.89,39.19|Z|1426; Dun Morogh|N|To Pilot Hammerfoot.|
+R South Gate Pass|ACTIVE|413|PRE|417|M|79.67,36.17|Z|1426; Dun Morogh|N|Return back through the tunnel and follow the road south to the signpost pointing to Loch Modan (South Gate Pass).|
+T Shimmer Stout|QID|413|M|86.27,48.81|Z|1426; Dun Morogh|N|To Mountaineer Barleybrew in South Gate Outpost on the other side of the tunnel.|
 A Stout to Kadrell|QID|414|PRE|417&413|M|86.27,48.94|Z|1426; Dun Morogh|N|From Mountaineer Barleybrew.|
 ; -- Shaman lv 10 Class quest cont.
 T Call of Fire|QID|94449|M|87.60,43.75|Z|1426; Dun Morogh|N|To Bruegs Kindleborn.\n[color=FF0000]NOTE: [/color]We're finally in the right area to do this.|
 A Call of Fire|QID|94465|PRE|94449|M|87.60,43.75|Z|1426; Dun Morogh|N|From Bruegs Kindleborn.|C|Shaman|
 T Call of Fire|QID|94465|M|32.06,66.12|Z|1432; Loch Modan|N|To Braldir Ashmantle.|
 A Call of Fire|QID|94466|PRE|94465|M|32.06,66.12|Z|1432; Loch Modan|N|From Braldir Ashmantle.|C|Shaman|
-; --
-T Stout to Kadrell|QID|414|M|32.72,49.83|Z|1432; Loch Modan|N|To Mountaineer Kadrell.|
-f Thelsamar|QID|94466|M|33.79,50.84|Z|1432; Loch Modan|N|At Thorgrum Borrelson.|
-h Stoutlager Inn|QID|94466|M|35.47,48.24|Z|1432; Loch Modan|N|At Innkeeper Hearthstove.|
 ]]
 
 end)
