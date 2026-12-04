@@ -891,6 +891,7 @@ function WoWPro.CustomizeFrames()
     WoWPro.DragSet()
     WoWPro:ButtonBarSet()
     WoWPro:TitleBarSet()
+    WoWPro:StickyHeaderSet()
     if WoWPro.OptionButton then
         WoWPro.OptionButton:SetSize(WoWProDB.profile.buttoniconsize, WoWProDB.profile.buttoniconsize)
     end
@@ -1588,7 +1589,7 @@ function WoWPro:CreateTitleBar()
     TB:SetBackdropBorderColor(1, 1, 1, Profile.titlebarborder and 1 or 0)
 
     -- User font settings
-    local fontName  = Profile.titlefont or "Fonts\\FRIZQT__.TTF"
+    local fontName  = WoWPro:GetProfileFont("titlefont")
     local fontSize  = Profile.titlefontsize or 14
     local fontColor = Profile.titletextcolor or {1, 1, 1, 1}
 
@@ -1631,7 +1632,7 @@ function WoWPro:TitleBarLayout()
     local GBM = WoWPro:GetBorderMetrics()
     local leftInset = Profile.border and GBM.titleInsets.left or 0
     local rightInset = Profile.border and GBM.titleInsets.right or 0
-    local fontName = Profile.titlefont or "Fonts\\FRIZQT__.TTF"
+    local fontName = WoWPro:GetProfileFont("titlefont")
     local fontSize = math.max(10, Profile.titlefontsize or 14)
     local availableWidth = TB:GetWidth() - leftInset - rightInset
     local title = TB.title
@@ -1671,7 +1672,7 @@ function WoWPro:TitleBarSet()
     if not TB then return end
 
     -- User settings
-    local fontName  = WoWProDB.profile.titlefont or "Fonts\\FRIZQT__.TTF"
+    local fontName  = WoWPro:GetProfileFont("titlefont")
     local fontSize  = WoWProDB.profile.titlefontsize or 14
     local fontColor = WoWProDB.profile.titletextcolor or {1, 1, 1, 1}
     local bgColor   = WoWProDB.profile.titlecolor or {0, 0, 0, 0.85}
@@ -1729,7 +1730,7 @@ function WoWPro:StickyHeaderSet()
     local SH = WoWPro.StickyHeader
     if not SH then return end
 
-    local fontName  = WoWProDB.profile.stickytitlefont or "Fonts\\FRIZQT__.TTF"
+    local fontName  = WoWPro:GetProfileFont("stickytitlefont")
     local fontSize  = WoWProDB.profile.stickytitlefontsize or 14
     local textColor = WoWProDB.profile.stickytitletextcolor or {1, 1, 1, 1}
     local bgColor   = WoWProDB.profile.stickycolor or {0, 0, 0, 0.85}
