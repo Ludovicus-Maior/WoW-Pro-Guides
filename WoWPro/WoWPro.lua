@@ -470,6 +470,10 @@ end
 
 function WoWPro:OnInitialize()
     local isNewInstall = not _G.WoWProData or next(_G.WoWProData) == nil
+    local resetGeneration = _G.WoWProData and _G.WoWProData.global and _G.WoWProData.global.resetGeneration
+    if resetGeneration and (not WoWProCharDB or WoWProCharDB.resetGeneration ~= resetGeneration) then
+        WoWProCharDB = { resetGeneration = resetGeneration }
+    end
     MigrateProfileSettings()
     -- Seed presets before AceDB caches the active profile and applies defaults.
     RegisterThemeProfile()
@@ -584,10 +588,40 @@ function WoWPro:OnInitialize()
 end
 
 function WoWPro:RESET()
-    -- Lets try to get things back on track
+    -- Other characters' per-character SavedVariables can only be cleared when they log in.
+    local generation = (WoWProDB.global.resetGeneration or 0) + 1
+    _G.WoWProData = { global = { resetGeneration = generation } }
     WoWProDB = nil
     WoWProCharDB = nil
-    WoWPro:OnInitialize()
+    _G.ReloadUI()
+end
+
+function WoWPro:ResetCharacter()
+    local data = WoWProDB.sv
+    local charKey = WoWProDB.keys.char
+    local baseName = "Reset - " .. charKey
+    local profileName = baseName
+    local suffix = 1
+    local function profileInUse(name)
+        if data.profiles and data.profiles[name] then
+            return true
+        end
+        for _, profile in pairs(data.profileKeys) do
+            if profile == name then
+                return true
+            end
+        end
+        return false
+    end
+    while profileInUse(profileName) do
+        suffix = suffix + 1
+        profileName = baseName .. " " .. suffix
+    end
+    data.profileKeys[charKey] = profileName
+    for key in pairs(WoWProDB.char) do
+        WoWProDB.char[key] = nil
+    end
+    WoWProCharDB = nil
     _G.ReloadUI()
 end
 

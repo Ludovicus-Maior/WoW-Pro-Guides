@@ -1472,16 +1472,32 @@ local function createMainConfig()
                                 order = 1,
                                 type = "description",
                                 width = "full",
-                                name = L["Resetting WoW-Pro wipes saved state across all characters. Use the log tools first when troubleshooting."],
+                                name = L["Reset WoWPro core data for this character or all characters. Both options reload the UI."],
                             },
-                            resetGuide = {
+                            resetCharacter = {
                                 order = 2,
                                 type = "execute",
-                                name = L["Reset WoWPro Addons"],
-                                desc = L["If a WoWPro addon is behaving oddly, this wipes all saved state across all characters."],
+                                name = L["Reset this character"],
+                                desc = L["Clears this character's WoWPro guide progress and character settings and assigns a new default profile. Shared data and other characters are unchanged. Other addons and game quest progress are not reset."],
+                                confirm = true,
+                                confirmText = L["Reset this character's WoWPro data and assign a new default profile?"],
+                                func = function(info)
+                                    WoWPro:ResetCharacter()
+                                    _G.PlaySound(1026)
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            resetGuide = {
+                                order = 3,
+                                type = "execute",
+                                name = L["Reset all characters"],
+                                desc = L["Clears all WoWPro core profiles, shared data and guide progress. Other characters' character data is cleared when they next log in with WoWPro enabled. Other addons and game quest progress are not reset."],
+                                confirm = true,
+                                confirmText = L["Reset WoWPro core data for all characters? Other characters are reset when they next log in with WoWPro enabled."],
                                 func = function(info)
                                     WoWPro:RESET()
-                                    _G.PlaySound(1026) -- Rabitt death
+                                    _G.PlaySound(1026)
                                 end,
                                 width = "relative",
                                 relWidth = 0.5,
