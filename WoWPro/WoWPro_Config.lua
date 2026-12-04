@@ -50,9 +50,98 @@ end, 1)
 local MediaType_BORDER = LSM.MediaType.BORDER
 LSM:Register(MediaType_BORDER, "Eli Border", [[Interface\AddOns\WoWPro\Textures\Eli-Edge.tga]])
 
-local function ResolveFontPath(value)
+local fontProbe
+local warnedFonts = {}
+local reportedFontEntries = {}
+local fontKeys = {"stepfont", "notefont", "trackfont", "titlefont", "stickytitlefont"}
+
+local function IsFontValid(path)
+    if (type(path) ~= "string" or path == "") and type(path) ~= "number" then return false end
+    if not fontProbe then
+        fontProbe = _G.CreateFrame("Frame"):CreateFontString()
+    end
+    local ok, loaded = pcall(fontProbe.SetFont, fontProbe, path, 12)
+    return ok and not not loaded
+end
+
+function WoWPro:GetProfileFont(key)
+    local selected = WoWProDB.profile[key]
     local fonts = LSM:HashTable("font")
-    return (fonts and fonts[value]) or value
+    local path = (fonts and fonts[selected]) or selected
+    if IsFontValid(path) then
+        warnedFonts[key] = nil
+        return path
+    end
+
+    local warningValue = tostring(selected)
+    if warnedFonts[key] ~= warningValue then
+        self:Warning("Font for %s is unavailable: %s. Using the game font instead.", key, tostring(selected))
+        warnedFonts[key] = warningValue
+    end
+    local fallback = _G.GameFontNormal:GetFont()
+    if not IsFontValid(fallback) then
+        error("WoWPro: the game default font is unavailable: " .. tostring(fallback))
+    end
+    return fallback
+end
+
+local function FontPathName(path)
+    if type(path) == "number" then return "Font " .. path end
+    local names = {
+        [ [[fonts\morpheus.ttf]] ] = "Morpheus",
+        [ [[fonts\skurri.ttf]] ] = "Skurri",
+    }
+    local filename = path:match("([^\\/:]+)$") or path
+    return names[path:lower()] or filename:gsub("%.[^%.]+$", "")
+end
+
+local function FontValues()
+    local values = {}
+    local paths = {}
+    for handle, path in pairs(LSM:HashTable("font") or {}) do
+        if IsFontValid(path) then
+            values[handle] = path
+            paths[path] = true
+            reportedFontEntries[handle] = nil
+        elseif reportedFontEntries[handle] ~= path then
+            WoWPro:print("Ignoring unavailable font %s: %s", tostring(handle), tostring(path))
+            reportedFontEntries[handle] = path
+        end
+    end
+    for _, key in ipairs(fontKeys) do
+        local path = WoWPro:GetProfileFont(key)
+        if not paths[path] then
+            local name = FontPathName(path)
+            local handle = name
+            if handle == path or values[handle] then
+                handle = name .. " (custom)"
+            end
+            local suffix = 2
+            while values[handle] do
+                handle = name .. " (custom " .. suffix .. ")"
+                suffix = suffix + 1
+            end
+            values[handle] = path
+            paths[path] = true
+        end
+    end
+    return values
+end
+
+local function GetFontSelection(key)
+    local path = WoWPro:GetProfileFont(key)
+    for handle, fontPath in pairs(FontValues()) do
+        if fontPath == path then return handle end
+    end
+end
+
+local function ResolveFontPath(value)
+    local path = FontValues()[value]
+    if not path or not IsFontValid(path) then
+        WoWPro:Warning("Selected font is unavailable: %s", tostring(value))
+        return nil
+    end
+    return path
 end
 
 local function BackgroundTextureValues()
@@ -826,17 +915,12 @@ local function createDisplayConfig()
                                 dialogControl = 'LSM30_Font',
                                 name = L["Step Font"],
                                 desc = L["Font used for the main step text."],
-                                values = LSM:HashTable("font"),
-                                get = function(info) local values = {}
-                                    local list = LSM:List("font")
-                                    local hashtable = LSM:HashTable("font")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    local hash = values[WoWProDB.profile.stepfont]
-                                    return hash end,
+                                values = FontValues,
+                                get = function(info) return GetFontSelection("stepfont") end,
                                 set = function(info,val)
-                                    WoWProDB.profile.stepfont = ResolveFontPath(val)
+                                    local path = ResolveFontPath(val)
+                                    if not path then return end
+                                    WoWProDB.profile.stepfont = path
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -883,17 +967,12 @@ local function createDisplayConfig()
                                 dialogControl = 'LSM30_Font',
                                 name = L["Note Font"],
                                 desc = L["Font used for the note text."],
-                                values = LSM:HashTable("font"),
-                                get = function(info) local values = {}
-                                    local list = LSM:List("font")
-                                    local hashtable = LSM:HashTable("font")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    local hash = values[WoWProDB.profile.notefont]
-                                    return hash end,
+                                values = FontValues,
+                                get = function(info) return GetFontSelection("notefont") end,
                                 set = function(info,val)
-                                    WoWProDB.profile.notefont = ResolveFontPath(val)
+                                    local path = ResolveFontPath(val)
+                                    if not path then return end
+                                    WoWProDB.profile.notefont = path
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -940,17 +1019,12 @@ local function createDisplayConfig()
                                 dialogControl = 'LSM30_Font',
                                 name = L["Tracker Font"],
                                 desc = L["Font used for the tracking text."],
-                                values = LSM:HashTable("font"),
-                                get = function(info) local values = {}
-                                    local list = LSM:List("font")
-                                    local hashtable = LSM:HashTable("font")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    local hash = values[WoWProDB.profile.trackfont]
-                                    return hash end,
+                                values = FontValues,
+                                get = function(info) return GetFontSelection("trackfont") end,
                                 set = function(info,val)
-                                    WoWProDB.profile.trackfont = ResolveFontPath(val)
+                                    local path = ResolveFontPath(val)
+                                    if not path then return end
+                                    WoWProDB.profile.trackfont = path
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -997,17 +1071,12 @@ local function createDisplayConfig()
                                 dialogControl = 'LSM30_Font',
                                 name = L["Title Bar Font"],
                                 desc = L["Font used on the title bar."],
-                                values = LSM:HashTable("font"),
-                                get = function(info) local values = {}
-                                    local list = LSM:List("font")
-                                    local hashtable = LSM:HashTable("font")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    local hash = values[WoWProDB.profile.titlefont]
-                                    return hash end,
+                                values = FontValues,
+                                get = function(info) return GetFontSelection("titlefont") end,
                                 set = function(info,val)
-                                    WoWProDB.profile.titlefont = ResolveFontPath(val)
+                                    local path = ResolveFontPath(val)
+                                    if not path then return end
+                                    WoWProDB.profile.titlefont = path
                                     WoWPro:TitleBarSet() end,
                                 width = "relative",
                                 relWidth = 0.4,
@@ -1052,17 +1121,12 @@ local function createDisplayConfig()
                                 dialogControl = 'LSM30_Font',
                                 name = L["'As you go:' Font"],
                                 desc = L["Font used on the top of the sticky frame."],
-                                values = LSM:HashTable("font"),
-                                get = function(info) local values = {}
-                                    local list = LSM:List("font")
-                                    local hashtable = LSM:HashTable("font")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    local hash = values[WoWProDB.profile.stickytitlefont]
-                                    return hash end,
+                                values = FontValues,
+                                get = function(info) return GetFontSelection("stickytitlefont") end,
                                 set = function(info,val)
-                                    WoWProDB.profile.stickytitlefont = ResolveFontPath(val)
+                                    local path = ResolveFontPath(val)
+                                    if not path then return end
+                                    WoWProDB.profile.stickytitlefont = path
                                     WoWPro:StickyHeaderSet()
                                     WoWPro.RowFontSet()
                                     WoWPro.RowSizeSet() end,
