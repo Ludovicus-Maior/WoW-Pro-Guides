@@ -30,7 +30,21 @@ local english = {
     ["Opens the WoWPro debug log so you can review recent messages."] = "Opens the WoWPro debug log so you can review recent messages.",
     ["Full transcript of the guide currently loaded."] = "Full transcript of the guide currently loaded.",
     ["Character-specific settings for WoW-Pro's guide addon."] = "Character-specific settings for WoW-Pro's guide addon.",
-    ["Character-specific settings for the leveling module of WoW-Pro's guide addon."] = "Character-specific settings for the leveling module of WoW-Pro's guide addon."
+    ["Character-specific settings for the leveling module of WoW-Pro's guide addon."] = "Character-specific settings for the leveling module of WoW-Pro's guide addon.",
+    ["Button Bar Background"] = "Button Bar Background",
+    ["Texture used for the button bar background."] = "Texture used for the button bar background.",
+    ["Button Bar Color"] = "Button Bar Color",
+    ["Background color for the button bar."] = "Background color for the button bar.",
+    ["Guide Frame Background"] = "Guide Frame Background",
+    ["Texture used for the guide frame background."] = "Texture used for the guide frame background.",
+    ["Guide Frame Color"] = "Guide Frame Color",
+    ["Background color for the guide frame."] = "Background color for the guide frame.",
+    ["Title Bar Background"] = "Title Bar Background",
+    ["Texture used for the title bar background."] = "Texture used for the title bar background.",
+    ["Title Bar Border Texture"] = "Title Bar Border Texture",
+    ["Texture used for the title bar border."] = "Texture used for the title bar border.",
+    ["Enable Title Bar Border"] = "Enable Title Bar Border",
+    ["Enables/disables the border around the title bar."] = "Enables/disables the border around the title bar."
 }
 ----------------------
 --      German      --
