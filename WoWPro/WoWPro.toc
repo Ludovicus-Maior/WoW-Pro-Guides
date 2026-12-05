@@ -1,4 +1,4 @@
-## Interface: 11509,16001,20506,38002,50504,120105
+## Interface: 11509,16001,20506,38002,50504,120107
 ## Title: |cffFF9900WoW-|r|cff46921APro|r
 ## Notes: Guides created by the WoW-Pro Community.  |cffFF0000You will need either TomTom or Carbonite installed for full functionality.|r
 ## Author: Jiyambi,Ludovicus
@@ -20,7 +20,8 @@
 ## Category-zhTW: 任務
 ## X-Category: Compilations
 ## X-License: Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License.
-Libraries\Ace\Ace.xml
+Libraries\Ace\Ace.xml [AllowLoadGameType standard, classic][ExcludeLoadGameType camelot]
+Libraries\Ace-alpha\Ace.xml [AllowLoadGameType camelot][ExcludeLoadGameType standard, classic]
 Libraries\LibSharedMedia-3.0\lib.xml
 Libraries\AceGUI-3.0-SharedMediaWidgets\widget.xml
 Libraries\LibDataBroker-1.1\LibDataBroker-1.1.lua
