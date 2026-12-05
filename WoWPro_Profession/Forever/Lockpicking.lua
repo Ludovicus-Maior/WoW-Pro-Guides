@@ -3,7 +3,7 @@ local guide = WoWPro:RegisterGuide("Lockpicking_Forever", "Profession", "Lockpic
 guide.skillDisplay = {633}
 WoWPro:GuideClassSpecific(guide, "ROGUE")
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Lockpicking Forever")
+WoWPro:GuideName(guide, "Lockpicking")
 WoWPro:GuideNickname(guide, "LOCK_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

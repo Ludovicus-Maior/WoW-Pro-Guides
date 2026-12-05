@@ -1,7 +1,7 @@
 local guide = WoWPro:RegisterGuide("Blacksmithing_Leveling_Vendors_Forever", "Profession", "Blacksmithing Leveling Plans Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 164)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Blacksmithing Leveling Plans Forever")
+WoWPro:GuideName(guide, "Blacksmithing Vendors")
 WoWPro:GuideNickname(guide, "BS_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

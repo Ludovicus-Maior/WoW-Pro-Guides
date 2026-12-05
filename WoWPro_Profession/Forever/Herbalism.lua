@@ -2,7 +2,7 @@
 local guide = WoWPro:RegisterGuide("Herbalism_Forever", "Profession", "Herbalism Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 182)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Herbalism Forever")
+WoWPro:GuideName(guide, "Herbalism")
 WoWPro:GuideNickname(guide, "HERB_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

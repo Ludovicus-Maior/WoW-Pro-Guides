@@ -2,7 +2,7 @@
 local guide = WoWPro:RegisterGuide("Skinning_Forever", "Profession", "Skinning Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 393)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Skinning Forever")
+WoWPro:GuideName(guide, "Skinning")
 WoWPro:GuideNickname(guide, "SKIN_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

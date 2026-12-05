@@ -3,7 +3,7 @@
 local guide = WoWPro:RegisterGuide("First_Aid_Leveling_Vendors_Forever", "Profession", "First Aid Leveling Vendors Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 129)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "First Aid Leveling Vendors Forever")
+WoWPro:GuideName(guide, "First Aid Vendors")
 WoWPro:GuideNickname(guide, "FA_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

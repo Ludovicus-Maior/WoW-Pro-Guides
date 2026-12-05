@@ -1,7 +1,7 @@
 local guide = WoWPro:RegisterGuide("Tailoring_Leveling_Vendors_Forever", "Profession", "Tailoring Leveling Vendors Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 197)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Tailoring Leveling Vendors Forever")
+WoWPro:GuideName(guide, "Tailoring Vendors")
 WoWPro:GuideNickname(guide, "TAIL_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

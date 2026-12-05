@@ -5,7 +5,7 @@
 local guide = WoWPro:RegisterGuide("First_Aid_Forever", "Profession", "First Aid Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 129)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "First Aid Forever")
+WoWPro:GuideName(guide, "First Aid")
 WoWPro:GuideNickname(guide, "FA_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

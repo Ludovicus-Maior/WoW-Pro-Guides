@@ -1,7 +1,7 @@
 local guide = WoWPro:RegisterGuide("Skinning_Supplies_Forever", "Profession", "Skinning Supplies Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 393)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Skinning Supplies Forever")
+WoWPro:GuideName(guide, "Skinning Vendors")
 WoWPro:GuideNickname(guide, "SKIN_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

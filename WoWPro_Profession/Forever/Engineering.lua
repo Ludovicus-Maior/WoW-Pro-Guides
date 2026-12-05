@@ -2,7 +2,7 @@
 local guide = WoWPro:RegisterGuide("Engineering_Forever", "Profession", "Engineering Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 202)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Engineering Forever")
+WoWPro:GuideName(guide, "Engineering")
 WoWPro:GuideNickname(guide, "ENG_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

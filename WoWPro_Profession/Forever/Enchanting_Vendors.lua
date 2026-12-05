@@ -1,7 +1,7 @@
 local guide = WoWPro:RegisterGuide("Enchanting_Leveling_Vendors_Forever", "Profession", "Enchanting Leveling Vendors Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 333)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Enchanting Leveling Vendors Forever")
+WoWPro:GuideName(guide, "Enchanting Vendors")
 WoWPro:GuideNickname(guide, "ENCH_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

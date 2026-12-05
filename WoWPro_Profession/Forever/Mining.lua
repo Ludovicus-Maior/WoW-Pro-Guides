@@ -2,7 +2,7 @@
 local guide = WoWPro:RegisterGuide("Mining_Forever", "Profession", "Mining Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 186)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Mining Forever")
+WoWPro:GuideName(guide, "Mining")
 WoWPro:GuideNickname(guide, "MIN_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

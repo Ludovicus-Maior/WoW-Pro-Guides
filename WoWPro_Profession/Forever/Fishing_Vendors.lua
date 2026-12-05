@@ -1,7 +1,7 @@
 local guide = WoWPro:RegisterGuide("Fishing_Supplies_Forever", "Profession", "Fishing Supplies Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 356)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Fishing Supplies Forever")
+WoWPro:GuideName(guide, "Fishing Vendors")
 WoWPro:GuideNickname(guide, "FISH_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

@@ -5,7 +5,7 @@
 local guide = WoWPro:RegisterGuide("Cooking_Forever", "Profession", "Cooking Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 185)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Cooking Forever")
+WoWPro:GuideName(guide, "Cooking")
 WoWPro:GuideNickname(guide, "COOK_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

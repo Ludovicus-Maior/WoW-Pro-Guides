@@ -3,7 +3,7 @@
 local guide = WoWPro:RegisterGuide("Alchemy_Leveling_Vendors_Forever", "Profession", "Alchemy Leveling Vendors Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 171)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Alchemy Leveling Vendors Forever")
+WoWPro:GuideName(guide, "Alchemy Vendors")
 WoWPro:GuideNickname(guide, "ALC_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

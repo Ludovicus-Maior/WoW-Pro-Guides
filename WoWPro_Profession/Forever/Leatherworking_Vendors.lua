@@ -1,7 +1,7 @@
 local guide = WoWPro:RegisterGuide("Leatherworking_Leveling_Vendors_Forever", "Profession", "Leatherworking Leveling Vendors Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 165)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Leatherworking Leveling Vendors Forever")
+WoWPro:GuideName(guide, "Leatherworking Vendors")
 WoWPro:GuideNickname(guide, "LW_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

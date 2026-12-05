@@ -1,7 +1,7 @@
 local guide = WoWPro:RegisterGuide("Herbalism_Supplies_Forever", "Profession", "Herbalism Supplies Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 182)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Herbalism Supplies Forever")
+WoWPro:GuideName(guide, "Herbalism Vendors")
 WoWPro:GuideNickname(guide, "HERB_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

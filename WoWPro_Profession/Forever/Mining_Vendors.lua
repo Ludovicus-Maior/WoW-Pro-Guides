@@ -2,7 +2,7 @@
 local guide = WoWPro:RegisterGuide("Mining_Supplies_Forever", "Profession", "Mining Supplies Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 186)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Mining Supplies and Recipes Forever")
+WoWPro:GuideName(guide, "Mining Vendors")
 WoWPro:GuideNickname(guide, "MIN_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)

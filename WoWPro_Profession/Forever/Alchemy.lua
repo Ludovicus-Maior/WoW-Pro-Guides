@@ -5,7 +5,7 @@
 local guide = WoWPro:RegisterGuide("Alchemy_Forever","Profession","Alchemy_Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide,"PRO",171)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Alchemy_Forever")
+WoWPro:GuideName(guide, "Alchemy")
 WoWPro:GuideNickname(guide, "ALC_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

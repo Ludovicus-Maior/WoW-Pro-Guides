@@ -2,7 +2,7 @@
 local guide = WoWPro:RegisterGuide("Enchanting_Forever", "Profession", "Enchanting Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 333)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Enchanting Forever")
+WoWPro:GuideName(guide, "Enchanting")
 WoWPro:GuideNickname(guide, "ENCH_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

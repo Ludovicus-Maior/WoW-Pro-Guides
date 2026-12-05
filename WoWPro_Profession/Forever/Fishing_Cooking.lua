@@ -3,7 +3,7 @@ local guide = WoWPro:RegisterGuide("Fishing_Cooking_Forever", "Profession", "Fis
 guide.skillDisplay = {356, 185}
 WoWPro:GuideIcon(guide, "PRO", 356)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Fishing and Cooking Forever")
+WoWPro:GuideName(guide, "Fishing and Cooking")
 WoWPro:GuideNickname(guide, "FISH_COOK_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[

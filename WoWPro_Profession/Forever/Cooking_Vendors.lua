@@ -5,7 +5,7 @@
 local guide = WoWPro:RegisterGuide("Cooking_Vendors_Forever", "Profession", "Cooking Vendors Forever", "WoWPro Team", "Neutral", 1)
 WoWPro:GuideIcon(guide, "PRO", 185)
 WoWPro:GuideLevels(guide)
-WoWPro:GuideName(guide, "Cooking Vendors Forever")
+WoWPro:GuideName(guide, "Cooking Vendors")
 WoWPro:GuideNickname(guide, "COOK_VEND")
 WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)
