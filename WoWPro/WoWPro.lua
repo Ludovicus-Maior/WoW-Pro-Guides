@@ -1370,3 +1370,13 @@ if not TourGuide['RegisterGuide'] then
         WoWPro:GuideSteps(guide, steps)
     end
 end
+
+local _, AceDB_minor = _G.LibStub:GetLibrary("AceDB-3.0")
+if WoWPro.FOREVER then
+    local required_minor = 40
+    if AceDB_minor < required_minor then
+        WoWPro:Error("AceDB-3.0 is version %d, must be at least %d", AceDB_minor, required_minor)
+    else
+        WoWPro:print("FOREVER: AceDB-3.0 is version %d", AceDB_minor)
+    end
+end
