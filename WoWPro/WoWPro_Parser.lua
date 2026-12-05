@@ -1276,6 +1276,35 @@ function WoWPro.ParseSteps(steps)
 end
 
 -- Guide Load --
+local function CollectCurrentGuideQIDVisibility(steps)
+    local visibility = {}
+    local _, playerClass = _G.UnitClass("player")
+    local _, playerRace = _G.UnitRace("player")
+    if playerRace == "Scourge" or playerRace == "Forsaken" then
+        playerRace = "Undead"
+    end
+
+    -- Read A steps before ParseSteps removes those for other races/classes.
+    for _, text in ipairs(steps) do
+        if text:match("^%s*[Aa]%s") then
+            local qids = text:match("|QID|([^|]*)")
+            local class = text:match("|C|([^|]*)")
+            local race = text:match("|R|([^|]*)")
+            local matches = (not class or WoWPro.SemiMatch(class:gsub(" ", ""):upper(), playerClass)) and
+                (not race or WoWPro.SemiMatch(race:gsub(" ", ""), playerRace))
+            if qids then
+                for token in qids:gmatch("[^%^&]+") do
+                    local qid = tonumber(token)
+                    if qid then
+                        visibility[qid] = visibility[qid] or matches
+                    end
+                end
+            end
+        end
+    end
+    return visibility
+end
+
 function WoWPro:LoadGuideSteps()
     WoWPro:Trace("LoadGuideSteps:ENTER")
     WoWPro:dbp("Signaled for LoadGuideSteps for %s",tostring(WoWProDB.char.currentguide))
@@ -1309,6 +1338,7 @@ function WoWPro.LoadGuideStepsReal()
         return
     end
     local steps = { ("\n"):split(sequence) }
+    WoWPro.CurrentGuideQIDVisibility = CollectCurrentGuideQIDVisibility(steps)
 
     WoWProCharDB.Guide[GID].done = false
     WoWPro.ParseSteps(steps)
