@@ -19,21 +19,21 @@ l [item=12207/Giant Egg]|QID|356070024|L|12207 12|ITEM|12207|NC|N|12 Giant Eggs 
 l [item=7974/Zesty Clam Meat]|QID|356070024|L|7974 10|ITEM|7974|NC|N|10 Zesty Clam Meat for Clamlette Surprise.|
 l [item=8932/Alterac Swiss]|QID|356070024|L|8932 20|ITEM|8932|NC|N|20 Alterac Swiss for Clamlette Surprise, sold by innkeepers.|
 N Fishing lures|QID|356070024|N|Bring suitable lures as needed; their number depends on how long you spend fishing. The Fishing supplies guide has vendor waypoints.|
-N Fishing supplies|QID|356070023|JUMP|FISH_VEND|N|Use the jump button for Fishing Pole, lure, and Expert Fishing book vendor waypoints.|
-N Buy starting fish recipes|QID|356070002|JUMP|COOK_VEND|N|Buy Brilliant Smallfish and Longjaw Mud Snapper recipes, or use Slitherskin Mackerel for the first recipe. The Cooking vendor guide has faction-specific alternatives and waypoints.|
+N Fishing supplies|QID|356070023|N|Use the jump button for Fishing Pole, lure, and Expert Fishing book vendor waypoints.|JUMP|FISH_VEND|
+N Buy starting fish recipes|QID|356070002|N|Buy Brilliant Smallfish and Longjaw Mud Snapper recipes, or use Slitherskin Mackerel for the first recipe. The Cooking vendor guide has faction-specific alternatives and waypoints.|JUMP|COOK_VEND|
 N Fish to 75|QID|356070003|P|Fishing;356;75;1|N|Fish in a starting zone and keep the Smallfish, Mud Snapper, or Slitherskin Mackerel. Learn Journeyman Fishing at level 10 and skill 50 before reaching 75.|
 M Cook to 50|QID|356070004|P|Cooking;185;50;1|N|Learn the Smallfish or Slitherskin recipe and cook your catch. Fish for more if necessary.|
 N Train Journeyman|QID|356070005|N|Learn Journeyman Fishing and Cooking at level 10 and skill 50 before either profession reaches its 75 cap.|
 N Fish to 130|QID|356070006|P|Fishing;356;130;1|N|Fish in a capital city and save the raw fish, including Bristle Whisker Catfish.|
 M Cook to 100|QID|356070007|P|Cooking;185;100;1|N|Cook Raw Longjaw Mud Snapper, learning its recipe first. Fish for more if needed.|
-N Buy Catfish recipe|QID|356070008|JUMP|COOK_VEND|N|Buy and learn Bristle Whisker Catfish; Catherine Leland in Stormwind, Ronald Burch in Undercity, and Naal Mistrunner in Thunder Bluff sell it. Use the jump button for vendor waypoints.|
-N Expert Fishing book in Stranglethorn Vale|QID|356070009|M|27.4,77.0|Z|1434;Stranglethorn Vale|T|Old Man Heming|N|At level 20 and Fishing 125, buy and read Expert Fishing - The Bass and You from Old Man Heming in Booty Bay, or obtain it from the Auction House.|
-N Buy Expert Cookbook|QID|356070010|JUMP|COOK_VEND|N|Buy the Expert Cookbook from Shandrina in Ashenvale or Wulan in Desolace, or use the Auction House. Read it at Cooking 125 before reaching 150.|
+N Buy Catfish recipe|QID|356070008|N|Buy and learn Bristle Whisker Catfish; Catherine Leland in Stormwind, Ronald Burch in Undercity, and Naal Mistrunner in Thunder Bluff sell it. Use the jump button for vendor waypoints.|JUMP|COOK_VEND|
+N Expert Fishing book in Stranglethorn Vale|QID|356070009|M|27.4,77.0|Z|1434;Stranglethorn Vale|N|At level 20 and Fishing 125, buy and read Expert Fishing - The Bass and You from Old Man Heming in Booty Bay, or obtain it from the Auction House.|T|Old Man Heming|
+N Buy Expert Cookbook|QID|356070010|N|Buy the Expert Cookbook from Shandrina in Ashenvale or Wulan in Desolace, or use the Auction House. Read it at Cooking 125 before reaching 150.|JUMP|COOK_VEND|
 N Fish to 205|QID|356070011|P|Fishing;356;205;1|N|Fish in Mystral Lake in Ashenvale or the pond at Sun Rock Retreat in Stonetalon Mountains. Save the Mud Snapper and Catfish. Use lures if fish escape.|
 M Cook Catfish to 175|QID|356070012|P|Cooking;185;175;1|N|Cook the saved Catfish, fishing for more if necessary. Read the Expert Cookbook before passing 150.|
 N Fish to 225|QID|356070013|P|Fishing;356;225;1|N|Fish in inland water in Dustwallow Marsh. Save Raw Mithril Head Trout for Cooking.|
-N Artisan Fishing quest in Dustwallow Marsh|QID|356070014|M|58.4,60.0|Z|1445;Dustwallow Marsh|T|Nat Pagle|N|At level 35 and Fishing 225, accept Nat Pagle, Angler Extreme. Catch the Savage Coast Blue Sailfin in Stranglethorn Vale, Sar'theris Striker in Desolace, Misty Reed Mahi Mahi in Swamp of Sorrows, and Feralas Ahi in the Verdantis River. Return all four to Nat for Artisan Fishing.|
-N Buy Trout and Redgill recipes|QID|356070015|JUMP|COOK_VEND|N|Buy Mithril Head Trout and Filet of Redgill recipes from Kelsey Yance in Booty Bay, Stranglethorn Vale, or use other vendors in the Cooking vendor guide.|
+N Artisan Fishing quest in Dustwallow Marsh|QID|356070014|M|58.4,60.0|Z|1445;Dustwallow Marsh|N|At level 35 and Fishing 225, accept Nat Pagle, Angler Extreme. Catch the Savage Coast Blue Sailfin in Stranglethorn Vale, Sar'theris Striker in Desolace, Misty Reed Mahi Mahi in Swamp of Sorrows, and Feralas Ahi in the Verdantis River. Return all four to Nat for Artisan Fishing.|T|Nat Pagle|
+N Buy Trout and Redgill recipes|QID|356070015|N|Buy Mithril Head Trout and Filet of Redgill recipes from Kelsey Yance in Booty Bay, Stranglethorn Vale, or use other vendors in the Cooking vendor guide.|JUMP|COOK_VEND|
 N Fish to 255|QID|356070016|P|Fishing;356;255;1|N|After unlocking Artisan Fishing, fish inland in Dustwallow Marsh and save the Raw Mithril Head Trout.|
 M Cook Trout to 225|QID|356070017|P|Cooking;185;225;1|N|Learn the Mithril Head Trout recipe and cook your saved trout. Catch more if needed.|
 N Unlock Artisan Cooking|QID|356070018|N|At level 35 and Cooking 225, complete Clamlette Surprise for Dirge Quikcleave in Gadgetzan, Tanaris. Bring 12 Giant Eggs, 10 Zesty Clam Meat, and 20 Alterac Swiss.|

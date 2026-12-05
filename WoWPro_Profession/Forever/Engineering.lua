@@ -47,15 +47,15 @@ N Prepare Solid Blasting Powder|QID|202060018|N|Make 61 Solid Blasting Powder fr
 N Gyromatic Micro-Adjustor|QID|202060019|N|At skill 175 or higher, learn and make a Gyromatic Micro-Adjustor using 4 Steel Bars. Keep it for later recipes. If still below 195, use Iron Grenades to bridge the gap.|
 M Mithril Tubes to 200|QID|202060020|P|Engineering;202;200;1|N|Make about 6 Mithril Tubes using 3 Mithril Bars each.|
 N Engineering specialization|QID|202060021|N|Gnomish or Goblin specialization is optional for leveling. Specialization requires character level 30 and Engineering 200.|
-N [Alliance] Gearcutter Cogspinner in Ironforge|QID|202060022|M|67.8,43.0|Z|1455;Ironforge|FACTION|Alliance|T|Gearcutter Cogspinner|JUMP|ENG_VEND|N|Buy Schematic: Thorium Widget for skill 260. Use the jump button for vendor alternatives.|
-N [Horde] Sovik in Orgrimmar|QID|202060023|M|75.0,24.4|Z|1454;Orgrimmar|FACTION|Horde|T|Sovik|JUMP|ENG_VEND|N|Buy Schematic: Thorium Widget for skill 260. Use the jump button for vendor alternatives.|
+N Gearcutter Cogspinner in Ironforge|QID|202060022|M|67.8,43.0|Z|1455;Ironforge|N|Buy Schematic: Thorium Widget for skill 260. Use the jump button for vendor alternatives.|FACTION|Alliance|JUMP|ENG_VEND|T|Gearcutter Cogspinner|
+N Sovik in Orgrimmar|QID|202060023|M|75.0,24.4|Z|1454;Orgrimmar|N|Buy Schematic: Thorium Widget for skill 260. Use the jump button for vendor alternatives.|FACTION|Horde|JUMP|ENG_VEND|T|Sovik|
 N Train Artisan Engineering|QID|202060024|N|At character level 35 and Engineering 200, learn Artisan from Buzzek Bracketswing in Gadgetzan, Tanaris, or Kaylaena Springwhisper in Mount Hyjal. Train before reaching the 225 cap.|
 N Prepare Unstable Triggers|QID|202060025|N|Make about 21 Unstable Triggers using Mithril Bars, Mageweave Cloth, and saved Solid Blasting Powder. Keep at least 20 for bombs. If you are below 215, make more until you can learn Mithril Casing.|
 N Prepare Mithril Casings|QID|202060026|N|Make 40 Mithril Casings using 120 Mithril Bars. Keep them for bombs; train Artisan before your skill reaches 225. If you are below 235, make more until you can learn Hi-Explosive Bomb.|
 M Hi-Explosive Bombs to 250|QID|202060027|P|Engineering;202;250;1|N|Make about 20 Hi-Explosive Bombs using 40 Mithril Casings, 20 Unstable Triggers, and 40 Solid Blasting Powder.|
 M Dense Blasting Powder to 260|QID|202060028|P|Engineering;202;260;1|N|Make Dense Blasting Powder from Dense Stone until skill 260. Keep it if you plan to use the optional grenade route.|
 M Thorium Widgets to 286|QID|202060029|P|Engineering;202;286;1|N|Learn the purchased Thorium Widget schematic and make widgets using 3 Thorium Bars and 1 Runecloth each until skill 286.|
-N Xizzer Fizzbolt in Winterspring|QID|202060030|M|60.8,38.4|Z|1452;Winterspring|T|Xizzer Fizzbolt|JUMP|ENG_VEND|N|Buy the bind-on-pickup Schematic: Thorium Tube. Kor'gar in Riverglades is another seller; use the jump button for his waypoint.|
+N Xizzer Fizzbolt in Winterspring|QID|202060030|M|60.8,38.4|Z|1452;Winterspring|N|Buy the bind-on-pickup Schematic: Thorium Tube. Kor'gar in Riverglades is another seller; use the jump button for his waypoint.|JUMP|ENG_VEND|T|Xizzer Fizzbolt|
 M Thorium Tubes to 300|QID|202060031|P|Engineering;202;300;1|N|Learn the Thorium Tube schematic and make tubes using 6 Thorium Bars each until skill 300. Allow extra bars for missed skill-ups.|
 N Engineering complete|QID|202060032|N|You have reached Engineering 300.|
 ]]

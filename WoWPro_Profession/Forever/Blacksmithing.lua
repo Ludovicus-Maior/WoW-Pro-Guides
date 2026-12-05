@@ -49,7 +49,7 @@ M Heavy Mithril Axe to 215|QID|164060020|P|Blacksmithing;164;215;1|N|Make about 
 M Mithril Coif to 225|QID|164060021|P|Blacksmithing;164;225;1|N|Make about 10 Mithril Coifs using Mithril Bars and Mageweave Cloth.|
 M Dense Sharpening Stones to 235|QID|164060022|P|Blacksmithing;164;235;1|N|Make Dense Sharpening Stones using Dense Stone.|
 M Heavy Mithril Boots to 240|QID|164060023|P|Blacksmithing;164;240;1|N|Make Heavy Mithril Boots using Mithril Bars and Thick Leather.|
-N Imperial Plate plans in Tanaris|QID|164060024|JUMP|BS_VEND|N|At level 50, complete A Blue Light Bargain for Derotain Mudsipper in Gadgetzan, then exchange Thorium Bars for the Imperial Plate Belt, Bracer, Boots, and Leggings plans. Use the jump button for his waypoint. World-drop plans from the Auction House are alternatives.|
+N Imperial Plate plans in Tanaris|QID|164060024|N|At level 50, complete A Blue Light Bargain for Derotain Mudsipper in Gadgetzan, then exchange Thorium Bars for the Imperial Plate Belt, Bracer, Boots, and Leggings plans. Use the jump button for his waypoint. World-drop plans from the Auction House are alternatives.|JUMP|BS_VEND|
 M Imperial Plate Belt to 245|QID|164060025|P|Blacksmithing;164;245;1|N|Make Imperial Plate Belts with Thorium Bars, Rugged Leather, and Aquamarine until 245.|
 M Imperial Plate Bracers to 270|QID|164060026|P|Blacksmithing;164;270;1|N|Make Imperial Plate Bracers using Thorium Bars and Star Rubies until 270.|
 M Imperial Plate Boots to 290|QID|164060027|P|Blacksmithing;164;290;1|N|Make Imperial Plate Boots using Thorium Bars, Star Rubies, and Aquamarines until 290.|

@@ -7,7 +7,7 @@ WoWPro:GuideNickname(guide, "MIN_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[
 N Mining 1-300|QID|186060001|N|Mine deposits until you reach each skill target. Choose a suitable zone for your character and avoid dangerous caves or hostile towns. Skill-ups become less frequent as deposits turn green.|
-N Learn Mining|QID|186060002|JUMP|MIN_VEND|N|Learn Mining from a trainer and buy a Mining Pick from a mining or general goods vendor. Keep the pick in your bags and enable Find Minerals. Use the jump button for supply vendors and optional recipe sources.|
+N Learn Mining|QID|186060002|N|Learn Mining from a trainer and buy a Mining Pick from a mining or general goods vendor. Keep the pick in your bags and enable Find Minerals. Use the jump button for supply vendors and optional recipe sources.|JUMP|MIN_VEND|
 N Copper to 65|QID|186060003|P|Mining;186;65;1|N|Mine Copper Veins in a starting zone such as Durotar, Mulgore, Elwynn Forest, Dun Morogh, Tirisfal Glades, Teldrassil, or Zephras Isle. Smelting Copper Ore at a forge can also give skill points.|
 N Train Journeyman Mining|QID|186060004|N|At Mining 50, learn Journeyman from a full Mining trainer before reaching the 75 skill cap. Starting-area junior trainers may not teach it.|
 N Tin and silver to 125|QID|186060005|P|Mining;186;125;1|N|Mine Tin Veins from skill 65 and Silver Veins from 75. Try Wetlands, Westfall, Silverpine Forest, Hillsbrad Foothills, or Ashenvale. Smelting tin, bronze, or silver can help with early points.|

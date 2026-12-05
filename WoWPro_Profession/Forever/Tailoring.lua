@@ -44,9 +44,9 @@ M Black Mageweave Shoulders to 205|QID|197060018|P|Tailoring;197;205;1|N|Use Mag
 N Prepare Runecloth Bolts|QID|197060019|N|Make at least 23 Runecloth Bolts and keep them. More bolts will be needed throughout the remaining route.|
 M Red Mageweave Bags to 225|QID|197060020|P|Tailoring;197;225;1|N|Use Mageweave Bolts, Red Dye, and Heavy Silken Thread. Runecloth Belts are an alternative from skill 215.|
 M Runecloth Belts to 240|QID|197060021|P|Tailoring;197;240;1|N|Use Runecloth Bolts and Rune Thread.|
-N Buy Runecloth Gloves pattern|QID|197060022|JUMP|TAIL_VEND|N|Buy the bind-on-pickup pattern from Qia in Winterspring. Use the jump button for the vendor waypoint.|
+N Buy Runecloth Gloves pattern|QID|197060022|N|Buy the bind-on-pickup pattern from Qia in Winterspring. Use the jump button for the vendor waypoint.|JUMP|TAIL_VEND|
 M Runecloth Gloves to 250|QID|197060023|P|Tailoring;197;250;1|N|Use Runecloth Bolts, Rugged Leather, and Rune Thread.|
-N Obtain Runecloth Cuffs pattern|QID|197060024|JUMP|TAIL_VEND|N|Buy the bind-on-pickup pattern from Pexmit in Mount Hyjal. Horde tailors can also obtain it from Threading a Solution after its prerequisite quests. Use the jump button for the vendor waypoint.|
+N Obtain Runecloth Cuffs pattern|QID|197060024|N|Buy the bind-on-pickup pattern from Pexmit in Mount Hyjal. Horde tailors can also obtain it from Threading a Solution after its prerequisite quests. Use the jump button for the vendor waypoint.|JUMP|TAIL_VEND|
 M Runecloth Cuffs to 280|QID|197060025|P|Tailoring;197;280;1|N|Use Runecloth Bolts, Ironweb Spider Silk, and Rune Thread. If the cuffs are unavailable, learn Runecloth Shoulders from an Auction House pattern and make gloves to 260, then shoulders to 280.|
 N Obtain a finishing pattern|QID|197060026|N|Buy Pattern: Runecloth Shoulders or Pattern: Wizardweave Turban on the Auction House; both are world drops. The remaining materials depend on your choice.|
 M Finish Tailoring to 300|QID|197060027|P|Tailoring;197;300;1|N|Make Runecloth Shoulders or Wizardweave Turbans until 300. These are green near the end, so expect many extra crafts.|

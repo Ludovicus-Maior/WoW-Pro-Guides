@@ -8,7 +8,7 @@ WoWPro:GuideSteps(guide, function()
 return [[
 N Herbalism 1-300|QID|182060001|N|Gather herbs until you reach each skill target. Pick an accessible zone and expect fewer skill-ups when herbs turn green.|
 N Learn Herbalism|QID|182060002|N|Learn Herbalism from a trainer and enable Find Herbs. Tracking turns off on death, so enable it again after resurrecting.|
-N Optional herb bags|QID|182060014|JUMP|HERB_VEND|N|An herb bag is optional; no tool is needed to gather herbs. Use the jump button for bag vendor waypoints.|
+N Optional herb bags|QID|182060014|N|An herb bag is optional; no tool is needed to gather herbs. Use the jump button for bag vendor waypoints.|JUMP|HERB_VEND|
 N Starting herbs to 70|QID|182060003|P|Herbalism;182;70;1|N|Gather Peacebloom and Silverleaf in any starting zone. Earthroot requires Herbalism 15.|
 N Train Journeyman Herbalism|QID|182060004|N|At skill 50, learn Journeyman from a full Herbalism trainer before reaching the 75 cap. Junior trainers in starting areas may not teach it.|
 N Herbs to 115|QID|182060005|P|Herbalism;182;115;1|N|Gather Mageroyal and Briarthorn in Silverpine Forest, Loch Modan, or Darkshore. Stranglekelp requires skill 85.|

@@ -45,7 +45,7 @@ M Minor Protection to 109|QID|333060008|P|Enchanting;333;109;1|N|Use Enchant Clo
 N Make Runed Silver Rod|QID|333060009|N|Make a Runed Silver Rod using a Silver Rod, Shadowgem, Strange Dust, and Lesser Magic Essence. Obtain the Silver Rod from a blacksmith or the Auction House.|
 M Minor Protection to 130|QID|333060010|P|Enchanting;333;130;1|N|Continue Enchant Cloak - Minor Protection using Strange Dust.|
 M Minor Stamina to 150|QID|333060011|P|Enchanting;333;150;1|N|Use Enchant Boots - Minor Stamina with Strange Dust until 150.|
-N Buy oil formulas|QID|333060012|JUMP|ENCH_VEND|N|Buy Formula: Minor Mana Oil and Formula: Lesser Wizard Oil from an Enchanting supplies vendor in a capital city. Use the jump button for vendor waypoints.|
+N Buy oil formulas|QID|333060012|N|Buy Formula: Minor Mana Oil and Formula: Lesser Wizard Oil from an Enchanting supplies vendor in a capital city. Use the jump button for vendor waypoints.|JUMP|ENCH_VEND|
 N Train Expert Enchanting|QID|333060013|N|At character level 20 and skill 125, learn Expert from Hgarth in Stonetalon Mountains, Kitta Firewind in Elwynn Forest, Vanessa Sellers in Dalaran, or Melanie Sable in Riverglades.|
 N Make Runed Golden Rod|QID|333060014|N|At skill 150, make a Runed Golden Rod using a Golden Rod, Iridescent Pearl, Greater Astral Essence, and Soul Dust.|
 M Minor Mana Oil to 165|QID|333060015|P|Enchanting;333;165;1|N|Use Soul Dust, Maple Seeds, and Leaded Vials. Learn the purchased formula first.|
@@ -55,13 +55,13 @@ M Lesser Wizard Oil to 220|QID|333060018|P|Enchanting;333;220;1|N|Use Vision Dus
 M Greater Defense to 225|QID|333060019|P|Enchanting;333;225;1|N|Use Enchant Cloak - Greater Defense with Vision Dust.|
 N Train Artisan Enchanting|QID|333060020|N|At character level 35 and skill 200, learn Artisan from Annora inside Uldaman in Badlands before passing 225. Clear the enemies in her area to make her appear. Bring Vision Dust and enough gold to learn her later recipes before leaving.|
 M Glove Agility to 250|QID|333060021|P|Enchanting;333;250;1|N|Use Enchant Gloves - Agility with Vision Dust until 250.|
-N Buy Silithus oil formulas|QID|333060022|JUMP|ENCH_VEND|N|Buy Formula: Lesser Mana Oil and Formula: Wizard Oil from Kania in Silithus. Use the jump button for her waypoint.|
+N Buy Silithus oil formulas|QID|333060022|N|Buy Formula: Lesser Mana Oil and Formula: Wizard Oil from Kania in Silithus. Use the jump button for her waypoint.|JUMP|ENCH_VEND|
 M Lesser Mana Oil to 270|QID|333060023|P|Enchanting;333;270;1|N|Use Dream Dust, Purple Lotus, and Crystal Vials.|
-N Buy Greater Stamina formula|QID|333060024|JUMP|ENCH_VEND|N|Buy the bind-on-pickup Formula: Enchant Shield - Greater Stamina from Daniel Bartlett in Undercity or Mythrin'dir in Darnassus. Use the jump button for vendor waypoints.|
+N Buy Greater Stamina formula|QID|333060024|N|Buy the bind-on-pickup Formula: Enchant Shield - Greater Stamina from Daniel Bartlett in Undercity or Mythrin'dir in Darnassus. Use the jump button for vendor waypoints.|JUMP|ENCH_VEND|
 M Greater Stamina to 275|QID|333060025|P|Enchanting;333;275;1|N|Use Enchant Shield - Greater Stamina with Dream Dust.|
 M Wizard Oil to 295|QID|333060026|P|Enchanting;333;295;1|N|Use Illusion Dust, Firebloom, and Crystal Vials.|
 M Greater Stamina to 299|QID|333060027|P|Enchanting;333;299;1|N|Use Enchant Shield - Greater Stamina with Dream Dust. Continue with Wizard Oil instead if preferred.|
-N Buy Runed Arcanite Rod formula|QID|333060028|JUMP|ENCH_VEND|N|Buy the bind-on-pickup formula from Lorelae Wintersong in Moonglade. Use the jump button for her waypoint.|
+N Buy Runed Arcanite Rod formula|QID|333060028|N|Buy the bind-on-pickup formula from Lorelae Wintersong in Moonglade. Use the jump button for her waypoint.|JUMP|ENCH_VEND|
 M Runed Arcanite Rod to 300|QID|333060029|P|Enchanting;333;300;1|N|Make a Runed Arcanite Rod using an Arcanite Rod, Golden Pearl, Illusion Dust, Greater Eternal Essence, and Brilliant Shards. Keep the rod for high-level enchants. If you already made it, continue the previous enchant to 300.|
 N Enchanting complete|QID|333060030|N|You have reached Enchanting 300.|
 ]]

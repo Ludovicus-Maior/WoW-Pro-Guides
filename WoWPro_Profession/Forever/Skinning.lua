@@ -7,7 +7,7 @@ WoWPro:GuideNickname(guide, "SKIN_FOR")
 WoWPro:GuideSteps(guide, function()
 return [[
 N Skinning 1-300|QID|393060001|N|Loot and skin eligible creatures until each target skill. For creatures level 20 or higher, skinning generally requires five skill per creature level. Some starting-area trainers only teach to 75.|
-N Learn Skinning|QID|393060002|JUMP|SKIN_VEND|N|Learn Skinning and buy a Skinning Knife from a general goods or leatherworking supplies vendor. Keep it in your bags. Use the jump button for vendor waypoints.|
+N Learn Skinning|QID|393060002|N|Learn Skinning and buy a Skinning Knife from a general goods or leatherworking supplies vendor. Keep it in your bags. Use the jump button for vendor waypoints.|JUMP|SKIN_VEND|
 N Skin to 75|QID|393060003|P|Skinning;393;75;1|N|Skin beasts in a starting area, such as boars in Durotar or wolves in Elwynn Forest. At skill 50, learn Journeyman Skinning from a full trainer before reaching the 75 cap.|
 N Train Journeyman Skinning|QID|393060004|N|If you have not already done so, learn Journeyman Skinning from a full trainer.|
 N Skin to 130|QID|393060005|P|Skinning;393;130;1|N|Skin beasts in Loch Modan or raptors and other beasts in The Barrens. Choose creatures your current skill can skin.|

@@ -39,15 +39,15 @@ M Heavy Leather to 130|QID|165060011|P|Leatherworking;165;130;1|N|Convert Medium
 N Prepare Cured Heavy Hide|QID|165060012|N|Cure 25 Heavy Hides using Salt and keep them for shoulders and gloves. If hides are unavailable, use Hillman's Leather Gloves to reach 150 and choose the no-hide recipes below.|
 M Hillman's Leather Gloves to 150|QID|165060013|P|Leatherworking;165;150;1|N|Make gloves using Medium Leather and Fine Thread until 150.|
 N Train Expert Leatherworking|QID|165060014|N|At character level 20 and skill 125, learn Expert from Una in Thunder Bluff or Telonis in Darnassus before passing 150.|
-M Barbaric Shoulders to 165|QID|165060015|P|Leatherworking;165;165;1|JUMP|LW_VEND|N|Use Heavy Leather, Cured Heavy Hide, and Fine Thread. Without hides, buy the Barbaric Leggings pattern from Lardan in Ashenvale or Jandia in Thousand Needles and make leggings instead. Use the jump button for vendor waypoints.|
+M Barbaric Shoulders to 165|QID|165060015|P|Leatherworking;165;165;1|N|Use Heavy Leather, Cured Heavy Hide, and Fine Thread. Without hides, buy the Barbaric Leggings pattern from Lardan in Ashenvale or Jandia in Thousand Needles and make leggings instead. Use the jump button for vendor waypoints.|JUMP|LW_VEND|
 M Guardian Gloves to 175|QID|165060016|P|Leatherworking;165;175;1|N|Use Heavy Leather, Cured Heavy Hide, and Silken Thread. Without hides, start Barbaric Harness instead.|
 M Barbaric Harness to 185|QID|165060017|P|Leatherworking;165;185;1|N|Use Heavy Leather, Fine Thread, and Iron Buckles. Thick Armor Kits are an alternative if buckles are unavailable.|
 M Nightscape Headbands to 210|QID|165060018|P|Leatherworking;165;210;1|N|Use Thick Leather and Silken Thread. Reaching 210 ensures you can learn Nightscape Pants.|
 N Train Artisan Leatherworking|QID|165060019|N|At character level 35 and skill 200, learn Artisan from Hahrana Ironhide in Feralas or Drakk Stonehand in The Hinterlands before passing 225. Specialization is optional.|
 M Nightscape Pants to 235|QID|165060020|P|Leatherworking;165;235;1|N|Use Thick Leather and Silken Thread.|
-N Buy Wicked Leather Gauntlets pattern|QID|165060021|JUMP|LW_VEND|N|Buy the bind-on-pickup pattern from Werg Thickblade in Tirisfal Glades or Leonard Porter in Western Plaguelands. Use the jump button for vendor waypoints.|
+N Buy Wicked Leather Gauntlets pattern|QID|165060021|N|Buy the bind-on-pickup pattern from Werg Thickblade in Tirisfal Glades or Leonard Porter in Western Plaguelands. Use the jump button for vendor waypoints.|JUMP|LW_VEND|
 M Wicked Leather Gauntlets to 265|QID|165060022|P|Leatherworking;165;265;1|N|Use Rugged Leather, Black Dye, and Rune Thread.|
-N Buy Runic Leather Headband pattern|QID|165060023|JUMP|LW_VEND|N|Buy the bind-on-pickup pattern from Jase Farlane at Light's Hope Chapel in Eastern Plaguelands. Use the jump button for the vendor waypoint.|
+N Buy Runic Leather Headband pattern|QID|165060023|N|Buy the bind-on-pickup pattern from Jase Farlane at Light's Hope Chapel in Eastern Plaguelands. Use the jump button for the vendor waypoint.|JUMP|LW_VEND|
 M Runic Leather Headbands to 300|QID|165060024|P|Leatherworking;165;300;1|N|Use Rugged Leather, Runecloth, and Rune Thread. The recipe becomes green near the end, so bring extra materials.|
 N Leatherworking complete|QID|165060025|N|You have reached Leatherworking 300.|
 ]]

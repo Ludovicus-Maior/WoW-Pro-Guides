@@ -8,16 +8,16 @@ WoWPro:BuyersGuide(guide)
 WoWPro:NoCache(guide)
 WoWPro:GuideSteps(guide, function()
 return [[
-N Return to Mining|QID|186080001|JUMP|MIN_FOR|S!US|N|Use the jump button to return to the Mining guide.|
+N Return to Mining|QID|186080001|S!US|N|Use the jump button to return to the Mining guide.|JUMP|MIN_FOR|
 N Using this list|QID|186080002|N|These are selected Mining supply vendors and optional recipe sources, not a complete list. Enable Scroll Mode to browse alternatives. Choose a source for your faction or a neutral one; right-click its step and select Map Coordinates. Stay in this guide until you reach the waypoint. Recipe steps are not required for the Mining leveling route.|
-N [Alliance] Tharynn Bouden in Elwynn Forest|QID|186080003|M|41.8,67.0|Z|1429;Elwynn Forest|FACTION|Alliance|T|Tharynn Bouden|N|Mining Pick and Apprentice's Mining Pack, in Goldshire.|
-N [Alliance] Kaita Deepforge in Stormwind City|QID|186080004|M|63.2,37.7|Z|1453;Stormwind City|FACTION|Alliance|T|Kaita Deepforge|N|Mining Pick and Coal, in the Dwarven District.|
-N [Horde] Abigail Shiel in Tirisfal Glades|QID|186080005|M|61.0,52.4|Z|1420;Tirisfal Glades|FACTION|Horde|T|Abigail Shiel|N|Mining Pick and Apprentice's Mining Pack, in Brill.|
-N [Horde] Andrew Hilbert in Silverpine Forest|QID|186080006|M|43.2,40.6|Z|1421;Silverpine Forest|FACTION|Horde|T|Andrew Hilbert|N|Mining Pick, inside the crypt at the Sepulcher.|
-N [Horde] Sovik in Orgrimmar|QID|186080007|M|75.0,24.4|Z|1454;Orgrimmar|FACTION|Horde|T|Sovik|N|Mining Pick, in the Valley of Honor.|
-N Ranik in The Barrens|QID|186080008|M|61.8,38.6|Z|1413;The Barrens|T|Ranik|N|Mining Pick, in Ratchet.|
-N [Optional] [Alliance] Gelman Stonehand in Stormwind City|QID|186080009|M|59.2,37.8|Z|1453;Stormwind City|FACTION|Alliance|T|Gelman Stonehand|N|Mining trainer upstairs in the Dwarven District. Learn Lodestone at skill 20, Smelt Azerothium at 275, and Smelt Heavy Thorium at 300, as well as ordinary smelting recipes. Heavy Thorium requires a Molten Foundry.|
-N [Optional] [Horde] Makaru in Orgrimmar|QID|186080010|M|73.1,26.1|Z|1454;Orgrimmar|FACTION|Horde|T|Makaru|N|Mining trainer in the Valley of Honor. Learn Lodestone at skill 20, Smelt Azerothium at 275, and Smelt Heavy Thorium at 300, as well as ordinary smelting recipes. Heavy Thorium requires a Molten Foundry.|
+N Tharynn Bouden in Elwynn Forest|QID|186080003|M|41.8,67.0|Z|1429;Elwynn Forest|N|Mining Pick and Apprentice's Mining Pack, in Goldshire.|FACTION|Alliance|T|Tharynn Bouden|
+N Kaita Deepforge in Stormwind City|QID|186080004|M|63.2,37.7|Z|1453;Stormwind City|N|Mining Pick and Coal, in the Dwarven District.|FACTION|Alliance|T|Kaita Deepforge|
+N Abigail Shiel in Tirisfal Glades|QID|186080005|M|61.0,52.4|Z|1420;Tirisfal Glades|N|Mining Pick and Apprentice's Mining Pack, in Brill.|FACTION|Horde|T|Abigail Shiel|
+N Andrew Hilbert in Silverpine Forest|QID|186080006|M|43.2,40.6|Z|1421;Silverpine Forest|N|Mining Pick, inside the crypt at the Sepulcher.|FACTION|Horde|T|Andrew Hilbert|
+N Sovik in Orgrimmar|QID|186080007|M|75.0,24.4|Z|1454;Orgrimmar|N|Mining Pick, in the Valley of Honor.|FACTION|Horde|T|Sovik|
+N Ranik in The Barrens|QID|186080008|M|61.8,38.6|Z|1413;The Barrens|N|Mining Pick, in Ratchet.|T|Ranik|
+N [Optional] Gelman Stonehand in Stormwind City|QID|186080009|M|59.2,37.8|Z|1453;Stormwind City|N|Mining trainer upstairs in the Dwarven District. Learn Lodestone at skill 20, Smelt Azerothium at 275, and Smelt Heavy Thorium at 300, as well as ordinary smelting recipes. Heavy Thorium requires a Molten Foundry.|FACTION|Alliance|T|Gelman Stonehand|
+N [Optional] Makaru in Orgrimmar|QID|186080010|M|73.1,26.1|Z|1454;Orgrimmar|N|Mining trainer in the Valley of Honor. Learn Lodestone at skill 20, Smelt Azerothium at 275, and Smelt Heavy Thorium at 300, as well as ordinary smelting recipes. Heavy Thorium requires a Molten Foundry.|FACTION|Horde|T|Makaru|
 N [Optional] Rock Garden blueprint in Wetlands|QID|186080011|M|53.4,65.3|Z|1437;Wetlands|N|Blueprint: Rock Garden drops from Relic Guardian inside Excavation Site: Wetlands. The waypoint marks the dungeon entrance, not the boss. Learning the recipe requires Mining 140.|
 N [Optional] Molten Foundry blueprint in Searing Gorge|QID|186080012|M|27.6,72.4|Z|1427;Searing Gorge|N|Blueprint: Molten Foundry drops from Ambassador Flamelash in Blackrock Depths. The waypoint marks the approach to Blackrock Mountain, not the boss. Learning the recipe requires Mining 300.|
 N [Optional] Lodestone materials|QID|186080013|N|For one Lodestone: 1 Rough Stone and 1 Copper Bar. This is not needed to level Mining. Left-click to skip this list or right-click individual items.|
