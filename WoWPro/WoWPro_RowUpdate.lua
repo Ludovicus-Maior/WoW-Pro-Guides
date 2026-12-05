@@ -1229,11 +1229,6 @@ local BuildDropdownMenu = function(i, currentRow, step, QID, coord, sticky, GID)
         tinsert(dropdown,
             {text = step.." Options", isTitle = true}
         )
-        if WoWPro.RETAIL then
-            -- TODO: Is this needed at all?
-            _G.QuestMapUpdateAllQuests()
-            _G.QuestPOIUpdateIcons()
-        end
         if coord then
             tinsert(dropdown,
                 {text = "Map Coordinates", func = function()
@@ -1575,6 +1570,12 @@ function WoWPro:RowUpdate(offset)
             WoWPro:CheckFunction(currentRow, button)
         end)
         table.insert(syncData.steps, k)
+
+        -- Refresh quest map data once per row rebuild, not once per menu.
+        if i == 1 and WoWPro.RETAIL then
+            _G.QuestMapUpdateAllQuests()
+            _G.QuestPOIUpdateIcons()
+        end
 
         -- Dropdown menu
         BuildDropdownMenu(i, currentRow, step, WoWPro.QID[k], formattedCoord, WoWPro.sticky[k], GID)
