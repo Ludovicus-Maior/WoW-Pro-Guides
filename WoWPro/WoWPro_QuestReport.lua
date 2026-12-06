@@ -241,14 +241,16 @@ function WoWPro.CheckQuestReport(action, qid)
         AddLocationDifference(lines, index, context, guide)
     end
 
+    -- Later quest objectives may be hidden until the quest is completed.
+    if action == "T" and idMatched and _G.C_QuestLog and _G.C_QuestLog.GetQuestObjectives then
+        local objectives = _G.C_QuestLog.GetQuestObjectives(qid)
+        AddObjectiveDifferences(lines, qid, objectives)
+    end
+
     _G.C_Timer.After(1, function()
         if _G.WoWProDB.global.questDifferenceReports ~= true or
             not WoWPro.GuideLoaded or _G.WoWProDB.char.currentguide ~= gid or
             WoWPro.step[index] ~= stepName or WoWPro.QID[index] ~= stepQID then return end
-        if action == "A" and idMatched and _G.C_QuestLog and _G.C_QuestLog.GetQuestObjectives then
-            local objectives = _G.C_QuestLog.GetQuestObjectives(qid)
-            AddObjectiveDifferences(lines, qid, objectives)
-        end
         if #lines == 0 then return end
         local details = table.concat(lines, "\n")
         local key = gid .. ":" .. action .. ":" .. qid .. ":" .. index
