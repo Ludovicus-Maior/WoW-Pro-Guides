@@ -1,0 +1,181 @@
+------------------------------------------------------------------------
+r1427 | funkehdude | 2026-11-26 23:24:52 +0000 (Thu, 26 Nov 2026) | 2 lines
+Changed paths:
+   M /trunk/AceConfig-3.0/AceConfigDialog-3.0/AceConfigDialog-3.0.lua
+   M /trunk/AceConfig-3.0/AceConfigRegistry-3.0/AceConfigRegistry-3.0.lua
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-EditBox.lua
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-MultiLineEditBox.lua
+
+Allow editboxes to be set to a read-only state where clicking on them once highlights all the text in the box, useful for editboxes designed for URLs or profile export strings (set = false)
+Allow editboxes to disable the okay button and trigger a GUI refresh after a singular input, useful for editboxes designed for profile import strings (setOnChange = true)
+------------------------------------------------------------------------
+r1426 | funkehdude | 2026-11-20 13:50:23 +0000 (Fri, 20 Nov 2026) | 1 line
+Changed paths:
+   M /trunk/AceGUI-3.0/widgets/AceGUIContainer-DropDownGroup.lua
+   M /trunk/AceGUI-3.0/widgets/AceGUIContainer-InlineGroup.lua
+   M /trunk/AceGUI-3.0/widgets/AceGUIContainer-TabGroup.lua
+
+Correct some math in an attempt to resolve some obscure layout issues at certain UI scales
+------------------------------------------------------------------------
+r1425 | funkehdude | 2026-11-20 13:18:18 +0000 (Fri, 20 Nov 2026) | 1 line
+Changed paths:
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-CheckBox.lua
+
+AceGUIWidget-CheckBox: Fix text description sometimes becoming truncated
+------------------------------------------------------------------------
+r1424 | nevcairiel | 2026-10-28 08:31:52 +0000 (Wed, 28 Oct 2026) | 1 line
+Changed paths:
+   M /trunk
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Recognize RP-PVP for Forever realms
+------------------------------------------------------------------------
+r1423 | funkehdude | 2026-10-21 14:30:56 +0000 (Wed, 21 Oct 2026) | 1 line
+Changed paths:
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: The bug with surname being nil has long since been fixed
+------------------------------------------------------------------------
+r1422 | funkehdude | 2026-10-21 13:45:21 +0000 (Wed, 21 Oct 2026) | 1 line
+Changed paths:
+   M /trunk/Ace3.toc
+
+Bump toc
+------------------------------------------------------------------------
+r1421 | nevcairiel | 2026-10-02 13:14:52 +0000 (Fri, 02 Oct 2026) | 14 lines
+Changed paths:
+   M /trunk
+   M /trunk/AceTab-3.0/AceTab-3.0.lua
+
+AceTab-3.0: compute the common substring when usagefunc is true 
+
+OnTabPressed only computed allGCBS inside the `type(usagefunc) == 'function'`
+branch, so a completion registered with usagefunc = true (the documented way
+to squelch usage output) left allGCBS nil whenever two or more words matched.
+Line 431 then concatenated nil:
+
+  AceTab-3.0.lua:430: attempt to concatenate upvalue 'allGCBS' (a nil value)
+
+Reproduce: RegisterTabCompletion("x", "/x ", {"on", "off"}, true), type
+"/x " and press Tab. Single-match completions never hit it, which is why it
+goes unnoticed. Move the GCBS loop above the branch so both paths have it.
+
+Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>
+------------------------------------------------------------------------
+r1420 | nevcairiel | 2026-10-02 05:28:27 +0000 (Fri, 02 Oct 2026) | 1 line
+Changed paths:
+   M /trunk
+   M /trunk/.luacheckrc
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-ColorPicker.lua
+
+AceGUI-3.0: ColorPicker: Fix alpha being inverted in Forever
+------------------------------------------------------------------------
+r1419 | nevcairiel | 2026-09-25 11:47:59 +0000 (Fri, 25 Sep 2026) | 1 line
+Changed paths:
+   M /trunk
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Remove leftover build info
+------------------------------------------------------------------------
+r1418 | nevcairiel | 2026-09-25 11:46:16 +0000 (Fri, 25 Sep 2026) | 4 lines
+Changed paths:
+   M /trunk
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Have the name generation API more closely match Blizzards name generation
+
+If no surname is available, don't try to append an empty one. Maybe
+they'll make them optional for unique singular names at some point.
+------------------------------------------------------------------------
+r1417 | nevcairiel | 2026-09-25 11:46:09 +0000 (Fri, 25 Sep 2026) | 1 line
+Changed paths:
+   M /trunk
+   M /trunk/.luacheckrc
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Check for region-wide names using the appropriate API
+------------------------------------------------------------------------
+r1416 | funkehdude | 2026-09-25 11:37:05 +0000 (Fri, 25 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Remove `realmKey` from `charKey` in WoW Forever as names are unique across all rulesets (PvE/PvP/etc)
+------------------------------------------------------------------------
+r1415 | funkehdude | 2026-09-25 11:12:28 +0000 (Fri, 25 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/.luacheckrc
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Swap UnitName for UnitNameUnmodified. Fix compatibility with WoW Forever's latest beta update (once again includes the surname in the profile).
+------------------------------------------------------------------------
+r1414 | funkehdude | 2026-09-18 01:23:16 +0000 (Fri, 18 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/.luacheckrc
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Compatibility with WoW Forever
+------------------------------------------------------------------------
+r1413 | funkehdude | 2026-09-17 22:54:34 +0000 (Thu, 17 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/Ace3.toc
+
+Bump toc
+------------------------------------------------------------------------
+r1412 | funkehdude | 2026-09-08 01:02:22 +0000 (Tue, 08 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/Ace3.toc
+
+Bump toc
+------------------------------------------------------------------------
+r1411 | funkehdude | 2026-09-06 22:47:39 +0000 (Sun, 06 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-Icon.lua
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-Label.lua
+
+AceGUI-3.0: Forgot to bump versions.
+------------------------------------------------------------------------
+r1410 | funkehdude | 2026-09-06 22:45:42 +0000 (Sun, 06 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-Icon.lua
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-Label.lua
+
+AceGUI-3.0: Add `:SetImageByAtlas` API to the `AceGUIWidget-Icon` and `AceGUIWidget-Label` widgets.
+------------------------------------------------------------------------
+r1409 | funkehdude | 2026-09-03 22:41:24 +0000 (Thu, 03 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/AceConfig-3.0/AceConfigDialog-3.0/AceConfigDialog-3.0.lua
+
+AceConfig-3.0/AceConfigDialog-3.0: Slightly bigger popup size.
+------------------------------------------------------------------------
+r1408 | funkehdude | 2026-09-03 15:37:56 +0000 (Thu, 03 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/AceDBOptions-3.0/AceDBOptions-3.0.lua
+
+AceDBOptions-3.0: Increase the character limit to 50, increase the width of the dropdown so that a 50 character profile should always show.
+------------------------------------------------------------------------
+r1407 | funkehdude | 2026-09-03 15:26:34 +0000 (Thu, 03 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Bump limit to 50 characters
+------------------------------------------------------------------------
+r1406 | funkehdude | 2026-09-03 04:12:17 +0000 (Thu, 03 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/AceDB-3.0/AceDB-3.0.lua
+
+AceDB-3.0: Restrict profile names to between 1 and 30 characters. Existing profiles remain and can be copied to a new name.
+------------------------------------------------------------------------
+r1405 | funkehdude | 2026-09-03 02:03:09 +0000 (Thu, 03 Sep 2026) | 1 line
+Changed paths:
+   M /trunk/.luacheckrc
+   M /trunk/AceDBOptions-3.0/AceDBOptions-3.0.lua
+
+AceDBOptions-3.0: Validate new profile names (Restrict to 30 characters, must contain some text)
+------------------------------------------------------------------------
+r1404 | funkehdude | 2026-08-26 22:31:26 +0000 (Wed, 26 Aug 2026) | 1 line
+Changed paths:
+   M /trunk/AceGUI-3.0/widgets/AceGUIWidget-Heading.lua
+
+AceGUI-3.0/widgets/AceGUIWidget-Heading: Support secret text
+------------------------------------------------------------------------
+

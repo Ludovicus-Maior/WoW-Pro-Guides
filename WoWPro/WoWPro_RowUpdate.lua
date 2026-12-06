@@ -1072,7 +1072,8 @@ local function BuildTargetMacro(target)
     end
 
     -- Default: clear dead target, target mob, set skull marker
-    return "/cleartarget[dead]\n/target " .. tar .. "\n/tm [@target,exists,nodead] 8"
+        return "/cleartarget\n/target " .. tar ..
+        "\n/tm [@target,exists,nodead] 0\n/tm [@target,exists,nodead] 8"
 end
 
 -- Helper: Setup secured overlay for target button

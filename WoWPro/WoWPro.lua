@@ -352,8 +352,17 @@ local defaults = { profile = {
     resizeoverride = false,
     titlebar = true,
     titlecolor = {0.5, 0.5, 0.5, 1},
+    titlebgtexture = [[Interface\Tooltips\UI-Tooltip-Background]],
+    titlebarbordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
+    titlebarborder = true,
+    -- Preserve the original thin border until its controls are changed.
+    titlebarborderedgesize = 1,
     bgtexture = [[Interface\Tooltips\UI-Tooltip-Background]],
     bgcolor = {0, 0, 0, 0.8},
+    buttonbarbgtexture = [[Interface\Tooltips\UI-Tooltip-Background]],
+    buttonbarbgcolor = {0, 0, 0, 0},
+    guidebgtexture = [[Interface\Tooltips\UI-Tooltip-Background]],
+    guidebgcolor = {0, 0, 0, 0},
     bordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
     border = false,
     buttonbarbordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
@@ -461,6 +470,10 @@ end
 
 function WoWPro:OnInitialize()
     local isNewInstall = not _G.WoWProData or next(_G.WoWProData) == nil
+    local resetGeneration = _G.WoWProData and _G.WoWProData.global and _G.WoWProData.global.resetGeneration
+    if resetGeneration and (not WoWProCharDB or WoWProCharDB.resetGeneration ~= resetGeneration) then
+        WoWProCharDB = { resetGeneration = resetGeneration }
+    end
     MigrateProfileSettings()
     -- Seed presets before AceDB caches the active profile and applies defaults.
     RegisterThemeProfile()
@@ -575,10 +588,40 @@ function WoWPro:OnInitialize()
 end
 
 function WoWPro:RESET()
-    -- Lets try to get things back on track
+    -- Other characters' per-character SavedVariables can only be cleared when they log in.
+    local generation = (WoWProDB.global.resetGeneration or 0) + 1
+    _G.WoWProData = { global = { resetGeneration = generation } }
     WoWProDB = nil
     WoWProCharDB = nil
-    WoWPro:OnInitialize()
+    _G.ReloadUI()
+end
+
+function WoWPro:ResetCharacter()
+    local data = WoWProDB.sv
+    local charKey = WoWProDB.keys.char
+    local baseName = "Reset - " .. charKey
+    local profileName = baseName
+    local suffix = 1
+    local function profileInUse(name)
+        if data.profiles and data.profiles[name] then
+            return true
+        end
+        for _, profile in pairs(data.profileKeys) do
+            if profile == name then
+                return true
+            end
+        end
+        return false
+    end
+    while profileInUse(profileName) do
+        suffix = suffix + 1
+        profileName = baseName .. " " .. suffix
+    end
+    data.profileKeys[charKey] = profileName
+    for key in pairs(WoWProDB.char) do
+        WoWProDB.char[key] = nil
+    end
+    WoWProCharDB = nil
     _G.ReloadUI()
 end
 
@@ -1368,5 +1411,15 @@ if not TourGuide['RegisterGuide'] then
         WoWPro:GuideNextGuide(guide, nextGID)
         WoWPro:GuideName(guide, zonename)
         WoWPro:GuideSteps(guide, steps)
+    end
+end
+
+local _, AceDB_minor = _G.LibStub:GetLibrary("AceDB-3.0")
+if WoWPro.FOREVER then
+    local required_minor = 40
+    if AceDB_minor < required_minor then
+        WoWPro:Error("AceDB-3.0 is version %d, must be at least %d", AceDB_minor, required_minor)
+    else
+        WoWPro:print("FOREVER: AceDB-3.0 is version %d", AceDB_minor)
     end
 end

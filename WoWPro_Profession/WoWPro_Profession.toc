@@ -1,4 +1,4 @@
-## Interface: 11509,16001,20506,38002,50504,120105
+## Interface: 11509,16001,20506,38002,50504,120107
 ## Title: |cffFF9900WoW-|r|cff46921APro|r Professions
 ## Notes: Professions guides guides created by the WoW-Pro Community
 ## Author: Twists
