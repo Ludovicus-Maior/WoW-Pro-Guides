@@ -763,6 +763,7 @@ end
 -- Noting that a quest is being completed for AutoTurnin --
 WoWPro.RegisterEventHandler("QUEST_COMPLETE", function(event, ...)
     WoWPro.CaptureQuestReportContext("T")
+    WoWPro.CheckQuestReport("T", _G.GetQuestID())
     local qidx = WoWPro.ActiveStepIndex()
     if not qidx then return end
     local questtitle = _G.GetTitleText();
