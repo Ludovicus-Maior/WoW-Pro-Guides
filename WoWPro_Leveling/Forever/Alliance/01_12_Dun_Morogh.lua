@@ -243,8 +243,9 @@ A The Hunter's Path|QID|6075|M|30.6,45.4|Z|1426; Dun Morogh|N|From Tristane Shad
 H Thunderbrew Distillery|ACTIVE|310|M|47.37,52.51|Z|1426; Dun Morogh|N|Hearth back to Kharanos, or run if your Hearth is on cooldown.|TZ|Kharanos|
 T Bitter Rivals|QID|310|M|47.72,52.70|Z|1426; Dun Morogh|N|To the Unguarded Thunder Ale Barrel (through the kitchen and down the stairs).\n[color=FF0000]NOTE: [/color]If Jarven Thunderbrew is in the way, you'll have to get him to leave the area.\nManually check this step off to do that (DO NOT SKIP IT).|
 B Thunder Ale|ACTIVE|310|M|47.38,52.52|Z|1426; Dun Morogh|L|2686|ITEM|2686|N|from Innkeeper Belm.|
-N Distracting Jarven|QID|308|ACTIVE|310|M|47.65,52.66|Z|1426; Dun Morogh|N|Give the Thunder Ale to Jarven Thunderbrew and he'll walk away.\n[color=FF0000]NOTE: [/color]Manually check this step off when he has left the area.|
-T Bitter Rivals|QID|310|M|47.72,52.70|Z|1426; Dun Morogh|N|To the Unguarded Thunder Ale Barrel.| ;140
+t Distracting Jarven|ACTIVE|310|M|47.65,52.66|Z|1426; Dun Morogh|L|2686|N|You need a Thunder Ale before you can distract Jarven.|S!US|
+t Distracting Jarven|ACTIVE|310|M|47.65,52.66|Z|1426; Dun Morogh|N|Give the Thunder Ale to Jarven Thunderbrew and he'll walk away.|
+T Bitter Rivals|QID|310|M|47.72,52.70|Z|1426; Dun Morogh|N|To the Unguarded Thunder Ale Barrel.\n[color=FF0000]NOTE: [/color]You cannot proceed further until Jarven has left the area.| ;140
 A Return to Marleth|QID|311|PRE|310|M|47.66,52.64|Z|1426; Dun Morogh|N|From the Unguarded Thunder Ale Barrel.|
 T Frostmane Hold|QID|287|M|46.76,53.81|Z|1426; Dun Morogh|N|To Senir Whitebeard.| ;590
 A The Reports|QID|291|PRE|319|M|46.76,53.81|Z|1426; Dun Morogh|N|From Senir Whitebeard.|
@@ -321,15 +322,15 @@ T The Reports|QID|291|M|39.56,57.47|Z|1455; Ironforge|N|To Senator Barin Redston
 r Housekeeping|ACTIVE|98326|PRE|95041&291|N|Before leaving Ironforge, take a minute to visit the bank to pick up or drop off items, the Auction House, or any of the profession trainers.\n[color=FF0000]NOTE: [/color]Manually check this step off when you are done.|IZ|Ironforge|
 R The Grizzled Den|ACTIVE|98326|M|41.25,58.35|Z|1426; Dun Morogh|N|Make your way to the Grizzled Den to find Frosthowl.|
 K Frosthowl|ACTIVE|98326|M|40.13,48.06|Z|1426; Dun Morogh|L|280426|ITEM|280426|N|Frosthowl on the frozen pond at the back of the Grizzled Den.\n[color=FF0000]NOTE: [/color]Stay to the left at the first fork after entering the cave, and when the path splits, go down the left path.|
-A Tundra MacGrann's Stolen Stash|QID|312|PRE|320|M|34.57,51.65|Z|1426; Dun Morogh|N|From Tundra MacGrann.\n[color=FF0000]NOTE: [/color]As you make your way around the mountain (you can go either direction), you'll find a path leading north/south into the hills. Follow this path until you see the cave on the east side. MacGrann's camp is up the hill directly across from it.|ELITE|
-C Tundra MacGrann's Stolen Stash|QID|312|M|38.52,53.93|Z|1426; Dun Morogh|N|Loot MacGrann's Dried Meats from the stolen meat locker inside Old Icebeard's cave.\n[color=FF0000]NOTE: [/color]When he eventually leaves the cave (be patient), run inside and grab it quick. He will give chase, but only for a short distance.\n\nDon't be silly and go in with full bags.|
+A Tundra MacGrann's Stolen Stash|QID|312|PRE|320|M|34.57,51.65|Z|1426; Dun Morogh|N|From Tundra MacGrann.\n[color=FF0000]NOTE: [/color]Exit the cave and as you make your way around the mountain (you can go either direction), you'll find a path leading north/south (depending on which direction you're coming from) into the hills. Follow this path until you see the cave on the one side; MacGrann's camp is up the hill directly across from it.|ELITE|
+C Tundra MacGrann's Stolen Stash|QID|312|M|38.52,53.93|Z|1426; Dun Morogh|N|Loot MacGrann's Dried Meats from the stolen meat locker inside Old Icebeard's cave.\n[color=FF0000]NOTE: [/color]When he eventually leaves the cave (4-5 minutes, be patient), run inside and grab it quick. He'll rush back to the cave to give chase, but only for a short distance.\n\nDon't be silly and go in with full bags.|
 T Tundra MacGrann's Stolen Stash|QID|312|M|34.57,51.65|Z|1426; Dun Morogh|N|To Tundra MacGrann.|
 T Rejold's New Brew|QID|415|M|30.19,45.72|Z|1426; Dun Morogh|N|To Rejold Barleybrew in Brewnall Village.\n[color=FF0000]NOTE: [/color]Short drop down the other side of the mountain for a shortcut there.|
 A Shimmer Stout|QID|413|PRE|315|M|30.19,45.72|Z|1426; Dun Morogh|N|From Rejold Barleybrew.|
 T Return to Marleth|QID|311|M|30.19,45.53|Z|1426; Dun Morogh|N|To Marleth Barleybrew.|
 T Frosthowl|QID|98326|M|31.53,44.65|Z|1426; Dun Morogh|N|To Gretta Ganter.|
-A Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill at the Amberstill Ranch.\n[color=FF0000]NOTE: [/color]If it's available, use your hearthstone to shorten the distance.|U|6948|ELITE|
-A Never Saddle on Quality|QID|95212|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill.|
+A Never Saddle on Quality|QID|95212|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill at the Amberstill Ranch.\n[color=FF0000]NOTE: [/color]If it's available, use your hearthstone to shorten the distance.|
+A Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill.|U|6948|ELITE|
 C Protecting the Herd|QID|314|M|64.17,50.30|Z|1426; Dun Morogh|L|3627|ITEM|3627|N|Vagash on top of the hill behind the house.\n[color=FF0000]NOTE: [/color]Some fancy footwork up the hill saves a trip around to the path.\nIf he's not there, go look in the cave further down.|
 T Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|N|To Rudra Amberstill.|
 T A Visitor to Dun Morogh|QID|96408|M|64.88,58.47|Z|1426; Dun Morogh|N|To Earthseer Farsen on top of the hill overlooking Gol'Bolar Quarry.|
@@ -401,7 +402,7 @@ T The Lost Pilot|QID|419|M|79.67,36.17|Z|1426; Dun Morogh|N|To a Dwarven Corpse.
 A A Pilot's Revenge|QID|417|PRE|419|M|79.67,36.17|Z|1426; Dun Morogh|N|From a Dwarven Corpse.|
 C A Pilot's Revenge|QID|417|M|78.97,37.05|Z|1426; Dun Morogh|L|3183|ITEM|3183|N|Mangeclaw.|T|Mangeclaw|
 T A Pilot's Revenge|QID|417|M|83.89,39.19|Z|1426; Dun Morogh|N|To Pilot Hammerfoot.|
-R South Gate Pass|ACTIVE|413|PRE|417|M|79.67,36.17|Z|1426; Dun Morogh|N|Return back through the tunnel and follow the road south to the signpost pointing to Loch Modan (South Gate Pass).|
+R South Gate Pass|ACTIVE|413|PRE|417|M|79.30,51.91|Z|1426; Dun Morogh|N|Return back through the tunnel and follow the road south to the signpost pointing to Loch Modan (South Gate Pass).|
 T Shimmer Stout|QID|413|M|86.27,48.81|Z|1426; Dun Morogh|N|To Mountaineer Barleybrew in South Gate Outpost on the other side of the tunnel.|
 A Stout to Kadrell|QID|414|PRE|417&413|M|86.27,48.94|Z|1426; Dun Morogh|N|From Mountaineer Barleybrew.|
 ; -- Shaman lv 10 Class quest cont.
