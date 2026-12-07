@@ -53,7 +53,7 @@ LSM:Register(MediaType_BORDER, "Eli Border", [[Interface\AddOns\WoWPro\Textures\
 local function ResolveFontPath(value)
     local fonts = LSM:HashTable("font")
     local fontPath = fonts and fonts[value] or value
-    if C_UIFileAsset and not C_UIFileAsset.IsKnownFile(fontPath) then
+    if _G.C_UIFileAsset and not _G.C_UIFileAsset.IsKnownFile(fontPath) then
         WoWPro:Error("Font path %s is not available. Please check your LibSharedMedia installation, or select another font", fontPath)
         return nil
     end

@@ -587,26 +587,26 @@ function WoWPro:OnInitialize()
     WoWPro.inhibit_oldQuests_update = false
 
     -- Validate Font selection
-    if C_UIFileAsset then
+    if _G.C_UIFileAsset then
         local profile = WoWProDB and WoWProDB.profile
         local fallbackFont = "Fonts\\FRIZQT__.TTF"
-        if not C_UIFileAsset.IsKnownFile(profile.titlefont) then
+        if not _G.C_UIFileAsset.IsKnownFile(profile.titlefont) then
             WoWPro:Error("WoWPro:OnInitialize(): Invalid titlefont %s, reverting to fallback font %s", profile.titlefont, fallbackFont)
             profile.titlefont = fallbackFont
         end
-        if not C_UIFileAsset.IsKnownFile(profile.stickytitlefont) then
+        if not _G.C_UIFileAsset.IsKnownFile(profile.stickytitlefont) then
             WoWPro:Error("WoWPro:OnInitialize(): Invalid stickytitlefont %s, reverting to fallback font %s", profile.stickytitlefont, fallbackFont)
             profile.stickytitlefont = fallbackFont
         end
-        if not C_UIFileAsset.IsKnownFile(profile.stepfont) then
+        if not _G.C_UIFileAsset.IsKnownFile(profile.stepfont) then
             WoWPro:Error("WoWPro:OnInitialize(): Invalid stepfont %s, reverting to fallback font %s", profile.stepfont, fallbackFont)
             profile.stepfont = fallbackFont
         end
-        if not C_UIFileAsset.IsKnownFile(profile.notefont) then
+        if not _G.C_UIFileAsset.IsKnownFile(profile.notefont) then
             WoWPro:Error("WoWPro:OnInitialize(): Invalid notefont %s, reverting to fallback font %s", profile.notefont, fallbackFont)
             profile.notefont = fallbackFont
         end
-        if not C_UIFileAsset.IsKnownFile(profile.trackfont) then
+        if not _G.C_UIFileAsset.IsKnownFile(profile.trackfont) then
             WoWPro:Error("WoWPro:OnInitialize(): Invalid trackfont %s, reverting to fallback font %s", profile.trackfont, fallbackFont)
             profile.trackfont = fallbackFont
         end
