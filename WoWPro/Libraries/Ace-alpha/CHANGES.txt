@@ -1,4 +1,10 @@
 ------------------------------------------------------------------------
+r1428 | funkehdude | 2026-12-04 21:44:24 +0000 (Fri, 04 Dec 2026) | 1 line
+Changed paths:
+   M /trunk/Ace3.toc
+
+Bump toc
+------------------------------------------------------------------------
 r1427 | funkehdude | 2026-11-26 23:24:52 +0000 (Thu, 26 Nov 2026) | 2 lines
 Changed paths:
    M /trunk/AceConfig-3.0/AceConfigDialog-3.0/AceConfigDialog-3.0.lua
