@@ -266,6 +266,25 @@ end
 function WoWPro.AutoCompleteLoot()
     if not WoWPro.GuideLoaded then return end
     WoWPro.RefreshUseItemAvailability()
+    local guideID = WoWProDB.char.currentguide
+    local guideData = guideID and WoWProCharDB.Guide and WoWProCharDB.Guide[guideID]
+    if guideData and guideData.completion then
+        for index = 1, WoWPro.stepcount do
+            local lootItems = WoWPro.lootitem[index]
+            if WoWPro.action[index] == "T" and WoWPro.conditional[index]
+            and (WoWPro.active[index] or WoWPro.available[index])
+            and guideData.completion[index] and lootItems then
+                for itemID, qty in pairs(lootItems) do
+                    if qty > 0 and _G._G.C_Item.GetItemCount(itemID) < qty then
+                        WoWPro:dbp("AutoCompleteLoot: Reopening quest-filtered t-step %d; required item %d is missing.", index, itemID)
+                        guideData.completion[index] = nil
+                        WoWPro:UpdateGuide("AutoCompleteLoot: required item missing")
+                        return
+                    end
+                end
+            end
+        end
+    end
     for i = 1, 1 + WoWPro:GetActiveStickyCount() do
         local index = WoWPro.rows[i].index
         local lootItems = WoWPro.lootitem[index]
