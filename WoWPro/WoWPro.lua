@@ -476,9 +476,6 @@ function WoWPro:OnInitialize()
     end
     MigrateProfileSettings()
 
-    
-
-
     -- Seed presets before AceDB caches the active profile and applies defaults.
     RegisterThemeProfile()
     WoWProDB = _G.LibStub("AceDB-3.0"):New("WoWProData", defaults, true) -- Creates DB object to use with Ace
