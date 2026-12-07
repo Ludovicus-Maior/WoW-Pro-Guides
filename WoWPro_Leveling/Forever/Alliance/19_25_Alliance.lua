@@ -8,7 +8,7 @@ WoWPro:GuideName(guide, 'Alliance Leveling 19-25')
 WoWPro:GuideLevels(guide, 19,25)
 WoWPro:GuideNextGuide(guide, 'ClassicAlliance2530')
 WoWPro:GuideSteps(guide, function() return [[
-; This is a rewrite and homogenization of existing 19-25 guides to provide a more consistent format using the addon across 1-60 classic leveling and for editting
+; This is a rewrite and homogenization of existing 19-25 guides to provide a more consistent format using the addon across 1-60 classic leveling and for editing
 
 ; Darkshore Guide Synchronization Steps
 f Stormwind|AVAILABLE|343|M|71.29,72.23|Z|1453; Stormwind City|N|Discover Stormwind Flightpoint with Dungar Longdrink.|TAXI|-Stormwind|
@@ -91,7 +91,7 @@ A The Coast Isn't Clear|QID|152|M|30.01,86.02|Z|1436; Westfall|N|From Captain Gr
 A The Coastal Menace|QID|104|M|30.01,86.02|Z|1436; Westfall|N|From Captain Grayson.|
 T Keeper of the Flame|QID|103|M|30.01,86.02|Z|1436; Westfall|N|To Captain Grayson.|
 C The Coast Isn't Clear|QID|152|QO|3;4|M|34.60,84.9;27.1,52.6|Z|1436; Westfall|N|The Tidehunters and Oracles are at the south end of Longshore. Keep an eye out for Old Murk-Eye to prevent him sneaking up on you.|CN|S|
-C The Coastal Menace|QID|104|QO|1|M|35.23,85.47;26.34,66.12|Z|1436; Westfall|N|Old Murk-Eye pathes between the two points.|CN|T|Old Murk-Eye|
+C The Coastal Menace|QID|104|QO|1|M|35.23,85.47;26.34,66.12|Z|1436; Westfall|N|Old Murk-Eye paths between the two points.|CN|T|Old Murk-Eye|
 C The Coast Isn't Clear|QID|152|QO|3;4|M|34.60,84.9;27.1,52.6|Z|1436; Westfall|N|The Tidehunters and Oracles are at the south end of Longshore. Keep an eye out for Old Murk-Eye to prevent him sneaking up on you.|CN|US|
 C The Coast Isn't Clear|QID|152|QO|2|M|25.70,49.80;35.80,20.00|Z|1436; Westfall|N|The Warriors are found along the coast between The Quarry and north to Jangolode Mine.|CN|
 C The Coast Isn't Clear|QID|152|QO|1|M|42.00,12.00;57.00,8.30|Z|1436; Westfall|N|Coastrunners are found at the north end of Longshore.|CN|
@@ -108,7 +108,7 @@ T Captain Sander's Hidden Treasure|QID|140|M|25.97,16.92|Z|1436; Westfall|N|To C
 C The Coast Isn't Clear|QID|152|M|35.00,86.00|Z|1436; Westfall|N|Go further south and kill the rest of the murlocs for this quest.|
 T The Coast Isn't Clear|QID|152|M|30.01,86.02|Z|1436; Westfall|N|To Captain Grayson.|
 T The Coastal Menace|QID|104|M|30.01,86.02|Z|1436; Westfall|N|To Captain Grayson.|
-C The Defias Brotherhood|QID|142|M|44.48,69.70|Z|1436; Westfall|N|Find and kill the Defias Messenger to loot the message.\n[color=FF0000]NOTE: [/color]He pathes from Moonbrook, north into the Gold Coast Quarry cave entrance and then continues north into the Jangolode Mine. He will always respawn (5 minute timer) at this location.\nYou can go find him or just wait him out. You could be waiting a while, depending on where he is in the loop (30 minutes one way).|L|1381|US|T|Defias Messenger|
+C The Defias Brotherhood|QID|142|M|44.48,69.70|Z|1436; Westfall|N|Find and kill the Defias Messenger to loot the message.\n[color=FF0000]NOTE: [/color]He paths from Moonbrook, north into the Gold Coast Quarry cave entrance and then continues north into the Jangolode Mine. He will always respawn (5 minute timer) at this location.\nYou can go find him or just wait him out. You could be waiting a while, depending on where he is in the loop (30 minutes one way).|L|1381|US|T|Defias Messenger|
 
 H Sentinel Hill|ACTIVE|14|M|52.90,53.63|Z|1436; Westfall|N|Hearth or run back to Sentinel Hill|
 T Moonbrook Espionage|QID|92747|M|52.51,53.05|Z|1436; Westfall|N|To Alba Fairmoon.|
@@ -125,7 +125,7 @@ A Red Silk Bandanas|QID|214|M|56.67,47.34|Z|1436; Westfall|N|From Scout Riell on
 
 F Stormwind|ACTIVE|399|M|56.55,52.65|Z|1436; Westfall|N|Fly to Stormwind.|TZ|Stormwind City|
 T Humble Beginnings|QID|399|M|57.74,47.86|Z|1453; Stormwind City|N|To Baros Alexston.|
-A Underground Assault|QID|2040|M|62.63,34.12|Z|1453; Stormwind City|N|From Shoni the Shilent. Dungeon quest for Deadmines, skip if you're not interested.|DUNGEON|
+A Underground Assault|QID|2040|M|62.63,34.12|Z|1453; Stormwind City|N|From Shoni the Silent. Dungeon quest for Deadmines, skip if you're not interested.|DUNGEON|
 T Explosive Consultation|QID|92748|M|61.86,30.79|Z|1453; Stormwind City|N|To Sprite Jumpsprocket.|
 A A Dynamite Plan|QID|92749|M|61.86,30.79|Z|1453; Stormwind City|N|From Sprite Jumpsprocket.|
 A Detonation at a Distance|QID|92750|M|61.86,30.79|Z|1453; Stormwind City|N|From Sprite Jumpsprocket.|
@@ -173,7 +173,7 @@ C Klaven's Tower|QID|2359|QO|2|M|70,75|Z|1436; Westfall|N|Pickpocket from the Ma
 C Klaven's Tower|QID|2359|QO|1|M|70.4,73.93|Z|1436; Westfall|N|Sneak to the top of the tower, sap the boss and lockpick the box.|C|Rogue|
 F Stormwind City|QID|2359|M|56.55,52.65|Z|1436; Westfall|N|Fly or run to Stormwind.|C|Rogue|P|Lockpicking;633;0+70;0|
 T Klaven's Tower|QID|2359|M|78.48,70.71|Z|1453; Stormwind City|N|To Master Mathias Shaw.|C|Rogue|
-A The Touch of Zanzil|QID|2607|M|78.48,70.71|Z|1453; Stormwind City|N|From Master Mathias Shaw. Optional quest if you need help displling the poison.|C|Rogue|PRE|2359|
+A The Touch of Zanzil|QID|2607|M|78.48,70.71|Z|1453; Stormwind City|N|From Master Mathias Shaw. Optional quest if you need help dispelling the poison.|C|Rogue|PRE|2359|
 T The Touch of Zanzil|QID|2607|M|80.03,70.09|Z|1453; Stormwind City|N|To Doc Mixilpixil down in the basement.|C|Rogue|PRE|2359|
 A The Touch of Zanzil|QID|2608|M|80.03,70.09|Z|1453; Stormwind City|N|From Doc Mixilpixil.|C|Rogue|PRE|2607|
 C The Touch of Zanzil|QID|2608|M|80.03,70.09|Z|1453; Stormwind City|N|Target Doc Mixilpixil and type /lay. Wait for his diagnosis.|C|Rogue|
@@ -247,6 +247,7 @@ A Messenger to Darkshire|QID|146|M|71.93,46.43|Z|1431; Duskwood|N|From Lord Ello
 A Raven Hill|QID|163|M|75.33,48.71|Z|1431; Duskwood|N|From Elaine Carevin.|
 A Deliveries to Sven|QID|164|M|75.33,48.71|Z|1431; Duskwood|N|From Elaine Carevin.|
 A The Hermit|QID|165|M|75.33,48.71|Z|1431; Duskwood|N|From Elaine Carevin.|
+A The Valor Family|QID|96139|M|72.66,47.56|Z|1431; Duskwood|N|From Sirra Von'Indl|
 A Eight-Legged Menaces|QID|245|M|72.0,58.9;45.12,67.02|Z|1431; Duskwood|N|Follow the road to Watcher Dodds, who sometimes is dead and needs to respawn.|CS|
 T Raven Hill|QID|163|M|18.33,56.24|Z|1431; Duskwood|N|Follow the road, turn in to Jitters.|
 A Jitters' Growling Gut|QID|5|M|18.33,56.24|Z|1431; Duskwood|N|From Jitters.|PRE|163|
@@ -280,7 +281,7 @@ T The Night Watch|QID|56|M|73.56,46.86|Z|1431; Duskwood|N|To Commander Althea Eb
 T Return the Comb|QID|154|M|75.77,45.29|Z|1431; Duskwood|N|To Madame Eva.|
 
 F Stormwind City|AVAILABLE|3765|M|77.50,44.30|Z|1431; Duskwood|N|Fly to Stormwind|
-T Underground Assault|QID|2040|M|62.63,34.12|Z|1453; Stormwind City|N|From Shoni the Shilent. Dungeon quest for Deadmines, skip if you're not interested.|
+T Underground Assault|QID|2040|M|62.63,34.12|Z|1453; Stormwind City|N|From Shoni the Silent. Dungeon quest for Deadmines, skip if you're not interested.|
 T Oh Brother...|QID|167|M|70.31,40.82|Z|1453; Stormwind City|N|From Wilder Thistlenettle, who can be found inside a tavern in the Dwarven District. Dungeon quest for Deadmines, skip if you're not interested.|
 T Collecting Memories|QID|168|M|70.31,40.82|Z|1453; Stormwind City|N|From Wilder Thistlenettle. Dungeon quest for Deadmines, skip if you're not interested.|
 A The Corruption Abroad|QID|3765|M|36.24,67.60|Z|1453; Stormwind City|N|From Argos Nightwhisper.|LEAD|1275|
@@ -464,7 +465,7 @@ F Astranaar|QID|1134|M|36.44,7.18|Z|1442; Stonetalon Mountains|N|Fly back to Ast
 T Pridewings of Stonetalon|QID|1134|M|34.68,48.84|Z|1440; Ashenvale|N|To Shindrell Swiftfire.|
 A An Aggressive Defense|QID|1025|M|36.6,49.6|Z|1440; Ashenvale|N|From Raene Wolfrunner.|PRE|1023|
 A Culling the Threat|QID|1054|M|36.6,49.6|Z|1440; Ashenvale|N|From Raene Wolfrunner|
-C Culling the Threat|QID|1054|M|35.3,32.4|Z|1440; Ashenvale|N|Kill Dal Bloodclaw and loot his skull. He wanders between the camps.|T|Dal Bloodclaw|
+K Culling the Threat|ACTIVE|1054|QO|1|M|35.3,32.4|Z|1440; Ashenvale|N|Kill Dal Bloodclaw and loot his skull. He wanders between the camps.|T|Dal Bloodclaw|
 C Elune's Tear|QID|1033|M|46.71,46.58|Z|1440; Ashenvale|N|Loot an Elune's Tear from the island.|
 R Astranaar|QID|1033|M|34.68,48.84|Z|1440; Ashenvale|N|Run back to Astranaar.|
 T Elune's Tear|QID|1033|M|37.36,51.79|Z|1440; Ashenvale|N|To Pelturas Whitemoon.|
@@ -475,16 +476,17 @@ N Dungeon Group|QID|1198|Z|1440; Ashenvale|N|Keep an eye out for groups to Black
 R Silverwind Refuge|AVAILABLE|1016|M|43.10,62.81;49.79,67.21|Z|1440; Ashenvale|N|Run to Silverwind Refuge|CS|
 A Elemental Bracers|QID|1016|M|49.79,67.21|Z|1440; Ashenvale|N|From Sentinel Velene Starstrike.|
 l Elemental Bracers|QID|1016|M|50.28,69.90|Z|1440; Ashenvale|N|Kill Befouled Water Elementals until you get 5 Intact Elemental Bracers.|L|12220 5|
-U Divined Scroll|QID|1016|Z|1440; Ashenvale|N|Use the Divined Scroll.|U|5456|L|5455|
+U Divined Scroll|QID|1016|M|PLAYER|Z|1440; Ashenvale|N|Use the Divined Scroll.|U|5456|L|5455|
 T Elemental Bracers|QID|1016|M|49.79,67.21|Z|1440; Ashenvale|N|To Sentinel Velene Starstrike.|
 A Mage Summoner|QID|1017|M|49.79,67.21|Z|1440; Ashenvale|N|From Sentinel Velene Starstrike.|PRE|1016|
-B Expert Cooking|QID|1025|M|49.48,67.07|Z|1440; Ashenvale|N|Highly suggest buying the expert cookboook if you plan on leveling up your cooking skill at all. From Shandrina.|P|Cooking;185;0+1;0|L|16072|
-C An Aggressive Defense|QID|1025|M|50.00,61.00|Z|1440; Ashenvale|N|Kill mobs until you finish this quest.|
-
+B Expert Cooking|QID|1025|M|49.48,67.07|Z|1440; Ashenvale|N|Highly suggest buying the expert cookbook if you plan on leveling up your cooking skill at all. From Shandrina.|P|Cooking;185;0+1;0|L|16072|
+C An Aggressive Defense|QID|1025|QO|2;3;4|M|50.00,61.00|Z|1440; Ashenvale|N|Kill mobs until you finish this quest.|S|
+K Felweald Den Watcher|ACTIVE|1025|QO|1|M|50.00,61.00|Z|1440; Ashenvale|N|Kill Felweald Den Watcher.|T|Felweald Den Watcher|
+C An Aggressive Defense|QID|1025|QO|2;3;4|M|50.00,61.00|Z|1440; Ashenvale|N|Kill mobs until you finish this quest.|US|
 R The Barrens|QID|1017|ACTIVE|1094|M|63.30,70.00;69.01,86.80|Z|1440; Ashenvale|N|Run for the barrens. We will knock out 2 quests and grab the Ratchet Flightpath which will be needed later on.\nBe aware that The Barrens is Horde territory and you will become PvP flagged.|CS|
 R Climb Dreadmist Peak|QID|1094|M|48.90,5.30;47.30,16.00;47.40,18.75|Z|1413; The Barrens|N|When entering The Barrens head to the left of the horde outpost to avoid the PvP Guards, then take the path up Dreadmist Peak|CS|
 C Mage Summoner|QID|1017|M|48.22,19.14|Z|1413; The Barrens|N|Run up the cliff on the left side of the cave and kill Sarilus Foulborne to loot his head.|
-R Ratchet|QID|1094|M|58.70,25.00;62.98,37.22|Z|1413; The Barrens|N|Run down the south side of the mountain and then around the left side of the next mountain to Rachet.|CS|
+R Ratchet|QID|1094|M|58.70,25.00;62.98,37.22|Z|1413; The Barrens|N|Run down the south side of the mountain and then around the left side of the next mountain to Ratchet.|CS|
 T Further Instructions|QID|1094|M|62.98,37.22|Z|1413; The Barrens|N|To Sputtervalve. Don't get follow up.|
 f Ratchet|QID|1017|M|63.09,37.16|Z|1413; The Barrens|N|Grab the Ratchet flightpoint from Bragok.|
 H Astranaar|AVAILABLE|1026|M|34.68,48.84|Z|1440; Ashenvale|N|Hearth or fly back to Astranaar.|
@@ -494,7 +496,7 @@ R Moonwell|AVAILABLE|1024|M|37.18,52.84;41.07,56.64;49.77,56.53;50.58,47.2;53.5,
 T Raene's Cleansing|QID|1024|M|53.5,46.3|Z|1440; Ashenvale|N|To Shael'dryn.|
 A Raene's Cleansing|QID|1026|M|53.5,46.3|Z|1440; Ashenvale|N|From Shael'dryn.|PRE|1024|
 T Mage Summoner|QID|1017|M|49.79,67.21|Z|1440; Ashenvale|N|To Sentinel Velene Starstrike at Mystral Lake.|
-C The Ruins of Stardust|QID|1034|M|33.9,66.6|Z|1440; Ashenvale|N|Loot from big white bushes that have sparkles.|
+C The Ruins of Stardust|QID|1034|M|33.9,66.6|Z|1440; Ashenvale|L|5494 5|N|Loot from big white bushes that have sparkles.|
 C The Tower of Althalaxx|QID|973|M|25.2,60.6|Z|1440; Ashenvale|N|From Delgren the Purifier.|
 T The Tower of Althalaxx|QID|973|M|26.2,38.7|Z|1440; Ashenvale|N|To Delgren the Purifier.|
 A The Tower of Althalaxx|QID|1140|M|26.2,38.7|Z|1440; Ashenvale|N|From Delgren the Purifier.|PRE|973|

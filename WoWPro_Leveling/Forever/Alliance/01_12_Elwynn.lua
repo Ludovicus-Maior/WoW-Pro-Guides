@@ -272,7 +272,6 @@ T Snatch and Grab|QID|2206|M|78.48,70.71|Z|1453; Stormwind City|N|To Master Math
 ; ** Priest
 A Desperate Prayer|QID|5635|M|43.28,65.72|Z|1429; Elwynn Forest|N|From Priestess Josetta.|C|Priest|LVL|10|
 T Desperate Prayer|QID|5635|M|49.52,44.60|Z|1453; Stormwind City|N|To High Priestess Laurena in the Cathedral of Light.|C|Priest|
-; ** Paladin - No class quest
 ; ** Hunter
 A Taming the Beast|QID|94792|M|41.13,66.26|Z|1429; Elwynn Forest|N|From Josephine Carson.|C|Hunter|
 C Taming the Beast|QID|94792|M|43.49,79.92|Z|1429; Elwynn Forest|N|Tame a Rockhide Boar.|U|266158|C|Hunter|
@@ -377,7 +376,7 @@ A Manhunt|QID|147|PRE|123|M|42.11,65.94|Z|1429; Elwynn Forest|N|From Marshall Du
 A Tome of Divinity|QID|2998|M|41.07,66.05|Z|1429; Elwynn Forest|N|To Duthorian Rall, inside Cathedral of Light.|C|Paladin|R|Human|
 = Level 12 Training|ACTIVE|2998|M|41.07,66.06|Z|1429; Elwynn Forest|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Paladin|
 T Tome of Divinity|QID|2998|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall, inside Cathedral of Light.|C|Paladin|R|Human|
-N Accept the blue ? quest from Duthorian. He gives you a book to start the next quest.|AVAILABLE|1642|
+N Accept the blue ? quest from Duthorian. He gives you a book to start the next quest.|AVAILABLE|1642|C|Paladin|R|Human|
 A The Tome of Divinity|QID|1642|PRE|2998|M|50.47,47.48|Z|1453; Stormwind City|U|6775|N|From item given you by Duthorian Rall or randomly dropped.|C|Paladin|R|Human|
 T The Tome of Divinity|QID|1642|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall.|C|Paladin|R|Human|
 A The Tome of Divinity|QID|1643|M|50.47,47.48|Z|1453; Stormwind City|N|From Duthorian Rall.|PRE|1642|C|Paladin|R|Human|
