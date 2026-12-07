@@ -475,6 +475,7 @@ function WoWPro:OnInitialize()
         WoWProCharDB = { resetGeneration = resetGeneration }
     end
     MigrateProfileSettings()
+
     -- Seed presets before AceDB caches the active profile and applies defaults.
     RegisterThemeProfile()
     WoWProDB = _G.LibStub("AceDB-3.0"):New("WoWProData", defaults, true) -- Creates DB object to use with Ace
@@ -496,7 +497,7 @@ function WoWPro:OnInitialize()
         stackTopInset  = 2,
         stackSideInset = 2,
     }
-        WoWProCharDB = WoWProCharDB or {}
+    WoWProCharDB = WoWProCharDB or {}
     WoWProDB.char = WoWProDB.char or {}
     WoWProCharDB.Guide = WoWProCharDB.Guide or {}
     WoWProCharDB.completedQIDs = WoWProCharDB.completedQIDs or {}
@@ -584,6 +585,32 @@ function WoWPro:OnInitialize()
         WoWProDB.profile.checksoundfile = 567416 -- MapPing
     end
     WoWPro.inhibit_oldQuests_update = false
+
+    -- Validate Font selection
+    if _G.C_UIFileAsset then
+        local profile = WoWProDB and WoWProDB.profile
+        local fallbackFont = "Fonts\\FRIZQT__.TTF"
+        if not _G.C_UIFileAsset.IsKnownFile(profile.titlefont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid titlefont %s, reverting to fallback font %s", profile.titlefont, fallbackFont)
+            profile.titlefont = fallbackFont
+        end
+        if not _G.C_UIFileAsset.IsKnownFile(profile.stickytitlefont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid stickytitlefont %s, reverting to fallback font %s", profile.stickytitlefont, fallbackFont)
+            profile.stickytitlefont = fallbackFont
+        end
+        if not _G.C_UIFileAsset.IsKnownFile(profile.stepfont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid stepfont %s, reverting to fallback font %s", profile.stepfont, fallbackFont)
+            profile.stepfont = fallbackFont
+        end
+        if not _G.C_UIFileAsset.IsKnownFile(profile.notefont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid notefont %s, reverting to fallback font %s", profile.notefont, fallbackFont)
+            profile.notefont = fallbackFont
+        end
+        if not _G.C_UIFileAsset.IsKnownFile(profile.trackfont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid trackfont %s, reverting to fallback font %s", profile.trackfont, fallbackFont)
+            profile.trackfont = fallbackFont
+        end
+    end
 
 end
 

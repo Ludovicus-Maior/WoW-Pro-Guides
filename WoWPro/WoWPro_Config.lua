@@ -52,7 +52,12 @@ LSM:Register(MediaType_BORDER, "Eli Border", [[Interface\AddOns\WoWPro\Textures\
 
 local function ResolveFontPath(value)
     local fonts = LSM:HashTable("font")
-    return (fonts and fonts[value]) or value
+    local fontPath = fonts and fonts[value] or value
+    if _G.C_UIFileAsset and not _G.C_UIFileAsset.IsKnownFile(fontPath) then
+        WoWPro:Error("Font path %s is not available. Please check your LibSharedMedia installation, or select another font", fontPath)
+        return nil
+    end
+    return fontPath
 end
 
 local function BackgroundTextureValues()
@@ -836,7 +841,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.stepfont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.stepfont = ResolveFontPath(val)
+                                    WoWProDB.profile.stepfont = ResolveFontPath(val) or WoWProDB.profile.stepfont
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -893,7 +898,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.notefont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.notefont = ResolveFontPath(val)
+                                    WoWProDB.profile.notefont = ResolveFontPath(val) or WoWProDB.profile.notefont
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -950,7 +955,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.trackfont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.trackfont = ResolveFontPath(val)
+                                    WoWProDB.profile.trackfont = ResolveFontPath(val) or WoWProDB.profile.trackfont
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -1007,7 +1012,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.titlefont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.titlefont = ResolveFontPath(val)
+                                    WoWProDB.profile.titlefont = ResolveFontPath(val) or WoWProDB.profile.titlefont
                                     WoWPro:TitleBarSet() end,
                                 width = "relative",
                                 relWidth = 0.4,
@@ -1062,7 +1067,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.stickytitlefont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.stickytitlefont = ResolveFontPath(val)
+                                    WoWProDB.profile.stickytitlefont = ResolveFontPath(val) or WoWProDB.profile.stickytitlefont
                                     WoWPro:StickyHeaderSet()
                                     WoWPro.RowFontSet()
                                     WoWPro.RowSizeSet() end,
