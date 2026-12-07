@@ -157,7 +157,7 @@ A For Honor|QID|96822|M|54.00,42.60|Z|1411; Durotar|N|From Turroc inside Razor H
 ; -- Training in Razor Hill
 = Level 6 Training|AVAILABLE|815|M|51.98,43.70|Z|1411; Durotar|N|Do your Level 6 training with Kaplak (standing beside Gar'Thok).\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Rogue|LVL|6|
 = Level 6 Training|AVAILABLE|815|M|51.85,43.49|Z|1411; Durotar|N|Do your Level 6 training with Thotar (standing below Gar'Thok).\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Hunter|LVL|6|
-= Level 6 Training|AVAILABLE|815|M|54.26,42.94|Z|1411; Durotar|N|Do your Level 6 training with Tai'jin inside Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|PriestLVL|6|
+= Level 6 Training|AVAILABLE|815|M|54.26,42.94|Z|1411; Durotar|N|Do your Level 6 training with Tai'jin inside Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Priest|LVL|6|
 = Level 6 Training|AVAILABLE|815|M|54.42,42.59|Z|1411; Durotar|N|Do your Level 6 training with Swart inside Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Shaman|LVL|6|
 = Level 6 Training|AVAILABLE|815|M|54.19,42.47|Z|1411; Durotar|N|Do your Level 6 training with Tarshaw Jaggedscar inside Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Warrior|LVL|6|
 = Level 6 Training|AVAILABLE|815|M|54.37,41.19|Z|1411; Durotar|N|Do your Level 6 training with Dhugru Gorelust behind Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Warlock|LVL|6|
@@ -206,7 +206,7 @@ A A Missing Hand|QID|99048|M|52.2,43.2|Z|1411; Durotar|N|From Orgnil Soulscar.|
 = Level 8 Training|ACTIVE|99048|M|51.98,43.70|Z|1411; Durotar|N|Do your Level 8 training with Kaplak (standing beside Gar'Thok).\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Rogue|LVL|8|
 = Level 8 Training|ACTIVE|99048|M|51.85,43.49|Z|1411; Durotar|N|Do your Level 8 training with Thotar (standing below Gar'Thok).\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Hunter|LVL|8|
 = Level 8 Training|ACTIVE|99048|M|54.26,42.94|Z|1411; Durotar|N|Do your Level 8 training with Tai'jin inside Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Priest|LVL|8|
-= Level 8 Training|ACTIVE|99048|M|54.42,42.59|Z|1411; Durotar|N|Do your Level 8 training with Swart inside Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|ShamanLVL|8|
+= Level 8 Training|ACTIVE|99048|M|54.42,42.59|Z|1411; Durotar|N|Do your Level 8 training with Swart inside Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Shaman|LVL|8|
 = Level 8 Training|ACTIVE|99048|M|54.19,42.47|Z|1411; Durotar|N|Do your Level 8 training with Tarshaw Jaggedscar inside Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Warrior|LVL|8|
 = Level 8 Training|ACTIVE|99048|M|54.37,41.19|Z|1411; Durotar|N|Do your Level 8 training with Dhugru Gorelust behind Razor Hill Barracks.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Warlock|LVL|8|
 
