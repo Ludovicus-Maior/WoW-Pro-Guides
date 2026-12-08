@@ -312,9 +312,31 @@ end
 
 -- Skip a step --
 
+local function SkippedPrerequisitesBlock(pre, skippedQIDs)
+    pre = tostring(pre)
+    if not WoWPro.IntListVerify(pre, false, "^", "&") then
+        WoWPro:Warning("Guide %s has a bad PRE tag! [%s]", tostring(WoWProDB.char.currentguide), pre)
+        return false
+    end
+    local any = pre:find("^", 1, true) ~= nil
+    local separator = any and "^" or "&"
+    local count = select("#", separator:split(pre))
+    for k = 1, count do
+        local qid = tonumber(select(k, separator:split(pre)))
+        local blocked = qid > 0 and skippedQIDs[qid] and not WoWPro:IsQuestFlaggedCompleted(qid, true)
+        if any and not blocked then return false end
+        if not any and blocked then return true end
+    end
+    return any
+end
+
 function WoWPro.SkipStep(index, list_only)
     local GID = WoWProDB.char.currentguide
-    local skippedQIDs = {}
+    local skippedQIDs, previousSkippedQIDs = {}, {}
+    for qid, value in pairs(WoWProCharDB.skippedQIDs) do
+        skippedQIDs[qid] = value
+        previousSkippedQIDs[qid] = value
+    end
     local skipped = {}
     WoWPro:dbp("SkipStep(%s) Action is %s QID is %s. list_only=%s",tostring(index),  tostring(WoWPro.action[index]), tostring(WoWPro.QID[index]), tostring(list_only))
 
@@ -324,9 +346,8 @@ function WoWPro.SkipStep(index, list_only)
         for k=1,numqids do
             local kqid = select(numqids-k+1, ("^&"):split(WoWPro.QID[index]))
             if tonumber(kqid) then
-                if list_only then
-                    skippedQIDs[tonumber(kqid)] = true
-                else
+                skippedQIDs[tonumber(kqid)] = true
+                if not list_only then
                     WoWProCharDB.skippedQIDs[tonumber(kqid)] = true
                     WoWPro:dbp("Skipping QID %d",tonumber(kqid))
                 end
@@ -348,14 +369,12 @@ function WoWPro.SkipStep(index, list_only)
         index = nil
         for j = 1,WoWPro.stepcount do
             if WoWPro.prereq[j] and not (WoWProCharDB.Guide[GID].skipped[j] or skipped[j]) then
-                if WoWPro:QIDsInTable(WoWPro.prereq[j],skippedQIDs, true) then
+                if SkippedPrerequisitesBlock(WoWPro.prereq[j], skippedQIDs) and
+                   not SkippedPrerequisitesBlock(WoWPro.prereq[j], previousSkippedQIDs) then
+                    WoWPro:SetQIDsInTable(WoWPro.QID[j],skippedQIDs)
                     if list_only then
-                        WoWPro:SetQIDsInTable(WoWPro.prereq[j],skippedQIDs)
-                        WoWPro:SetQIDsInTable(WoWPro.QID[j],skippedQIDs)
                         skipped[j] = true
                     else
-                        WoWPro:SetQIDsInTable(WoWPro.prereq[j],skippedQIDs)
-                        WoWPro:SetQIDsInTable(WoWPro.QID[j],skippedQIDs)
                         WoWPro:SetQIDsInTable(WoWPro.QID[j],WoWProCharDB.skippedQIDs)
                         WoWProCharDB.Guide[GID].skipped[j] = true
                         WoWPro:dbp("Skipping QID %s as well.", tostring(WoWPro.QID[j]))
