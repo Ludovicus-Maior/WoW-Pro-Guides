@@ -31,7 +31,7 @@ t Lunk's Adventure: Spider Rider|QID|27959|M|PLAYER|CC|N|<UI Alert>|
 C A Proper Antivenom|QID|27958|M|60.21,67.72|Z|0032; Searing Gorge|L|62809 14|ITEM|62809|N|Glassweb Spiders.|S|
 C Lunk's Adventure: Spider Rider|QID|27959|M|59.50,65.62|Z|0032; Searing Gorge|N|Bring the spiders to about half health and Lunk will jump on them.\n[color=FF0000]NOTE: [/color]Make sure to click on Lunk to collect the Glassweb Venom when he's done riding the spider.|
 C A Proper Antivenom|QID|27958|M|60.21,67.72|Z|0032; Searing Gorge|L|62809 14|ITEM|62809|N|Glassweb Spiders.|US|
-C A Lumbering Relic|QID|27962|M|70.63,73.24|Z|0032; Searing Gorge|L|27962|ITEM|27962|N|Margol the Rager up in the hills behind Grimesilt Dig Site.|
+C A Lumbering Relic|QID|27962|M|70.63,73.24|Z|0032; Searing Gorge|L|10005|ITEM|10005|N|Margol the Rager up in the hills behind Grimesilt Dig Site.|
 C Out of Place|QID|27961|M|58.18,66.98|Z|0032; Searing Gorge|N|Click on the Ash Chickens before the spiders kill them.\n[color=FF0000]NOTE: [/color]This can be done while mounted.|US|NC|
 T Out of Place|QID|27961|M|68.48,53.27|Z|0032; Searing Gorge|N|To Burrian Coalpart.|
 T A Lumbering Relic|QID|27962|M|68.48,53.27|Z|0032; Searing Gorge|N|To Burrian Coalpart.|
