@@ -18,6 +18,8 @@ end
 -----------------------------
 
 local L = WoWPro_Locale
+WoWPro.Tags.restrictionSource = true
+WoWPro.restrictionSource = {}
 WoWPro.actiontypes = {
     A = "Interface\\GossipFrame\\AvailableQuestIcon",
     ["A ELITE"] = "Interface\\GossipFrame\\AvailableLegendaryQuestIcon",
@@ -1066,6 +1068,20 @@ function WoWPro.SemiMatch(big,little)
     end
 end
 
+local function IsParsedGuideLine(text)
+    if text:sub(1, 1) == ";" then return WoWPro.DebugLevel > 0 end
+    local preamble = text:match("^[^|]*")
+    return #preamble >= 3 and preamble:sub(2, 2) == " "
+end
+
+function WoWPro.ClearRestrictionStates(guide, completion, skipped)
+    if not guide or not guide.restrictionStates then return end
+    for _, state in pairs(guide.restrictionStates) do
+        if completion then state.completion = nil end
+        if skipped then state.skipped = nil end
+    end
+end
+
 -- Quest parsing function --
 function WoWPro.ParseSteps(steps)
     WoWPro:dbp("Parsing Guide, %d steps",#steps)
@@ -1078,6 +1094,46 @@ function WoWPro.ParseSteps(steps)
     local zone = WoWPro.Guides[GID].zone
 	local guidelock = false
 	local guidelockdetected = false
+    local filteredQIDs, acceptedQIDs = {}, {}
+    local guide = WoWProCharDB.Guide[GID]
+    local oldCompletion, oldSkipped = guide.completion or {}, guide.skipped or {}
+    local oldSources = guide.restrictionSources
+    local savedStates = guide.restrictionStates or {}
+    -- Saved progress is indexed by parsed step; source lines remain stable when filtering changes.
+    if oldSources then
+        for index, source in pairs(oldSources) do
+            local completion, skipped = oldCompletion[index], oldSkipped[index]
+            if completion ~= nil or skipped ~= nil then
+                savedStates[source] = {completion = completion, skipped = skipped}
+            else
+                savedStates[source] = nil
+            end
+        end
+    end
+    guide.completion, guide.skipped = {}, {}
+    WoWPro.restrictionSource = {}
+    guide.restrictionSources = WoWPro.restrictionSource
+    guide.restrictionStates = savedStates
+    -- The first load maps the old parser's indexes to source lines.
+    local legacyIndex = WoWPro.Recorder and 1 or 2
+    local function RestoreStep(source, index, oldIndex)
+        local state = savedStates[source]
+        if not oldSources and oldIndex then
+            local completion, skipped = oldCompletion[oldIndex], oldSkipped[oldIndex]
+            state = nil
+            if completion ~= nil or skipped ~= nil then
+                state = {completion = completion, skipped = skipped}
+            end
+            savedStates[source] = state
+        end
+        if index then
+            WoWPro.restrictionSource[index] = source
+            if state then
+                guide.completion[index], guide.skipped[index] = state.completion, state.skipped
+            end
+        end
+    end
+    if not WoWPro.Recorder then RestoreStep("initial", 1, 1) end
 
     if _G.C_Covenants and (_G.C_Covenants.GetActiveCovenantID() > 0) then
         mycovenant = _G.C_Covenants.GetActiveCovenantID()
@@ -1185,17 +1241,39 @@ function WoWPro.ParseSteps(steps)
 				end
 			end
 
+            local qid = text:match("|QID|([^|]*)")
+            if qid and not qid:match("^%d+$") then qid = nil end
+            local classRaceMatches = (not class or WoWPro.SemiMatch(class, myclass)) and
+                (not race or WoWPro.SemiMatch(race, myrace))
+            if not WoWPro.DevMode and qid and text:match("^[Aa] ") then
+                if classRaceMatches then
+                    acceptedQIDs[qid] = true
+                    filteredQIDs[qid] = nil
+                elseif not acceptedQIDs[qid] then
+                    filteredQIDs[qid] = true
+                end
+            end
+
 			if WoWPro.DevMode then
+                if IsParsedGuideLine(text) then RestoreStep(j, i, legacyIndex) end
 				if WoWPro.ParseQuestLine(faction, zone, i, text) then
                     WoWPro.RecordStuff(i)
                     i = i + 1
+                    legacyIndex = legacyIndex + 1
                 end
             elseif WoWPro.RETAIL and (class == nil or WoWPro.SemiMatch(class, myclass)) and
                (race == nil or WoWPro.SemiMatch(race, myrace))  and
 			   (_G.C_Covenants and (covenant == nil or WoWPro.SemiMatch(covenant, mycovenant)))  and
                (gender == nil or gender == _G.UnitSex("player")) and
                (faction == nil or myFaction == "NEUTRAL" or faction == "NEUTRAL" or faction == myFaction) and not ms and not tof then
-                if WoWPro.ParseQuestLine(faction, zone, i, text) then
+                local possible = not qid or not filteredQIDs[qid]
+                if IsParsedGuideLine(text) then RestoreStep(j, possible and i or nil, legacyIndex) end
+                if not possible then
+                    if IsParsedGuideLine(text) then
+                        legacyIndex = legacyIndex + 1
+                        if guidelock then guidelockdetected = false end
+                    end
+                elseif WoWPro.ParseQuestLine(faction, zone, i, text) then
 					if guidelock then
 						if guidelockdetected then
 							guidelockdetected = false
@@ -1205,12 +1283,20 @@ function WoWPro.ParseSteps(steps)
 					end
                     WoWPro.RecordStuff(i)
                     i = i + 1
+                    legacyIndex = legacyIndex + 1
                 end
 			elseif (not WoWPro.RETAIL) and (class == nil or WoWPro.SemiMatch(class, myclass)) and
                (race == nil or WoWPro.SemiMatch(race, myrace))  and
                (gender == nil or gender == _G.UnitSex("player")) and
                (faction == nil or myFaction == "NEUTRAL" or faction == "NEUTRAL" or faction == myFaction) then
-                if WoWPro.ParseQuestLine(faction, zone, i, text) then
+                local possible = not qid or not filteredQIDs[qid]
+                if IsParsedGuideLine(text) then RestoreStep(j, possible and i or nil, legacyIndex) end
+                if not possible then
+                    if IsParsedGuideLine(text) then
+                        legacyIndex = legacyIndex + 1
+                        if guidelock then guidelockdetected = false end
+                    end
+                elseif WoWPro.ParseQuestLine(faction, zone, i, text) then
 					if guidelock then
 						if guidelockdetected then
 							guidelockdetected = false
@@ -1220,6 +1306,7 @@ function WoWPro.ParseSteps(steps)
 					end
                     WoWPro.RecordStuff(i)
                     i = i + 1
+                    legacyIndex = legacyIndex + 1
                 end
             end
         end
@@ -1246,6 +1333,7 @@ function WoWPro.ParseSteps(steps)
             fini = ("D Finished|N|This ends %s. There is no next guide, so you can pick the next from the Guide List.|NOCACHE|"):format(WoWPro:GetGuideName(GID))
         end
         if fini then
+          RestoreStep("final", i, legacyIndex)
           WoWPro.ParseQuestLine(myFaction, zone, i, fini)
           WoWPro.stepcount = i
         else
