@@ -1,6 +1,6 @@
 # Release 2026.12.09.A
 ## Bug Fixes
-* **Forever** Support: The Ace3 r1428-alpha is now activated for Forever only until they release an final candidate
+* **Forever** Support: The Ace3 r1428-alpha is now activated for Forever only until they release a final candidate
 * Update TOC files to 120107
 * Fix protected item use through secure overlay
 * Make GossipText comparison case insensitive
