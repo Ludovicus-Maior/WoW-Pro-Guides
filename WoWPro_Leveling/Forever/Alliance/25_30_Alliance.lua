@@ -47,6 +47,9 @@ T Uncovering the Past|QID|299|M|38.81,52.38|N|To Prospector Whelgar.|Z|1437; Wet
 K Sarltooth|ACTIVE|296|QO|1|M|33.17,51.40|N|Kill Sarltooth at this location.|Z|1437; Wetlands|T|Sarltooth|
 T Ormer's Revenge|QID|296|M|38.1,51.1|N|To Ormer Ironbraid.|Z|1437; Wetlands|
 C War Banners|QID|464|M|43,42|N|Kill the orc mobs here until you get all the banners you need.|Z|1437; Wetlands|
+
+A Razormaw Needling|QID|98245|M|49.34,42.19|Z|1437; Wetlands|N|From Howin Kindfeather.|
+A Trying Times|QID|98246|M|49.34,42.19|Z|1437; Wetlands|N|From Howin Kindfeather.|
 T Blisters on the Land|QID|275|M|56.34,40.41|N|To Rethiel the Greenwarden.|Z|1437; Wetlands|
 H Deepwater Tavern|QID|464|N|Hearth or run back to town.|
 T Return the Statuette|QID|286|M|8.3,58.6|N|To Karl Boran.|Z|1437; Wetlands|
@@ -341,6 +344,29 @@ N Level 29|QID|472|N|You should be level 29 or close. If you are behind, don't w
 C The Cursed Crew|QID|289|M|14.07,30.53|S|N|Enter the boat through the hole in the side.|Z|1437; Wetlands|
 K First Mate Snellig|ACTIVE|289|M|14,29.8|QO|3|N|Kill First Mate Snellig and loot Snellig's Snuffbox.|Z|1437; Wetlands|T|First Mate Snellig|
 C The Cursed Crew|QID|289|M|14.07,30.53|US|N|Finish killing the cursed NPCs.|Z|1437; Wetlands|
+C Razormaw Needling|QID|98245|M|36.89,19.20|Z|1437; Wetlands|N|Kill Highland Razormaws and loot their teefers.|S|
+C Trying Times|QID|98246|M|36.89,19.20|Z|1437; Wetlands|N|Collect the eggs off the ground.|NC|
+C Razormaw Needling|QID|98245|M|36.89,19.20|Z|1437; Wetlands|N|Kill Highland Razormaws and loot their teefers.|US|
+C From the Ashes|QID|98221|QO|1|M|45.53,42.58|Z|1437; Wetlands|N|Menethil Harbor Plans.|NC|
+C From the Ashes|QID|98221|QO|3|M|45.46,45.69|Z|1437; Wetlands|N|Southshore Plans.|NC|
+C From the Ashes|QID|98221|QO|2|M|45.46,45.69|Z|1437; Wetlands|N|Thelsamar Plans.|NC|
+C From the Ashes|QID|98221|QO|4|M|38.50,46.07|Z|1437; Wetlands|N|Ironforge Plans.|NC|
+T Razormaw Needling|QID|98245|M|49.34,42.09|Z|1437; Wetlands|N|To Howin Kindfeather.|
+T Trying Times|QID|98246|M|49.34,42.09|Z|1437; Wetlands|N|To Howin Kindfeather.|
+
+A Death to the Dragonmaw|QID|98291|M|49.34,42.09|Z|1437; Wetlands|N|From Howin Kindfeather.|
+A Carnage|QID|98283|M|56.28,40.33|Z|1437; Wetlands|N|From Rethiel the Greenwarden.|
+
+C Crocs of the Sky|QID|98072|M|63.2,42.4|N|Kill the red whelplings.|Z|1437; Wetlands|S|
+C Death to the Dragonmaw|QID|98291|M|68.5,46.0|Z|1437; Wetlands|N|Murder all the Dragonmaw you need.|S|
+l Malignant Rotclaw Flesh|ACTIVE|98283|QO|1|L|280331|M|60.4,35.5|Z|1437; Wetlands|N|Kill Maddened Rotclaw until they drop the Malignant Rotclaw Flesh.|
+K Carnage|ACTIVE|98283|QO|2|M|69.6,29.0|Z|1437; Wetlands|N|Use the meat to summon Carnanage, then kill him and take his head.|T|Carnage|U|280331|
+C Death to the Dragonmaw|QID|98291|M|68.5,46.0|Z|1437; Wetlands|N|Murder all the Dragonmaw you need.|US|
+C Crocs of the Sky|QID|98072|M|63.2,42.4|N|Kill the red whelplings.|Z|1437; Wetlands|US|
+
+T Carnage|QID|98283|M|56.28,40.33|Z|1437; Wetlands|N|To Rethiel the Greenwarden.|
+T Death to the Dragonmaw|QID|98291|M|49.34,42.09|Z|1437; Wetlands|N|From Howin Kindfeather.|
+
 T Fall of Dun Modr|QID|472|M|49.81,18.26|N|To Longbraid the Grim. Don't get follow up.|Z|1437; Wetlands|
 R Arathi Highlands|QID|321|M|51.12,7.95|N|Run To Arathi, we need to get the flightpoint.|Z|1437; Wetlands|
 f Arathi Highlands|QID|321|M|45.74,46.1|Z|1417; Arathi Highlands|N|Follow the road to grab the flightpoint. Do NOT hearth back, we will need it again soon.|
@@ -358,7 +384,7 @@ A Cleansing the Eye|QID|293|M|10.6,60.6|N|From Glorin Steelbrow.|PRE|292|Z|1437;
 T The Lost Ingots|QID|324|M|10.6,60.6|N|To Glorin Steelbrow.|Z|1437; Wetlands|
 A Blessed Arm|QID|322|M|10.6,60.6|N|From Glorin Steelbrow.|PRE|324|Z|1437; Wetlands|
 
-F Stormwind|QID|322|N|Fly to Stormwind|M|9.50,59.70|Z|1437; Wetlands|
+F Stormwind|QID|322|M|9.50,59.70|Z|1437; Wetlands|N|Fly to Stormwind|TZ|Stormwind City|
 t The Missing Diplomat|QID|1245|M|66.02,74.11|Z|1453; Stormwind City|N|To Elling Trias upstairs in Cheese Shop.|
 A The Missing Diplomat|QID|1246|M|66.02,74.11|Z|1453; Stormwind City|N|From Elling Trias upstairs in Cheese Shop.|PRE|1245|
 T The Missing Diplomat|QID|1246|M|74.27,59.17|Z|1453; Stormwind City|N|To Dashel Stonefist.|
@@ -440,7 +466,6 @@ T Raene's Cleansing|QID|1045|M|50.8,75|N|To Krolg. Be sure to use your rod so yo
 A Raene's Cleansing|QID|1046|M|50.8,75|N|From Krolg. Be sure to use your rod so you can speak with him.|U|5462|PRE|1045|RANK|3|Z|1440; Ashenvale|
 
 H Astranaar|QID|1032|ACTIVE|1046|M|36.97,49.26|N|Hearth or Run back to Astranaar.|Z|1440; Ashenvale|
-* Rod of Transformation|ACTIVE|1046|U|5462|M|36.6,49.6|S|N|Once you turn in the next step the Rod of Transformation will be removed from your inventory. If you haven't already be sure to discard it and request a new one from Raene before turning the quest in to be able to use the Item Restoration service.|Z|1440; Ashenvale|
 T Raene's Cleansing|QID|1046|M|36.6,49.6|N|To Raene Wolfrunner.|Z|1440; Ashenvale|
 F Talrendis Point|ACTIVE|1032|M|34.40,48.00|N|Fly to Talrendis Point|Z|1440; Ashenvale|
 C Satyr Slaying!|QID|1032|M|80,50|Z|1440; Ashenvale|N|Kill Satyr in Satynaar|

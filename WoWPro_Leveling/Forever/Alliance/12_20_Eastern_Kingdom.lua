@@ -100,12 +100,17 @@ T Filthy Paws|QID|307|M|24.77,18.39|Z|1432;Loch Modan|N|To Mountaineer Stormpike
 C Thelsamar Blood Sausages|QID|418|M|32.28,31.08|Z|1432;Loch Modan|CN|QO|1;2;3|N|Finish this quest now.|US|
 T Rat Catching|QID|416|M|34.8,47.1|Z|1432;Loch Modan|N|To Mountaineer Kadrell.|
 T Thelsamar Blood Sausages|QID|418|M|34.8,49.3|Z|1432;Loch Modan|N|To Vidra Hearthstove inside Stoutlager Inn.|
-F Stormwind|ACTIVE|1338|M|33.94,50.95|Z|1432;Loch Modan|TZ|Stormwind City|N|Fly to Stormwind from Thelsamar.|
+F Stormwind|ACTIVE|1338|M|33.94,50.95|Z|1432;Loch Modan|TZ|Stormwind City|N|Fly to Stormwind from Thelsamar.|TAXI|Stormwind|
+
+F Ironforge|ACTIVE|1338|M|33.94,50.95|Z|1432;Loch Modan|N|Fly to Ironforge from Thelsamar.|TAXI|-Stormwind|
+R Deeprun Tram|ACTIVE|1338|M|76.83,51.28|Z|1455; Ironforge|N|Go to Tinker Town and zone into the Deeprun Tram.|TAXI|-Stormwind|
+R Stormwind City|ACTIVE|1338|N|Take the tram to Stormwind.|TAXI|-Stormwind|
 
 T Dungar Longdrink|QID|6261|M|71.29,72.23|Z|1453; Stormwind City|N|To Dungar Longdrink.|
 A Return to Lewis|QID|6285|PRE|6261|M|71.29,72.23|Z|1453; Stormwind City|N|From Dungar Longdrink.|
 A Humble Beginnings|QID|399|M|57.75,47.86|Z|1453; Stormwind City|N|From Baros Alexston, in Cathedral Square.|
 T Stormpike's Order|QID|1338|M|64.63,37.26|Z|1453; Stormwind City|N|To Furen Longbeard, in the Dwarven District.|
+f Stormwind City|ACTIVE|1338|M|71.29,72.23|Z|1453; Stormwind City|N|Grab the Stormwind Flight path.|TAXI|-Stormwind|
 R Elwynn Forest|ACTIVE|6285|M|32.03,49.18|Z|1429; Elwynn Forest|N|Make your way to the front gate.|
 A Bounty on Murlocs|QID|46|M|73.97,72.18|Z|1429; Elwynn Forest|N|From Guard Thomas at the east Elwynn bridge.|PRE|39|
 
