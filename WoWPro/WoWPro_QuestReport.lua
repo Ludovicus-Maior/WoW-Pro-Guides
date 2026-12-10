@@ -211,7 +211,8 @@ function WoWPro.CheckQuestReport(action, qid)
         title = _G.C_QuestLog.GetTitleForQuestID(qid)
         if not Available(title) or type(title) ~= "string" then title = nil end
     end
-    local index, idMatched, matchReason = FindStep(action, qid, title, context)
+    local compareTitles = _G.GetLocale():sub(1, 2) == "en"
+    local index, idMatched, matchReason = FindStep(action, qid, compareTitles and title or nil, context)
     if not index then return end
     local stepName, stepQID = WoWPro.step[index], WoWPro.QID[index]
 
@@ -221,7 +222,7 @@ function WoWPro.CheckQuestReport(action, qid)
         lines[#lines + 1] = ("Step %d quest ID: guide %s; game %d (matched by %s).")
             :format(index, tostring(WoWPro.QID[index]), qid, matchReason or "title")
     end
-    if WoWPro.action[index] == action and (idMatched and tonumber(WoWPro.QID[index]) == qid or matchReason) and
+    if compareTitles and WoWPro.action[index] == action and (idMatched and tonumber(WoWPro.QID[index]) == qid or matchReason) and
         title and title ~= "" and title ~= WoWPro.step[index] then
         lines[#lines + 1] = ("Step %d quest name: guide %q; game %q.")
             :format(index, WoWPro.step[index], title)
