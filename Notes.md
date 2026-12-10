@@ -14,6 +14,7 @@
 * Hide guide steps in Current Guide that don’t apply to the player’s race or class.
 * Defer quest objective mismatch checks until completion
 * Validate that fonts exist and reset to a safe default if not
+* Update LibSharedMedia-3.0 to 12.1.4
 ## Guide Updates
 * Forever Leveling
 	* Alliance: Dun Morogh, Elwynn, Zephras Isle, Darkshore, Deadmines, Alliance (19-25, 25-30)
