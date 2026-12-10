@@ -1,3 +1,29 @@
+# Release 2026.12.10.A
+## Bug Fixes
+* **Forever** Support: The Ace3 r1428-alpha is now activated for Forever only until they release a final candidate
+* Update TOC files to 120107
+* Fix protected item use through secure overlay
+* Make GossipText comparison case insensitive
+* Clean up compatibility utilities, as the client API's are getting more similar
+* fix  trash step button and cancellation
+* Add opt-in quest discrepancy reporting (for en locale)
+* Fix group objective progress attribution
+* Prevent loot icons overlapping guide text
+* Add independent guide section backgrounds and borders
+* Add character-specific and account-wide reset options
+* Hide guide steps in Current Guide that don’t apply to the player’s race or class.
+* Defer quest objective mismatch checks until completion
+* Validate that fonts exist and reset to a safe default if not
+## Guide Updates
+* Forever Leveling
+	* Alliance: Dun Morogh, Elwynn, Zephras Isle, Darkshore, Deadmines, Alliance (19-25, 25-30)
+	* Horde: Durotar, Zephras Isle, Barrens 1, Horde Chapter 3, Winterspring
+* Mists Leveling
+	* Searing Gorge
+* Retail Leveling
+	* Belf Intro,
+* Forever Professions!
+
 # Release 2026.12.09.A
 ## Bug Fixes
 * **Forever** Support: The Ace3 r1428-alpha is now activated for Forever only until they release a final candidate
