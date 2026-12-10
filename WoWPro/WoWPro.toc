@@ -47,6 +47,7 @@ WoWPro_ZoneDataLegacy.lua
 WoWPro_ZoneData_Patches.lua
 WoWPro_Mapping.lua
 WoWPro_Broker.lua
+WoWPro_Objectives.lua
 WoWPro_RowUpdate.lua
 WoWPro_AutoComplete.lua
 WoWPro_Events.lua
