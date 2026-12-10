@@ -22,7 +22,7 @@
 ## X-License: Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License.
 Libraries\Ace\Ace.xml [AllowLoadGameType standard, classic][ExcludeLoadGameType camelot]
 Libraries\Ace-alpha\Ace.xml [AllowLoadGameType camelot][ExcludeLoadGameType standard, classic]
-Libraries\LibSharedMedia-3.0\lib.xml
+Libraries\LibSharedMedia-3.0\LibSharedMedia-3.0.lua
 Libraries\AceGUI-3.0-SharedMediaWidgets\widget.xml
 Libraries\LibDataBroker-1.1\LibDataBroker-1.1.lua
 Libraries\LibDBIcon-1.0\LibDBIcon-1.0.lua
