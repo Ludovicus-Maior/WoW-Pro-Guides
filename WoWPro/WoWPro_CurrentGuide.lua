@@ -295,7 +295,7 @@ local function ShowReport(title, text, automatic)
 
         local heading = f:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
         heading:SetPoint("TOP", 0, -12)
-        heading:SetText("WoWPro - Report Step Problem")
+        heading:SetText(L["WoWPro - Report Step Problem"])
 
         local close = _G.CreateFrame("Button", nil, f, "UIPanelCloseButton")
         close:SetPoint("TOPRIGHT", -4, -4)
@@ -304,7 +304,7 @@ local function ShowReport(title, text, automatic)
         help:SetPoint("TOPLEFT", 16, -38)
         help:SetPoint("RIGHT", -16, 0)
         help:SetJustifyH("LEFT")
-        help:SetText("1. Copy the Discord invite below and open it in your browser.\n2. Copy the details into a Discord ticket. Possible differences need developer verification.")
+        help:SetText(L["1. Copy the Discord invite below and open it in your browser.\n2. Copy the details into a Discord ticket. Possible differences need developer verification."])
 
         local url = _G.CreateFrame("EditBox", nil, f, "InputBoxTemplate")
         url:SetPoint("TOPLEFT", help, "BOTTOMLEFT", 6, -8)
@@ -332,13 +332,13 @@ local function ShowReport(title, text, automatic)
         local selectDetails = _G.CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
         selectDetails:SetSize(140, 24)
         selectDetails:SetPoint("BOTTOMLEFT", 16, 12)
-        selectDetails:SetText("Select details")
+        selectDetails:SetText(L["Select details"])
         selectDetails:SetScript("OnClick", function() box:SetFocus() box:HighlightText() end)
 
         local selectUrl = _G.CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
         selectUrl:SetSize(140, 24)
         selectUrl:SetPoint("LEFT", selectDetails, "RIGHT", 8, 0)
-        selectUrl:SetText("Select invite")
+        selectUrl:SetText(L["Select invite"])
         selectUrl:SetScript("OnClick", function() url:SetFocus() url:HighlightText() end)
 
         f:Hide()
@@ -469,6 +469,9 @@ function WoWPro.UpdateCurrentGuidePanel()
             end
 
             local step = steplist[index]
+            if step and WoWPro.ClientData then
+                step = WoWPro.ClientData.StepText(WoWPro.action[index], WoWPro.QID[index], step)
+            end
             if step then row.check:Show() else row.check:Hide() end
             if optional[index] then step = step.." (optional)" end
             if WoWPro.prof[index] then
@@ -545,7 +548,7 @@ frame:SetScript("OnShow", function()
     local guide = _G.WoWProDB.char.currentguide
     local rank, rankSource = WoWPro.GuideRank(guide)
     local guideName = WoWPro.Guides[guide] and WoWPro.Guides[guide].name or guide
-    frame.subtitle:SetText("Faction: "..faction.."\nGuide: "..guideName.."\nRank: "..tostring(rank).." ("..rankSource..")")
+    frame.subtitle:SetText(L["Faction: %s\nGuide: %s\nRank: %s (%s)"]:format(faction, guideName, tostring(rank), rankSource))
 
     for i=1,NUMROWS do
         local row = WoWPro:CreateGuideRow(frame.box, ROWHEIGHT)
