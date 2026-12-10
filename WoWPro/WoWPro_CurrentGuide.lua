@@ -8,6 +8,7 @@ local WoWPro, L = _G.WoWPro, _G.WoWPro_Locale
 
 local NUMROWS, ROWHEIGHT, GAP, EDGEGAP = 12, 25, 8, 16
 local offset, rows, shownrows = 0, {}, NUMROWS
+local visibleSteps, cachedSteps, cachedVisibility = {}, nil, nil
 WoWPro.CreateCurrentGuideTitle = true
 
 local frame = _G.CreateFrame("Frame", "CreateGuide", _G.UIParent, "BackdropTemplate")
@@ -87,7 +88,7 @@ local function QuestStatus(qid)
         end
         return "|cffffff00in log|r"
     end
-    local charDone = WoWPro.QuestLog_IsQuestFlaggedCompleted and WoWPro.QuestLog_IsQuestFlaggedCompleted(id)
+    local charDone = _G.C_QuestLog.IsQuestFlaggedCompleted(id)
     if charDone then
         return "|cff00ff00completed|r"
     end
@@ -271,7 +272,8 @@ local function BuildStepReport(k, iconText)
 end
 
 local reportFrame
-local function ShowStepReport(k, iconText)
+local reportQueue = {}
+local function ShowReport(title, text, automatic)
     if not reportFrame then
         local f = _G.CreateFrame("Frame", "WoWProStepReport", _G.UIParent, "BackdropTemplate")
         f:SetSize(560, 420)
@@ -291,9 +293,9 @@ local function ShowStepReport(k, iconText)
         f:SetBackdropColor(0, 0, 0, 0.95)
         _G.table.insert(_G.UISpecialFrames, "WoWProStepReport")
 
-        local title = f:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
-        title:SetPoint("TOP", 0, -12)
-        title:SetText(L["WoWPro - Report Step Problem"])
+        local heading = f:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
+        heading:SetPoint("TOP", 0, -12)
+        heading:SetText(L["WoWPro - Report Step Problem"])
 
         local close = _G.CreateFrame("Button", nil, f, "UIPanelCloseButton")
         close:SetPoint("TOPRIGHT", -4, -4)
@@ -302,7 +304,7 @@ local function ShowStepReport(k, iconText)
         help:SetPoint("TOPLEFT", 16, -38)
         help:SetPoint("RIGHT", -16, 0)
         help:SetJustifyH("LEFT")
-        help:SetText(L["1. Copy the Discord invite below (Ctrl+C) and open it in your browser.\n2. Copy the details below and paste them into Discord, then describe what went wrong."])
+        help:SetText(L["1. Copy the Discord invite below and open it in your browser.\n2. Copy the details into a Discord ticket. Possible differences need developer verification."])
 
         local url = _G.CreateFrame("EditBox", nil, f, "InputBoxTemplate")
         url:SetPoint("TOPLEFT", help, "BOTTOMLEFT", 6, -8)
@@ -339,15 +341,95 @@ local function ShowStepReport(k, iconText)
         selectUrl:SetText(L["Select invite"])
         selectUrl:SetScript("OnClick", function() url:SetFocus() url:HighlightText() end)
 
+        f:Hide()
         reportFrame = f
+        f:SetScript("OnHide", function()
+            if #reportQueue > 0 then
+                _G.C_Timer.After(0, function()
+                    while not reportFrame:IsShown() and #reportQueue > 0 do
+                        local report = _G.table.remove(reportQueue, 1)
+                        if not report.automatic or _G.WoWProDB.global.questDifferenceReports == true then
+                            ShowReport(report.title, report.text, report.automatic)
+                        end
+                    end
+                end)
+            end
+        end)
     end
-    local title, text = BuildStepReport(k, iconText)
+    if reportFrame:IsShown() then
+        reportQueue[#reportQueue + 1] = { title = title, text = text, automatic = automatic }
+        return
+    end
     reportFrame.urlText = REPORT_URL
     reportFrame.url:SetText(reportFrame.urlText)
-    reportFrame.box:SetText("**" .. title .. "**\n\n" .. text .. "\n\nWhat went wrong:\n")
+    reportFrame.box:SetText("**" .. title .. "**\n\n" .. text)
     reportFrame:Show()
     reportFrame.box:SetFocus()
     reportFrame.box:HighlightText()
+end
+
+local function ShowStepReport(k, iconText)
+    local title, text = BuildStepReport(k, iconText)
+    ShowReport(title, text .. "\n\nWhat went wrong:\n")
+end
+
+function WoWPro.ShowQuestMismatchReport(questTitle, details)
+    local gid = _G.WoWProDB.char.currentguide
+    local guideName = WoWPro.Guides[gid] and WoWPro.Guides[gid].name or gid
+    local text = ("Guide: %s (%s)\nQuest: %q\n\nPossible differences (please verify):\n%s")
+        :format(guideName, gid, questTitle, details)
+    ShowReport("Quest difference", text, true)
+end
+
+local function IsQIDVisible(qids, visibility)
+    if not qids or qids == "*" then return true end
+    qids = tostring(qids)
+    local anyOf = qids:find("^", 1, true) ~= nil
+    for token in qids:gmatch("[^%^&]+") do
+        local qid = tonumber(token)
+        if qid then
+            local matches = visibility[_G.math.abs(qid)] ~= false
+            if anyOf and matches then return true end
+            if not anyOf and not matches then return false end
+        end
+    end
+    return not anyOf
+end
+
+local function UpdateVisibleSteps()
+    local visibility = WoWPro.CurrentGuideQIDVisibility
+    if cachedSteps == WoWPro.step and cachedVisibility == visibility then return end
+    local _, playerClass = _G.UnitClass("player")
+    local _, playerRace = _G.UnitRace("player")
+    if playerRace == "Scourge" or playerRace == "Forsaken" then
+        playerRace = "Undead"
+    end
+    visibleSteps = {}
+    for index in ipairs(WoWPro.step) do
+        local class = WoWPro.playerclass[index]
+        local race = WoWPro.playerrace[index]
+        local classMatches = not class or WoWPro.SemiMatch(class:gsub(" ", ""):upper(), playerClass)
+        local raceMatches = not race or WoWPro.SemiMatch(race:gsub(" ", ""), playerRace)
+        if classMatches and raceMatches and
+           IsQIDVisible(WoWPro.QID[index], visibility or {}) and
+           IsQIDVisible(WoWPro.active[index], visibility or {}) and
+           IsQIDVisible(WoWPro.available[index], visibility or {}) then
+            visibleSteps[#visibleSteps + 1] = index
+        end
+    end
+    cachedSteps, cachedVisibility = WoWPro.step, visibility
+    offset = 0
+end
+
+local function ScrollToCurrentStep()
+    local current = WoWPro.rows and WoWPro.rows[1] and WoWPro.rows[1].index
+    for position, index in ipairs(visibleSteps) do
+        if current and index >= current then
+            frame.scrollbar:SetValue(max(0, position - 3))
+            return
+        end
+    end
+    frame.scrollbar:SetValue(0)
 end
 
 function WoWPro.UpdateCurrentGuidePanel()
@@ -358,11 +440,12 @@ function WoWPro.UpdateCurrentGuidePanel()
     local module = WoWPro:GetModule(WoWPro.Guides[GID].guidetype)
     if not module or not module:IsEnabled() then return end
     local steplist = WoWPro.step
+    UpdateVisibleSteps()
     local optional = WoWPro.optional
     local completion = (_G.WoWProCharDB.Guide[GID] and _G.WoWProCharDB.Guide[GID].completion) or {}
     local totalh = 0
     local maxh = frame.box:GetHeight() - 12
-    local index = 1 + offset
+    local position = 1 + offset
     shownrows = NUMROWS
     -- Let us be paranoid
     _G.WoWProCharDB.Guide[GID] = _G.WoWProCharDB.Guide[GID] or {}
@@ -370,80 +453,84 @@ function WoWPro.UpdateCurrentGuidePanel()
     _G.WoWProCharDB.skippedQIDs = _G.WoWProCharDB.skippedQIDs or {}
 
     for i, row in ipairs(rows) do
+        local index = visibleSteps[position]
         row.index = index
-
-        if _G.WoWProCharDB.Guide[GID].skipped[index] or WoWPro:QIDsInTable(WoWPro.QID[index],_G.WoWProCharDB.skippedQIDs) then
-            row.check:SetSilver()
-        elseif completion[index] then
-            row.check:SetGold()
-        else
-            row.check:SetBlank()
-        end
-
-        local step = steplist[index]
-        --  Non-English clients: show the quest name the game uses.
-        if step and WoWPro.ClientData then
-            step = WoWPro.ClientData.StepText(WoWPro.action[index], WoWPro.QID[index], step)
-        end
-        if step then row.check:Show() else row.check:Hide() end
-        if optional[index] then step = step.." (optional)" end
-        if WoWPro.prof[index] then
-            local prof = (";"):split(WoWPro.prof[index])
-            step = step.." ("..prof..")"
-        end
-        if WoWPro.rank[index] then
-            step = step.." (rank "..WoWPro.rank[index]..")"
-        end
-
-        row.step:SetTextColor(1.0,1.0,1.0,1.0)
-
-        -- Setting sticky texture --
-        if WoWPro.sticky[index] then
-            step = step.." (sticky)"
-            row:SetBackdrop( {
-                bgFile = _G.WoWProDB.profile.stickytexture,
-                tile = true, tileSize = 16
-            })
-            row:SetBackdropColor(_G.WoWProDB.profile.stickycolor[1], _G.WoWProDB.profile.stickycolor[2], _G.WoWProDB.profile.stickycolor[3], _G.WoWProDB.profile.stickycolor[4])
-        else
-            row:SetBackdropColor(_G.WoWProDB.profile.stickycolor[1], _G.WoWProDB.profile.stickycolor[2], _G.WoWProDB.profile.stickycolor[3], 0)
-        end
-
-        if WoWPro.unsticky[index] then
-            step = step.." (un-sticky)"
-        end
-
-        if step then step = index .. ". " .. step end
-        row.step:SetText(step)
-        WoWPro.SetActionTexture(row)
-        row.iconTexture.tooltip.devIndex = index
-
-        local note = WoWPro.note[index]
-        row.note:SetText(note)
-
-        -- Setting the note frame size correctly --
-        local w = row:GetWidth()
-        row.note:SetWidth(w-30)
-        local h = row.note:GetHeight()
-        local newh = h + ROWHEIGHT
-        row:SetHeight(newh)
-        totalh = totalh + newh
-        if totalh > maxh then
+        if not index then
+            row.iconTexture.tooltip.devIndex = nil
             row:Hide()
             shownrows = shownrows - 1
         else
-            row:Show()
+            if _G.WoWProCharDB.Guide[GID].skipped[index] or WoWPro:QIDsInTable(WoWPro.QID[index],_G.WoWProCharDB.skippedQIDs) then
+                row.check:SetSilver()
+            elseif completion[index] then
+                row.check:SetGold()
+            else
+                row.check:SetBlank()
+            end
+
+            local step = steplist[index]
+            if step and WoWPro.ClientData then
+                step = WoWPro.ClientData.StepText(WoWPro.action[index], WoWPro.QID[index], step)
+            end
+            if step then row.check:Show() else row.check:Hide() end
+            if optional[index] then step = step.." (optional)" end
+            if WoWPro.prof[index] then
+                local prof = (";"):split(WoWPro.prof[index])
+                step = step.." ("..prof..")"
+            end
+            if WoWPro.rank[index] then
+                step = step.." (rank "..WoWPro.rank[index]..")"
+            end
+
+            row.step:SetTextColor(1.0,1.0,1.0,1.0)
+
+            -- Setting sticky texture --
+            if WoWPro.sticky[index] then
+                step = step.." (sticky)"
+                row:SetBackdrop( {
+                    bgFile = _G.WoWProDB.profile.stickytexture,
+                    tile = true, tileSize = 16
+                })
+                row:SetBackdropColor(_G.WoWProDB.profile.stickycolor[1], _G.WoWProDB.profile.stickycolor[2], _G.WoWProDB.profile.stickycolor[3], _G.WoWProDB.profile.stickycolor[4])
+            else
+                row:SetBackdropColor(_G.WoWProDB.profile.stickycolor[1], _G.WoWProDB.profile.stickycolor[2], _G.WoWProDB.profile.stickycolor[3], 0)
+            end
+
+            if WoWPro.unsticky[index] then
+                step = step.." (un-sticky)"
+            end
+
+            if step then step = index .. ". " .. step end
+            row.step:SetText(step)
+            WoWPro.SetActionTexture(row)
+            row.iconTexture.tooltip.devIndex = index
+
+            local note = WoWPro.note[index]
+            row.note:SetText(note)
+
+            -- Setting the note frame size correctly --
+            local w = row:GetWidth()
+            row.note:SetWidth(w-30)
+            local h = row.note:GetHeight()
+            local newh = h + ROWHEIGHT
+            row:SetHeight(newh)
+            totalh = totalh + newh
+            if totalh > maxh then
+                row:Hide()
+                shownrows = shownrows - 1
+            else
+                row:Show()
+            end
+
+            -- On Click - Complete Step Clicked --
+            row.check:SetScript("OnClick", function(self, button, down)
+                WoWPro:CheckFunction(row, button, down)
+            end)
         end
-
-        -- On Click - Complete Step Clicked --
-        row.check:SetScript("OnClick", function(self, button, down)
-            WoWPro:CheckFunction(row, button, down)
-        end)
-
-        index = index + 1
+        position = position + 1
     end
 
-    frame.scrollbar:SetMinMaxValues(0, max(0, #steplist - shownrows))
+    frame.scrollbar:SetMinMaxValues(0, max(0, #visibleSteps - max(1, shownrows)))
     frame:SetScript("OnMouseWheel", function(self, val) frame.scrollbar:SetValue(frame.scrollbar:GetValue() - val*shownrows/3) end)
 
 end
@@ -496,15 +583,11 @@ frame:SetScript("OnShow", function()
 
     WoWPro.UpdateCurrentGuidePanel()
 
-    if WoWPro.rows[1].index then
-        frame.scrollbar:SetValue(WoWPro.rows[1].index - 3)
-    end
+    ScrollToCurrentStep()
 
     frame:SetScript("OnShow", function()
         WoWPro.UpdateCurrentGuidePanel()
-        if WoWPro.rows[1].index then
-            frame.scrollbar:SetValue(WoWPro.rows[1].index - 3)
-        end
+        ScrollToCurrentStep()
     end)
 end )
 

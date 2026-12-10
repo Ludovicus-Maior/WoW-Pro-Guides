@@ -195,6 +195,21 @@ function WoWPro:AutoCompleteDeath(...)
     end
 end
 
+
+function WoWPro:AutoCompleteTrain(event, ...)
+    local msg
+    for i = 1,15 do
+        local index = WoWPro.rows[i].index
+        if WoWPro.rows[i]:IsVisible() and WoWPro.action[index] == "=" then
+            msg = ("AutoCompleteTrain(%s): Step %s/%d [%s]?"):format(event, tostring(WoWPro.action[index]), index, tostring(WoWPro.step[index]))
+            WoWPro:dbp(msg)
+            WoWPro.CompleteStep(index, "AutoCompleteTrain", nil, "AutoCompleteTrain")
+            return
+        end
+    end
+end
+
+
 -- Update Item Tracking --
 function WoWPro.GetLootTrackingInfo(lootItems)
 --[[Purpose: Creates a string containing:
@@ -207,9 +222,9 @@ function WoWPro.GetLootTrackingInfo(lootItems)
     if not lootItems or next(lootItems) == nil then return "" end
     local tracks = ""
     for itemID, qty in pairs(lootItems) do
-        if _G.WoWPro.C_Item_GetItemInfo(itemID) then
-            local numinbag = _G.WoWPro.C_Item_GetItemCount(itemID)
-            local track = _G.WoWPro.C_Item_GetItemInfo(itemID) .. ": " .. numinbag .. "/" .. qty
+        if _G._G.C_Item.GetItemInfo(itemID) then
+            local numinbag = _G._G.C_Item.GetItemCount(itemID)
+            local track = _G._G.C_Item.GetItemInfo(itemID) .. ": " .. numinbag .. "/" .. qty
             if (qty > 0 and numinbag >= qty) or (qty < 0 and numinbag < -qty) then
                 track = track .. " (C)"
             end
@@ -232,7 +247,7 @@ function WoWPro.LootItemsCollected(lootItems)
     local allNegativeComplete = true
     local hasNegative = false
     for itemID, qty in pairs(lootItems) do
-        local count = _G.WoWPro.C_Item_GetItemCount(itemID)
+        local count = _G._G.C_Item.GetItemCount(itemID)
         if qty > 0 then
             if count < qty then
                 allPositiveComplete = false
@@ -250,6 +265,7 @@ end
 -- Auto-Complete: Loot based --
 function WoWPro.AutoCompleteLoot()
     if not WoWPro.GuideLoaded then return end
+    WoWPro.RefreshUseItemAvailability()
     for i = 1, 1 + WoWPro:GetActiveStickyCount() do
         local index = WoWPro.rows[i].index
         local lootItems = WoWPro.lootitem[index]
@@ -259,7 +275,7 @@ function WoWPro.AutoCompleteLoot()
             end
             local allComplete = true
             for itemID, qty in pairs(lootItems) do
-                local itemCount = _G.WoWPro.C_Item_GetItemCount(itemID)
+                local itemCount = _G._G.C_Item.GetItemCount(itemID)
                 if qty > 0 then
                     if itemCount < qty then allComplete = false; break end
                 elseif qty < 0 then
@@ -331,7 +347,7 @@ function WoWPro:AutoCompleteQuestUpdate(questComplete)
                 local QID = select(numQIDs-j+1, ("^&"):split(WoWPro.QID[i]))
                 if not tonumber(QID) then
                     WoWPro:Error("Bad QID [%s] in Guide %s, step [%s %s]", WoWPro.QID[i], GID, action, WoWPro.step[i])
-                    return
+                    break
                 end
                 QID = tonumber(QID)
 
@@ -517,7 +533,8 @@ end
 function WoWPro.AutoCompleteCriteria()
     if not WoWProDB.char.currentguide then return end
 
-    local qidx = WoWPro.rows[WoWPro:GetActiveStickyCount()+1].index
+    local qidx = WoWPro.ActiveStepIndex()
+    if not qidx then return end
     if WoWPro.QID[qidx] and WoWPro:IsQuestFlaggedCompleted(WoWPro.QID[qidx],true) then
            WoWPro.CompleteStep(qidx,"AutoCompleteCriteria-Quest", nil, "AutoCompleteCriteria")
     else
@@ -531,7 +548,8 @@ function WoWPro.AutoCompleteChest()
 
     local zone = WoWPro.GetZoneText()
     if zone == "Timeless Isle" then
-        local qidx = WoWPro.rows[WoWPro:GetActiveStickyCount()+1].index
+        local qidx = WoWPro.ActiveStepIndex()
+        if not qidx then return end
         if WoWPro.QID[qidx] and WoWPro:IsQuestFlaggedCompleted(WoWPro.QID[qidx],true) then
                 WoWPro.CompleteStep(qidx,"AutoCompleteChest", nil, "AutoCompleteChest")
         end

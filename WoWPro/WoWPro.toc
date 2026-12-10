@@ -1,4 +1,4 @@
-## Interface: 11509,16001,20506,38002,50504,120105
+## Interface: 11509,16001,20506,38002,50504,120107
 ## Title: |cffFF9900WoW-|r|cff46921APro|r
 ## Notes: Guides created by the WoW-Pro Community.  |cffFF0000You will need either TomTom or Carbonite installed for full functionality.|r
 ## Author: Jiyambi,Ludovicus
@@ -6,7 +6,7 @@
 ## SavedVariables: WoWProData
 ## SavedVariablesPerCharacter: WoWProCharDB
 ## OptionalDeps: Carbonite, TomTom
-## Version: 2026.11.05.A
+## Version: 2026.12.09.A
 ## Category-enUS: Quests
 ## Category-deDE: Quests
 ## Category-esES: Misiones
@@ -20,8 +20,9 @@
 ## Category-zhTW: 任務
 ## X-Category: Compilations
 ## X-License: Creative Commons Attribution-NonCommercial-NoDerivs 3.0 Unported License.
-Libraries\Ace\Ace.xml
-Libraries\LibSharedMedia-3.0\lib.xml
+Libraries\Ace\Ace.xml [AllowLoadGameType standard, classic][ExcludeLoadGameType camelot]
+Libraries\Ace-alpha\Ace.xml [AllowLoadGameType camelot][ExcludeLoadGameType standard, classic]
+Libraries\LibSharedMedia-3.0\LibSharedMedia-3.0.lua
 Libraries\AceGUI-3.0-SharedMediaWidgets\widget.xml
 Libraries\LibDataBroker-1.1\LibDataBroker-1.1.lua
 Libraries\LibDBIcon-1.0\LibDBIcon-1.0.lua
@@ -59,6 +60,7 @@ WoWPro_Broker.lua
 WoWPro_RowUpdate.lua
 WoWPro_AutoComplete.lua
 WoWPro_Events.lua
+WoWPro_QuestReport.lua
 WoWPro_Markup.lua
 WoWPro_NilGuide.lua
 WoWPro_Parser.lua

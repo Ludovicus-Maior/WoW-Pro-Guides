@@ -17,18 +17,41 @@ function WoWPro.RowSizeSet()
     WoWPro.UpdateMouseNotes()
     local spacing = WoWProDB.profile.space or 0
     local bottomPadding = 5
-    local rightPadding = 5
     for _, row in ipairs(WoWPro.rows) do
         if row:IsShown() then
             row.TextPaddingTop = 0
             row.note:SetPoint("TOPLEFT", row.step, "BOTTOMLEFT", 0, -3)
             local trackAnchor = row.note:IsShown() and row.note:GetText() ~= "" and row.note or row.step
             row.track:SetPoint("TOPLEFT", trackAnchor, "BOTTOMLEFT", 0, -3)
-            row.step:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
-            row.note:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
-            row.track:SetPoint("RIGHT", row, "RIGHT", -rightPadding, 0)
+            local _, fontSize = row.step:GetFont()
+            local lootSize = math.max(24, math.min(32, fontSize))
+            local visibleLoot = {}
+            for _, loot in ipairs(row.looticons) do
+                loot.frame:SetSize(lootSize, lootSize)
+                if loot.frame:IsShown() then
+                    visibleLoot[#visibleLoot + 1] = loot.frame
+                end
+            end
+            local lootWidth = #visibleLoot > 0 and (#visibleLoot * (lootSize + 2) - 2) or 0
+            local textLeft = row.check:GetWidth() + row.iconTexture.frame:GetWidth() + 3
+            local lootBelow = lootWidth > 0 and row:GetWidth() - textLeft - lootWidth - 5 < 32
+            local titlePadding = lootWidth > 0 and not lootBelow and (lootWidth + 5) or 5
+            row.step:ClearAllPoints()
+            row.step:SetPoint("TOPLEFT", row.iconTexture, "TOPRIGHT", 3, 0)
+            row.step:SetPoint("TOPRIGHT", row, "TOPRIGHT", -titlePadding, -WoWPro.Layout.RowPaddingTop)
+            row.step:SetHeight(0)
+            local stepHeight = row.step:GetStringHeight()
+            if not lootBelow then
+                for index, loot in ipairs(visibleLoot) do
+                    loot:ClearAllPoints()
+                    loot:SetPoint("TOPRIGHT", row, "TOPRIGHT", -(index - 1) * (lootSize + 2), -WoWPro.Layout.RowPaddingTop)
+                end
+                if #visibleLoot > 0 then stepHeight = math.max(stepHeight, lootSize) end
+            end
+            row.step:SetHeight(stepHeight)
+            row.note:SetPoint("RIGHT", row, "RIGHT", -5, 0)
+            row.track:SetPoint("RIGHT", row, "RIGHT", -5, 0)
 
-            local stepHeight = row.step:GetHeight() or 0
             local noteHeight = row.note:IsShown() and row.note:GetHeight() or 0
             local trackHeight = row.track:IsShown() and row.track:GetHeight() or 0
             local contentHeight = stepHeight + (row.TextPaddingTop or 0)
@@ -41,6 +64,18 @@ function WoWPro.RowSizeSet()
             end
             if row.progressBar:IsShown() then
                 contentHeight = contentHeight + 3 + row.progressBar:GetHeight()
+            end
+            if lootBelow then
+                local perLine = math.max(1, math.floor((row:GetWidth() + 2) / (lootSize + 2)))
+                for index, loot in ipairs(visibleLoot) do
+                    local column = (index - 1) % perLine
+                    local line = math.floor((index - 1) / perLine)
+                    loot:ClearAllPoints()
+                    loot:SetPoint("TOPRIGHT", row, "TOPRIGHT", -column * (lootSize + 2),
+                        -WoWPro.Layout.RowPaddingTop - contentHeight - 3 - line * (lootSize + 2))
+                end
+                local lines = math.ceil(#visibleLoot / perLine)
+                contentHeight = contentHeight + 3 + lines * (lootSize + 2) - 2
             end
 
             local buttonHeight = 0
@@ -444,7 +479,6 @@ local IsStickyVisible = function(stepIdx, k, completion, stickyBoundary)
     local questtext = WoWPro.questtext and WoWPro.questtext[stepIdx]
 
     local activeUS = WoWPro.ActiveStep
-    local isSUS = WoWPro.sticky[stepIdx] and WoWPro.unsticky[stepIdx]
     local isManualSticky = WoWPro.manualSticky and WoWPro.manualSticky[stepIdx]
 
     -- Hide paired sticky S when its US step is active
@@ -456,9 +490,8 @@ local IsStickyVisible = function(stepIdx, k, completion, stickyBoundary)
         return true
     end
 
-    -- Sticky steps beyond progression boundary are hidden.
-    -- Except S!US (sticky+unsticky) which stays visible until completion
-    if not isSUS and stepIdx > stickyBoundary then
+    -- Both S and S!US must be reached before becoming visible.
+    if stepIdx > stickyBoundary then
         return false
     end
 
@@ -489,11 +522,6 @@ local IsStickyVisible = function(stepIdx, k, completion, stickyBoundary)
         return stepIdx <= stickyBoundary
     end
 
-    -- S!US steps always show until completion
-    if isSUS then
-        return true
-    end
-
     -- Default: show if stepIdx <= the active progression boundary
     return stepIdx <= stickyBoundary
 end
@@ -501,10 +529,10 @@ end
 -- Item Button Helpers
 
 -- Helper: Bind keys to a visible item button (only once per RowUpdate pass)
-local SetupItemKeybind = function(i, currentRow)
+local SetupItemKeybind = function(i, currentRow, trash)
     -- Only bind if button is visible and not in combat
     if currentRow.itembutton:IsVisible() and not InCombatLockdown() then
-        WoWPro.BindKeysToButton(i)
+        WoWPro.BindKeysToButton(i, trash)
         return true
     end
     return false
@@ -516,15 +544,13 @@ local function SetupItemSecuredOverlay(currentRow, attributeType, attributeValue
         return
     end
 
-    if currentRow.itembutton:IsVisible() and currentRow.itembutton:IsShown() then
-        local secured = currentRow.itembuttonSecured
-        secured:Show()
-        secured:SetAttribute("type1", attributeType)
-        secured:SetAttribute("item1", attributeValue)
-        secured:ClearAllPoints()
-        secured:SetPoint("BOTTOMLEFT", currentRow.itembutton, "BOTTOMLEFT", 0, 0)
-        secured:SetFrameLevel(currentRow.itembutton:GetFrameLevel() + 1)
-    end
+    local secured = currentRow.itembuttonSecured
+    secured:Show()
+    secured:SetAttribute("type1", attributeType)
+    secured:SetAttribute("item1", attributeValue)
+    secured:ClearAllPoints()
+    secured:SetPoint("BOTTOMLEFT", currentRow.itembutton, "BOTTOMLEFT", 0, 0)
+    secured:SetFrameLevel(currentRow.itembutton:GetFrameLevel() + 1)
 end
 
 -- Helper: Setup trash-item button (action "*")
@@ -534,17 +560,16 @@ local SetupTrashItemButton = function(currentRow, use, k)
     end
 
     currentRow.itembutton:Show()
-    currentRow.itemicon:SetTexture(WoWPro.C_Item_GetItemIconByID(use))
+    currentRow.itembuttonSecured:Hide()
+    WoWPro:PositionTargetUseButtons(currentRow)
+    currentRow.itemcooldown:Hide()
+    currentRow.itemicon:SetTexture(_G.C_Item.GetItemIconByID(use))
 
-    -- Clicking the button destroys the item
-    currentRow.itembutton:SetAttribute("type1", "click1")
-    currentRow.itembutton:SetAttribute("click", "clickbutton")
+    currentRow.itembutton:SetAttribute("type", nil)
+    currentRow.itembutton:SetAttribute("type1", nil)
     currentRow.itembutton:SetScript("OnClick", function()
         WoWPro.TrashItem(use, k)
     end)
-
-    -- Secured overlay
-    SetupItemSecuredOverlay(currentRow, "click1", "clickbutton")
 end
 
 -- Helper: Track cooldown + icon changes for item-use button
@@ -558,8 +583,8 @@ local function SetupItemCooldown(currentRow, itemID)
         end
         timeElapsed = 0
 
-        local icon = WoWPro.C_Item_GetItemIconByID(itemID)
-        local count = WoWPro.C_Item_GetItemCount(itemID)
+        local icon = _G.C_Item.GetItemIconByID(itemID)
+        local count = _G.C_Item.GetItemCount(itemID)
         local start, duration, enabled = WoWPro.GetItemCooldown(itemID)
 
         -- Update icon visibility
@@ -619,6 +644,20 @@ local function SelectUseItem(use)
     return next(items)
 end
 
+function WoWPro.RefreshUseItemAvailability()
+    if not WoWProDB.profile.showItemButton or not WoWPro.rows then
+        return
+    end
+
+    for _, row in ipairs(WoWPro.rows) do
+        if row:IsShown() and row.useItemTag
+            and SelectUseItem(row.useItemTag) ~= row.selectedUseItemID then
+            WoWPro:UpdateGuide("UseItemAvailabilityChanged")
+            return
+        end
+    end
+end
+
 -- Helper: Setup item-use button (action uses item)
 local SetupUseItemButton = function(currentRow, use, k)
     if InCombatLockdown() then
@@ -626,8 +665,11 @@ local SetupUseItemButton = function(currentRow, use, k)
     end
 
     local itemID = SelectUseItem(use)
+    currentRow.useItemTag = use
+    currentRow.selectedUseItemID = itemID
     if not itemID then
         currentRow.itembutton:Hide()
+        currentRow.itembuttonSecured:Hide()
         WoWPro:PositionTargetUseButtons(currentRow)
         return
     end
@@ -640,8 +682,9 @@ local SetupUseItemButton = function(currentRow, use, k)
     currentRow.itemcooldown.ActiveItem = nil
 
     -- Setup secure item-use
-    currentRow.itembutton:SetAttribute("type1", "item")
-    currentRow.itembutton:SetAttribute("item1", "item:" .. itemID)
+    currentRow.itembutton:SetAttribute("type", nil)
+    currentRow.itembutton:SetAttribute("type1", nil)
+    currentRow.itembutton:SetScript("OnClick", currentRow.itembutton.actionOnClick)
 
     -- Cooldown + icon tracking
     SetupItemCooldown(currentRow, itemID)
@@ -1030,7 +1073,8 @@ local function BuildTargetMacro(target)
     end
 
     -- Default: clear dead target, target mob, set skull marker
-    return "/cleartarget[dead]\n/target " .. tar .. "\n/tm [@target,exists,nodead] 8"
+        return "/cleartarget\n/target " .. tar ..
+        "\n/tm [@target,exists,nodead] 0\n/tm [@target,exists,nodead] 8"
 end
 
 -- Helper: Setup secured overlay for target button
@@ -1546,13 +1590,15 @@ function WoWPro:RowUpdate(offset)
         BuildDropdownMenu(i, currentRow, step, WoWPro.QID[k], formattedCoord, WoWPro.sticky[k], GID)
 
         -- Item buttons
+        currentRow.useItemTag = nil
+        currentRow.selectedUseItemID = nil
         if WoWProDB.profile.showItemButton and use and use ~= "" then
-            if use:sub(1, 1) == "*" then
-                SetupTrashItemButton(currentRow, use:sub(2), k)
+            if action == "*" then
+                SetupTrashItemButton(currentRow, use, k)
             else
                 SetupUseItemButton(currentRow, use, k)
             end
-            SetupItemKeybind(i, currentRow)
+            SetupItemKeybind(i, currentRow, action == "*")
         else
             if not InCombatLockdown() then
                 currentRow.itembutton:Hide()

@@ -28,9 +28,9 @@ T The Search Continues|QID|284|M|13.61,38.21|N|To the Sealed Barrel.|Z|1437; Wet
 A Search More Hovels|QID|285|M|13.61,38.21|N|From the Sealed Barrel.|PRE|284|Z|1437; Wetlands|
 T Search More Hovels|QID|285|M|13.94,34.81|N|To the Half-buried Barrel.|Z|1437; Wetlands|
 A Return the Statuette|QID|286|M|13.94,34.81|N|From the Half-buried Barrel.|PRE|285|Z|1437; Wetlands|
-C Blisters on The Land|QID|275|M|20.25,32.1|S|N|Fen Creepers can be found in the shallow waters of these marshes. They are stealthed so you need to get close to see them.|Z|1437; Wetlands|
+C Blisters on the Land|QID|275|M|20.25,32.1|S|N|Fen Creepers can be found in the shallow waters of these marshes. They are stealthed so you need to get close to see them.|Z|1437; Wetlands|
 C Apprentice's Duties|QID|471|M|28.3,19.7|N|Kill Giant Wetlands Crocolisks.|Z|1437; Wetlands|
-C Blisters on The Land|QID|275|M|20.25,32.1|US|N|Fen Creepers can be found in the shallow waters of these marshes. They are stealthed so you need to get close to see them.|Z|1437; Wetlands|
+C Blisters on the Land|QID|275|M|20.25,32.1|US|N|Fen Creepers can be found in the shallow waters of these marshes. They are stealthed so you need to get close to see them.|Z|1437; Wetlands|
 A Uncovering the Past|QID|299|M|34,41;37,43.6;38.81,52.38|CS|N|From Prospector Whelgar.|Z|1437; Wetlands|
 A Ormer's Revenge|QID|295|M|38.1,51.2|N|From Ormer Ironbraid.|PRE|294|Z|1437; Wetlands|
 C Ormer's Revenge|QID|295|M|35.00,48.00|S|N|Kill the Raptors needed for this quest.|Z|1437; Wetlands|
@@ -44,82 +44,106 @@ C Ormer's Revenge|QID|295|M|35.00,48.00|US|N|Kill the Raptors needed for this qu
 T Ormer's Revenge|QID|295|M|38.1,51.1|N|To Ormer Ironbraid.|Z|1437; Wetlands|
 A Ormer's Revenge|QID|296|M|38.1,51.1|N|From Ormer Ironbraid.|PRE|295|Z|1437; Wetlands|
 T Uncovering the Past|QID|299|M|38.81,52.38|N|To Prospector Whelgar.|Z|1437; Wetlands|
-C Ormer's Revenge|QID|296|M|33.17,51.40|N|Kill Sarltooth at this location.|Z|1437; Wetlands|
+K Sarltooth|ACTIVE|296|QO|1|M|33.17,51.40|N|Kill Sarltooth at this location.|Z|1437; Wetlands|T|Sarltooth|
 T Ormer's Revenge|QID|296|M|38.1,51.1|N|To Ormer Ironbraid.|Z|1437; Wetlands|
 C War Banners|QID|464|M|43,42|N|Kill the orc mobs here until you get all the banners you need.|Z|1437; Wetlands|
-T Blisters on The Land|QID|275|M|56.34,40.41|N|To Rethiel the Greenwarden.|Z|1437; Wetlands|
+
+A Razormaw Needling|QID|98245|M|49.34,42.19|Z|1437; Wetlands|N|From Howin Kindfeather.|
+A Trying Times|QID|98246|M|49.34,42.19|Z|1437; Wetlands|N|From Howin Kindfeather.|
+T Blisters on the Land|QID|275|M|56.34,40.41|N|To Rethiel the Greenwarden.|Z|1437; Wetlands|
 H Deepwater Tavern|QID|464|N|Hearth or run back to town.|
-T War Banners|QID|464|M|9.86,57.48|N|To Captain Stoutfist on the 2nd floor of the keep.|Z|1437; Wetlands|
-T Apprentice's Duties|QID|471|M|8.49,55.7|N|To James Halloran.|Z|1437; Wetlands|
 T Return the Statuette|QID|286|M|8.3,58.6|N|To Karl Boran.|Z|1437; Wetlands|
-N Stockades Dungeon|QID|469|N|Now is Likely a good time to do stockades, Get [What Comes Around...] from Lakeshire Town hall, [Crime and Punishment] from Darkshire Town hall. The other three [The Color of Blood],[Bazil Thredd]which turns in right outside Stocks entrance/followup [The Stockade Riots] and [Quell The Uprising] can all be found in stormwind.|
-N Level 26|QID|1078|N|You should be level 26 or close by now. If you are not, I suggest a grinding session, because we're about to hit Stormwind and train new skills. Close this step.|LVL|-26|
+A Return the Statuette|QID|98189|PRE|286|M|8.3,58.6|N|From Karl Boran.|Z|1437; Wetlands|
+T Return the Statuette|QID|98189|M|9.90,57.42|Z|1437; Wetlands|N|To Captain Stoutfist.|
+T War Banners|QID|464|M|9.86,57.48|N|To Captain Stoutfist on the 2nd floor of the keep.|Z|1437; Wetlands|
+A A Friend of the Family|QID|98190|PRE|98189|M|9.90,57.42|Z|1437; Wetlands|N|From Captain Stoutfist.|
+A From the Ashes|QID|98221|PRE|464|M|9.91,57.40|Z|1437; Wetlands|N|From Captain Stoutfist.|
+T Apprentice's Duties|QID|471|M|8.49,55.7|N|To James Halloran.|Z|1437; Wetlands|
+A Crocs of the Sky|QID|98072|M|8.49,55.7|N|From James Halloran.|Z|1437; Wetlands|
 
 ; Redridge 26-27
-F Stormwind|QID|1078|N|Fly to Stormwind.|M|9.50,59.70|Z|1437; Wetlands|
-B Bronze Tube|QID|174|M|53.19,60.7|Z|1453; Stormwind City|N|Buy a Bronze Tube from the Auction House or an Engineer to craft it.|L|4371 1|
-B Stormwind Seasoning Herbs|QID|90|M|60.07,51.55;64.15,60.60|CS|Z|1453; Stormwind City|N|Buy Stormwind Seasoning Herbs from Felicia Gump.|L|2665 1|
-N Level Cooking SKill to 50|QID|90|M|75.85,36.96|Z|1453; Stormwind City|N|Level your cooking skill to 50 and get Journeyman Cooking for a quest later in the guide. Skip this step if you do not wish to level cooking.|
-t Retrieval for Mauren|QID|1078|M|43.08,80.34|Z|1453; Stormwind City|N|To Collin Mauren.|
-t A Scroll from Mauren|QID|1075|M|43.08,80.34|Z|1453; Stormwind City|N|To Collin Mauren.|
+F Stormwind City|QID|1078|N|Fly to Stormwind.|M|9.50,59.70|Z|1437; Wetlands|
+B Bronze Tube|QID|174|M|60.83,71.40|Z|1453; Stormwind City|N|Buy a Bronze Tube from the Auction House or an Engineer to craft it.|L|4371 1|
+N Level Cooking SKill to 50|QID|90|M|78.36,53.03|Z|1453; Stormwind City|N|Level your cooking skill to 50 and get Journeyman Cooking for a quest later in the guide. Skip this step if you do not wish to level cooking.|
+t Retrieval for Mauren|QID|1078|M|53.01,86.60|Z|1453; Stormwind City|N|To Collin Mauren.|
+t A Scroll from Mauren|QID|1075|M|53.01,86.60|Z|1453; Stormwind City|N|To Collin Mauren.|
+T A Friend of the Family|QID|98190|M|80.14,38.40|Z|1453; Stormwind City|N|To Highlord Bolvar Fordragon.|
+A A Friend of the Family|QID|98191|M|80.14,38.40|Z|1453; Stormwind City|N|From Highlord Bolvar Fordragon.|
+T A Friend of the Family|QID|98191|M|48.46,50.16|Z|1453; Stormwind City|N|To Lord Grayson Shadowbreaker.|
+A The Shamed Lieutenant|QID|98219|M|48.46,50.16|Z|1453; Stormwind City|N|From Lord Grayson Shadowbreaker.|
 
 F Lakeshire|QID|128|M|70.90,72.60|Z|1453; Stormwind City|N|Fly to Lakeshire in Redridge Mountains.|
-A Blackrock Bounty|QID|128|M|31.54,57.86|N|From Guard Howe.|Z|1433; Redridge Mountains|
-A Blackrock Menace|QID|20|M|33.49,48.99|N|From Marshal Marris.|Z|1433; Redridge Mountains|
-A Howling in the Hills|QID|126|M|30.96,47.27|N|From Verner Osgood.|PRE|124|Z|1433; Redridge Mountains|
-T Messenger to Darkshire|QID|146|M|29.99,44.44|N|To Magistrate Solomon.|Z|1433; Redridge Mountains|
-h Lakeshire|ACTIVE|126|M|27.97,44.93|N|Set your hearthstone at Innkeeper Brianna|Z|1433; Redridge Mountains|
-A An Unwelcome Guest|QID|34|M|21.9,46.3|N|From Martie Jainrose.|Z|1433; Redridge Mountains|
-C An Unwelcome Guest|QID|34|M|16.27,49|N|Kill Bellgrub.|Z|1433; Redridge Mountains|
-T An Unwelcome Guest|QID|34|M|21.9,46.3|N|To Martie Jainrose.|Z|1433; Redridge Mountains|
-R Gnoll Camps|ACTIVE|126|M|40.00,33.10|CC|N|Head north-east out of Lakeshire.|Z|1433; Redridge Mountains|
-C Howling in the Hills|QID|126|M|40.00,33.10;27.00,21.00|CS|N|Kill Yowler and loot his paw. He patrols between the camps in this area|Z|1433; Redridge Mountains|
-R Render's Camp|ACTIVE|20|M|47.60,27.90|CC|N|Get back on the road and head towards Render's Camp|Z|1433; Redridge Mountains|
-C Blackrock Menace|QID|20|M|29.2,11.60|S|N|Kill Orcs until you get the items for this quest.|Z|1433; Redridge Mountains|
-A Missing In Action|QID|219|M|28.4,12.56|N|From Corporal Keeshan inside the cave.|Z|1433; Redridge Mountains|
-C Missing In Action|QID|219|M|33.4,48.94|N|Escort him out of the cave and back to town. He is a elite level 25 and is able to tank a couple of mobs. His health will regen to full after 5 seconds of being out of combat.|Z|1433; Redridge Mountains|
-T Missing In Action|QID|219|M|33.4,48.94|N|To Marshal Marris.|Z|1433; Redridge Mountains|
-C Blackrock Bounty|QID|128|M|29.2,11.60|N|Kill Blackrock Champions.|Z|1433; Redridge Mountains|
+A Blackrock Bounty|QID|128|M|26.45,57.86|N|From Guard Howe.|Z|1433; Redridge Mountains|
+A Blackrock Menace|QID|20|M|28.40,48.99|N|From Marshal Marris.|Z|1433; Redridge Mountains|
+A Howling in the Hills|QID|126|M|25.87,47.27|N|From Verner Osgood.|PRE|124|Z|1433; Redridge Mountains|
+T Messenger to Darkshire|QID|146|M|24.90,44.44|N|To Magistrate Solomon.|Z|1433; Redridge Mountains|
+h Lakeshire|ACTIVE|126|M|22.88,44.93|N|Set your hearthstone at Innkeeper Brianna|Z|1433; Redridge Mountains|
+A An Unwelcome Guest|QID|34|M|16.81,46.30|N|From Martie Jainrose.|Z|1433; Redridge Mountains|
+K Bellgrub|ACTIVE|34|QO|1|M|11.18,49.00|N|Kill Bellgrub and loot his tusk.|Z|1433; Redridge Mountains|T|Bellgrub|
+T An Unwelcome Guest|QID|34|M|16.81,46.30|N|To Martie Jainrose.|Z|1433; Redridge Mountains|
+R Gnoll Camps|ACTIVE|126|M|34.91,33.10|CC|N|Head north-east out of Lakeshire.|Z|1433; Redridge Mountains|
+K Yowler|ACTIVE|126|QO|1|M|40.00,33.10;27.00,21.00|CS|N|Kill Yowler and loot his paw. He patrols between the camps in this area|Z|1433; Redridge Mountains|T|Yowler|
+R Render's Camp|ACTIVE|20|M|42.51,27.90|CC|N|Get back on the road and head towards Render's Camp|Z|1433; Redridge Mountains|
+C Blackrock Menace|QID|20|M|24.11,11.60|S|N|Kill Orcs until you get the items for this quest.|Z|1433; Redridge Mountains|
+A Missing In Action|QID|219|M|23.31,12.56|N|From Corporal Keeshan inside the cave.|Z|1433; Redridge Mountains|
+C Missing In Action|QID|219|M|28.31,48.94|N|Escort him out of the cave and back to town. He is a elite level 25 and is able to tank a couple of mobs. His health will regen to full after 5 seconds of being out of combat.|Z|1433; Redridge Mountains|
+T Missing In Action|QID|219|M|28.31,48.94|N|To Marshal Marris.|Z|1433; Redridge Mountains|
+C Blackrock Bounty|QID|128|M|24.11,11.60|N|Kill Blackrock Champions.|Z|1433; Redridge Mountains|
 C Blackrock Menace|QID|20|M|47.46,29.39;42.10,12.40|CN|US|N|Kill Orcs until you get the items for this quest.|Z|1433; Redridge Mountains|
-T Blackrock Menace|QID|20|M|33.49,48.99|N|To Marshal Marris.|Z|1433; Redridge Mountains|
-A Tharil'zun|QID|19|M|33.49,48.99|N|From Marshal Marris.|PRE|20|Z|1433; Redridge Mountains|
-A Shadow Magic|QID|115|M|33.49,48.99|N|From Marshal Marris.|PRE|20|Z|1433; Redridge Mountains|
-T Blackrock Bounty|QID|128|M|31.54,57.86|N|To Guard Howe.|Z|1433; Redridge Mountains|
-T Howling in the Hills|QID|126|M|30.96,47.27|N|To Verner Osgood.|Z|1433; Redridge Mountains|
-A Wanted: Gath'Ilzogg|QID|169|M|29.62,46.18|N|From the wanted poster on the townhall archway.|Z|1433; Redridge Mountains|
-A Solomon's Law|QID|91|M|29.72,44.26|N|From Bailiff Conacher.|Z|1433; Redridge Mountains|
-A Wanted: Lieutenant Fangore|QID|180|M|26.77,46.44|N|From poster in front of the Inn.|Z|1433; Redridge Mountains|
-C Solomon's Law|QID|91|M|78,42|S|N|Kill Shadowhide Gnolls and loot their pendants.|Z|1433; Redridge Mountains|
-T A Watchful Eye|QID|94|M|84.3,46.9|N|To Lion Statue.|Z|1433; Redridge Mountains|
-A Looking Further|QID|248|M|84.3,46.9|N|From Lion Statue.|PRE|94|Z|1433; Redridge Mountains|
-C Wanted: Lieutenant Fangore|QID|180|M|79.75,37.6|N|Kill Lieutenant Fangore and loot his paw. He roams around from camp to camp.\nBe aware that he will pull nearby Gnolls in a large radius when agro'd.|T|Lieutenant Fangore|Z|1433; Redridge Mountains|
-C Solomon's Law|QID|91|M|78,42|US|N|Kill Shadowhide Gnoll gnolls and loot their pendants.|Z|1433; Redridge Mountains|
-l Glowing Shadow Pendant|QID|178|M|78,42|L|1962|N|Rare drop from the gnolls in the area, if you don't want to bother you can just skip the next 2 steps.|Z|1433; Redridge Mountains|
-A Theocritus' Retrieval|QID|178|M|78,42|U|1962|N|Click the Pendant to accept the quest.|Z|1433; Redridge Mountains|
+T Blackrock Menace|QID|20|M|28.40,48.99|N|To Marshal Marris.|Z|1433; Redridge Mountains|
+A Blackrock Blockade|QID|98387|M|28.40,48.99|N|From Marshal Marris.|Z|1433; Redridge Mountains|
+A WANTED: Incinerator Gar'im|QID|95999|M|24.30,46.21|Z|1433; Redridge Mountains|N|From Wanted Poster on the door.|
+A Blackrock Blockade|QID|98387|M|28.40,48.99|N|From Marshal Marris.|Z|1433; Redridge Mountains|
+C Blackrock Blockade|QID|98387|QO|1|M|70.37,82.16|Z|1433; Redridge Mountains|N|Weapons are from racks.|S|
+C Blackrock Blockade|QID|98387|QO|2|M|70.37,82.16|Z|1433; Redridge Mountains|N|Supplies are from the boxs.|S|
+K Incinerator Gar'im|ACTIVE|95999|QO|1|M|72.73,86.03|Z|1433; Redridge Mountains|N|Kill Incinerator Gar'im and loot his staff.|
+C Blackrock Blockade|QID|98387|QO|1|M|70.37,82.16|Z|1433; Redridge Mountains|N|Weapons are from racks.|US|
+C Blackrock Blockade|QID|98387|QO|2|M|70.37,82.16|Z|1433; Redridge Mountains|N|Supplies are from the boxs.|US|
+T Blackrock Bounty|QID|128|M|26.45,57.86|N|To Guard Howe.|Z|1433; Redridge Mountains|
+T Blackrock Blockade|QID|98387|M|28.40,48.99|N|To Marshal Marris.|Z|1433; Redridge Mountains|
+A Tharil'zun|QID|19|PRE|98387|M|28.40,48.99|Z|1433; Redridge Mountains|N|From Marshal Marris.|
+A Shadow Magic|QID|115|M|28.40,48.99|N|From Marshal Marris.|PRE|20|Z|1433; Redridge Mountains|
+T Howling in the Hills|QID|126|M|25.87,47.27|N|To Verner Osgood.|Z|1433; Redridge Mountains|
+T WANTED: Incinerator Gar'im|QID|95999|M|24.77,44.49|Z|1433; Redridge Mountains|N|From Wanted Poster on the door.|
+A Solomon's Law|QID|91|M|24.63,44.26|N|From Bailiff Conacher.|Z|1433; Redridge Mountains|
+A WANTED: Gath'Ilzogg|QID|169|M|24.53,46.18|N|From the wanted poster on the townhall archway.|Z|1433; Redridge Mountains|
+A WANTED: Lieutenant Fangore|QID|180|M|21.68,46.44|N|From poster in front of the Inn.|Z|1433; Redridge Mountains|
+A Alther's Mill|QID|98386|M|27.03,48.60|Z|1433; Redridge Mountains|N|From Foreman Oslow.|
+C Alther's Mill|QID|98386|QO|2|M|49.82,43.00|Z|1433; Redridge Mountains|N|Smash the eggs.|S|H|
+C Alther's Mill|QID|98386|QO|1|M|49.82,43.00|Z|1433; Redridge Mountains|N|Squish some spiders.|
+C Alther's Mill|QID|98386|QO|2|M|49.82,43.00|Z|1433; Redridge Mountains|N|Smash the eggs.|US|H|
+C Solomon's Law|QID|91|M|72.91,42.00|S|N|Kill Shadowhide Gnolls and loot their pendants.|Z|1433; Redridge Mountains|
+T A Watchful Eye|QID|94|M|79.21,46.90|N|To Lion Statue.|Z|1433; Redridge Mountains|
+A Looking Further|QID|248|M|79.21,46.90|N|From Lion Statue.|PRE|94|Z|1433; Redridge Mountains|
+C WANTED: Lieutenant Fangore|QID|180|M|74.66,37.60|N|Kill Lieutenant Fangore and loot his paw. He roams around from camp to camp.\nBe aware that he will pull nearby Gnolls in a large radius when agro'd.|T|Lieutenant Fangore|Z|1433; Redridge Mountains|
+C Solomon's Law|QID|91|M|72.91,42.00|US|N|Kill Shadowhide Gnoll gnolls and loot their pendants.|Z|1433; Redridge Mountains|
+l Glowing Shadow Pendant|QID|178|M|72.91,42.00|L|1962|N|Rare drop from the gnolls in the area, if you don't want to bother you can just skip the next 2 steps.|Z|1433; Redridge Mountains|
+A Theocritus' Retrieval|QID|178|M|72.91,42.00|U|1962|N|Click the Pendant to accept the quest.|Z|1433; Redridge Mountains|
 N Elite Quests|QID|180|N|You will now be doing 5 elite quests in the area. The quests will require at least 3 people - however 5 is highly recommended. Skip the next 9 steps if you cannot find a group.|Z|1433; Redridge Mountains|
-C Shadow Magic|QID|115|M|63.2,49.8|S|N|Kill the Blackrock Shadowcasters in the area and loot their orbs. These are elites and will banish a random player. It is highly recommended to focus them first|Z|1433; Redridge Mountains|
-T Looking Further|QID|248|M|63.2,49.8|N|To An Empty Jar, At the top of the tower.|Z|1433; Redridge Mountains|
-C Tharil'Zun|QID|19|M|68.31,59.41|N|Kill Tharil'Zun and loot his head. Elite surrounded by elites, will most likely need a group. He is not immune to crown control and it is recommended to clear all the elite packs around him first.|Z|1433; Redridge Mountains|
-C Wanted: Gath'Ilzogg|QID|169|M|67,55|N|Kill and loot Gath'Ilzogg. He is upstairs within Stonewatch Keep.\nThis is a tough quest. Be careful not to overpull packs whilst inside the keep.\nGath'Ilzogg is not immune to crowd control. Keep him CC'd whilst you kill the other elites with him.|Z|1433; Redridge Mountains|
+C Shadow Magic|QID|115|M|58.11,49.80|S|N|Kill the Blackrock Shadowcasters in the area and loot their orbs. These are elites and will banish a random player. It is highly recommended to focus them first|Z|1433; Redridge Mountains|
+T Looking Further|QID|248|M|58.11,49.80|N|To An Empty Jar, At the top of the tower.|Z|1433; Redridge Mountains|
+C Tharil'Zun|QID|19|M|63.22,59.41|N|Kill Tharil'Zun and loot his head. Elite surrounded by elites, will most likely need a group. He is not immune to crown control and it is recommended to clear all the elite packs around him first.|Z|1433; Redridge Mountains|
+C WANTED: Gath'Ilzogg|QID|169|M|67,55|N|Kill and loot Gath'Ilzogg. He is upstairs within Stonewatch Keep.\nThis is a tough quest. Be careful not to overpull packs whilst inside the keep.\nGath'Ilzogg is not immune to crowd control. Keep him CC'd whilst you kill the other elites with him.|Z|1433; Redridge Mountains|
 C Shadow Magic|QID|115|M|66.77,53.82|US|N|Kill the Blackrock Shadowcasters in the area and loot their orbs.|Z|1433; Redridge Mountains|
-A Morganth|QID|249|M|84.3,46.9|N|From the Lion Statue.|Z|1433; Redridge Mountains|PRE|248|
-C Morganth|QID|249|M|80.00,78.75|N|On the top floor of the tower next to the statue. Morganth is a level 27 elite. Morganth can be CC'd whilst you clear the non-elites with him. If he casts Minion of Morganth a level 30 non-elite undead mob will appear. It has high HP but does not hit hard|PRE|248|Z|1433; Redridge Mountains|
-T Tharil'zun|QID|19|M|33.49,48.99|N|To Marshal Marris.|Z|1433; Redridge Mountains|
-T Shadow Magic|QID|115|M|33.49,48.99|N|To Marshal Marris.|Z|1433; Redridge Mountains|
-T Solomon's Law|QID|91|M|29.72,44.26|N|To Bailiff Conacher.|Z|1433; Redridge Mountains|
-T Wanted: Gath'Ilzogg|QID|169|M|29.99,44.44|N|To Magistrate Solomon.|Z|1433; Redridge Mountains|
-T Wanted: Lieutenant Fangore|QID|180|M|29.99,44.44|N|To Magistrate Solomon.|Z|1433; Redridge Mountains|
+A Morganth|QID|249|M|79.21,46.90|N|From the Lion Statue.|Z|1433; Redridge Mountains|PRE|248|
+C Morganth|QID|249|M|80.00,48.75|N|On the top floor of the tower next to the statue. Morganth is a level 27 elite. Morganth can be CC'd whilst you clear the non-elites with him. If he casts Minion of Morganth a level 30 non-elite undead mob will appear. It has high HP but does not hit hard|PRE|248|Z|1433; Redridge Mountains|
+T Tharil'zun|QID|19|M|28.40,48.99|N|To Marshal Marris.|Z|1433; Redridge Mountains|
+T Shadow Magic|QID|115|M|28.40,48.99|N|To Marshal Marris.|Z|1433; Redridge Mountains|
+T Alther's Mill|QID|98386|M|27.03,48.60|Z|1433; Redridge Mountains|N|To Foreman Oslow.|
+T Solomon's Law|QID|91|M|24.63,44.26|N|To Bailiff Conacher.|Z|1433; Redridge Mountains|
+T WANTED: Gath'Ilzogg|QID|169|M|24.90,44.44|N|To Magistrate Solomon.|Z|1433; Redridge Mountains|
+T WANTED: Lieutenant Fangore|QID|180|M|24.90,44.44|N|To Magistrate Solomon.|Z|1433; Redridge Mountains|
 T Theocritus' Retrieval|QID|178|M|65.2,69.8|Z|1429; Elwynn Forest|N|To Theocritus at the top of the Tower of Azora.|
 T Morganth|QID|249|M|65.2,69.8|Z|1429; Elwynn Forest|N|To Theocritus|
 
 ; Duskwood 27-28
 R Darkshire|QID|174|M|75,48|Z|1431; Duskwood|N|Run to Darkshire.|
-B Bronze Tube|QID|174|M|53.19,60.7|Z|1453; Stormwind City|N|Oops, you didn't buy it earlier. Buy a Bronze Tube from the Auction House or an Engineer to craft it.|L|4371 1|
+B Bronze Tube|QID|174|M|60.83,71.40|Z|1453; Stormwind City|N|Oops, you didn't buy it earlier. Buy a Bronze Tube from the Auction House or an Engineer to craft it.|L|4371 1|
 r Sell junk and repair|AVAILABLE|67|S|
 A An Old History Book|QID|337|M|7.79,33.99|U|2794|N|Click the book to accept the quest.|Z|1431; Duskwood|O|
-A Look To The Stars|QID|174|M|79.79,48.06|N|From Viktori Prism'Antras.|Z|1431; Duskwood|
-T Look To The Stars|QID|174|M|79.79,48.06|N|To Viktori Prism'Antras.|Z|1431; Duskwood|
-A Look To The Stars|QID|175|M|79.79,48.06|N|From Viktori Prism'Antras.|PRE|174|Z|1431; Duskwood|
+A Look to the Stars|QID|174|M|79.79,48.06|N|From Viktori Prism'Antras.|Z|1431; Duskwood|
+T Look to the Stars|QID|174|M|79.79,48.06|N|To Viktori Prism'Antras.|Z|1431; Duskwood|
+A Look to the Stars|QID|175|M|79.79,48.06|N|From Viktori Prism'Antras.|PRE|174|Z|1431; Duskwood|
 A The Legend of Stalvan|QID|66|M|75.8,45.3|N|From Madame Eva.|Z|1431; Duskwood|
 A The Totem of Infliction|QID|101|M|75.8,45.3|N|From Madame Eva.|Z|1431; Duskwood|
 A Deliver the Thread|QID|157|M|75.8,45.3|N|From Madame Eva.|PRE|154|Z|1431; Duskwood|
@@ -127,25 +151,35 @@ A Worgen in the Woods|QID|173|M|75.75,47.56|N|From Calor.|Z|1431; Duskwood|
 A The Night Watch|QID|57|M|73.56,46.85|N|From Commander Althea Ebonlocke.|PRE|56|Z|1431; Duskwood|
 T The Legend of Stalvan|QID|66|M|72.5,46.8|N|To Clerk Daltry.|Z|1431; Duskwood|
 A The Legend of Stalvan|QID|67|M|72.5,46.8|N|From Clerk Daltry.|PRE|66|Z|1431; Duskwood|
-L Level 27|AVAILABLE|240|S|N|You should be level 27 or close. If you are behind, keep following the guide normally, but kill more stuff on the way.|LVL|-27|
 h Darkshire|AVAILABLE|181|N|Set your home location to Darkshire.|M|73.90,44.40|Z|1431; Duskwood|
 A Seasoned Wolf Kabobs|QID|90|M|73.77,43.51|P|Cooking;185;0+50|N|From Chef Graul|Z|1431; Duskwood|
 A Return to Jitters|QID|240|M|73.77,43.51|N|From Chef Graul|PRE|93|Z|1431; Duskwood|
-K Spiders|QID|101|M|81.8,59.3|QO|2|S|N|From now on kill any type of spider you see along the way.|Z|1431; Duskwood|
-T Look To The Stars|QID|175|M|81.9,59.2|N|To Blind Mary.|Z|1431; Duskwood|
-A Look To The Stars|QID|177|M|81.9,59.2|N|From Blind Mary.|PRE|175|Z|1431; Duskwood|
-C Look To The Stars|QID|177|M|80.70,71.45|N|Kill the Insane Ghoul inside the building and loot Mary's Looking Glass from him. Can take a bit to respawn.|Z|1431; Duskwood|
-T Look To The Stars|QID|177|M|79.79,48.06|N|To Viktori Prism'Antras.|Z|1431; Duskwood|
-A Look To The Stars|QID|181|M|79.79,48.06|N|From Viktori Prism'Antras.|PRE|177|Z|1431; Duskwood|
+K Spiders|ACTIVE|101|M|81.8,59.3|QO|2|S|N|From now on kill any type of spider you see along the way.|Z|1431; Duskwood|
+T Look to the Stars|QID|175|M|81.9,59.2|N|To Blind Mary.|Z|1431; Duskwood|
+A Look to the Stars|QID|177|M|81.9,59.2|N|From Blind Mary.|PRE|175|Z|1431; Duskwood|
+C Grant's Shield|QID|79362|M|80.91,59.30|Z|1431; Duskwood|N|Loot the mace off the skeletons.|
+C Look to the Stars|QID|177|M|80.70,71.45|N|Kill the Insane Ghoul inside the building and loot Mary's Looking Glass from him. Can take a bit to respawn.|Z|1431; Duskwood|
+T Look to the Stars|QID|177|M|79.79,48.06|N|To Viktori Prism'Antras.|Z|1431; Duskwood|
+A Look to the Stars|QID|181|M|79.79,48.06|N|From Viktori Prism'Antras.|PRE|177|Z|1431; Duskwood|
+l Silvia's Sword|AVAILABLE|79363|M|64.73,70.85|Z|1431; Duskwood|L|281145|N|Kill the Lost Defender, and loots Silvia's Sword.|S!US|
+A Silvia's Sword|QID|79363|M|PLAYER|Z|1431; Duskwood|N|Use Silvia's Sword|U|281145|O|
 C Worgen in the Woods|QID|173|M|63.00,70.00|N|Kill the mobs needed for the quest.|Z|1431; Duskwood|
 C Seasoned Wolf Kabobs|QID|90|M|60,59|N|Kill wolves (Ravagers) until you've looted 10 Lean Wolf Flanks.|L|1015 10|Z|1431; Duskwood|
+C Ira's Dagger|QID|96137|M|47.65,70.57|Z|1431; Duskwood|N|Kill the wolves on both sides of the road.|S|
+C Silvia's Sword|QID|79363|M|49.00,75.56|Z|1431; Duskwood|N|Kill the Defias around the farmstead.|S|
 T Sven's Revenge|QID|95|M|49.87,77.70|N|To a Mound of loose dirt.|Z|1431; Duskwood|
 A Sven's Camp|QID|230|M|49.87,77.70|N|From a Mound of loose dirt.|PRE|95|Z|1431; Duskwood|
+C Silvia's Sword|QID|79363|M|49.00,75.56|Z|1431; Duskwood|N|Kill the Defias around the farmstead.|US|
+C Ira's Dagger|QID|96137|M|47.65,70.57|Z|1431; Duskwood|N|Kill the wolves on both sides of the road.|US|
+l Merrick's Bow|AVAILABLE|96138|M|19.23,60.28|Z|1431; Duskwood|L|281142|N|Kill Lost Watcher and loot the bow.|
+A Merrick's Bow|QID|96138|M|PLAYER|Z|1431; Duskwood|N|Use Merrick's Bow and accept the quest.|U|281142|O|
+T Return to Jitters|QID|240|M|18.13,56.32|N|To Jitters.|Z|1431; Duskwood|
+C The Valor Family|QID|96139|M|21.18,55.68|Z|1431; Duskwood|N|Loot the book off the table.|NC|
+
 T Deliver the Thread|QID|157|M|28.11,31.47|N|To Abercrombie. Lots of spiders on the way.|Z|1431; Duskwood|
 A Zombie Juice|QID|158|M|28.11,31.47|N|From Abercrombie.|PRE|157|Z|1431; Duskwood|
 C The Night Watch|QID|57|M|23.00,43.50|N|Don't forget to loot the fingers. But don't worry if you don't get them all, you will be back.|Z|1431; Duskwood|
-T Return to Jitters|QID|240|M|18.13,56.32|N|To Jitters.|Z|1431; Duskwood|
-K Spiders|QID|101|M|28,50|QO|2|US|N|Kill the Black Widow Hatchlings around the eastern edge of this area until you get 5 Vials of Spider Venom.|Z|1431; Duskwood|
+K Spiders|ACTIVE|101|M|28,50|QO|2|US|N|Kill the Black Widow Hatchlings around the eastern edge of this area until you get 5 Vials of Spider Venom.|Z|1431; Duskwood|
 T Sven's Camp|QID|230|M|7.79,33.99|N|To Sven Yorgen.|Z|1431; Duskwood|
 A The Shadowy Figure|QID|262|M|7.79,33.99|N|From Sven Yorgen.|PRE|230|Z|1431; Duskwood|
 
@@ -173,6 +207,10 @@ T The Night Watch|QID|57|M|73.56,46.85|N|To Commander Althea Ebonlocke.|Z|1431; 
 A The Night Watch|QID|58|M|73.56,46.85|N|From Commander Althea Ebonlocke.|PRE|57|Z|1431; Duskwood|
 T The Legend of Stalvan|QID|68|M|72.5,46.8|N|To Clerk Daltry.|Z|1431; Duskwood|
 A The Legend of Stalvan|QID|69|M|72.5,46.8|N|From Clerk Daltry.|PRE|68|Z|1431; Duskwood|
+T The Valor Family|QID|96139|M|72.66,47.56|Z|1431; Duskwood|N|To Sirra Von'Indl|
+T Grant's Shield|QID|79362|M|72.58,47.52|Z|1431; Duskwood|N|To Sirra Von'Indi.|
+T Silvia's Sword|QID|79363|M|72.58,47.52|Z|1431; Duskwood|N|To Sirra Von'Indi.|
+T Ira's Dagger|QID|96137|M|72.58,47.52|Z|1431; Duskwood|N|To Sirra Von'Indi.|
 T Worgen in the Woods|QID|173|M|75.75,47.56|N|To Calor.|Z|1431; Duskwood|
 A Worgen in the Woods|QID|221|M|75.75,47.56|N|From Calor.|PRE|173|Z|1431; Duskwood|
 T The Shadowy Figure|QID|262|M|75.8,45.3|N|To Madame Eva.|Z|1431; Duskwood|
@@ -207,36 +245,36 @@ T Morgan Ladimore|QID|227|M|73.56,46.85|N|To Commander Althea Ebonlocke. Don't g
 T Worgen in the Woods|QID|221|M|75.29,48.04|N|To Calor. Don't get the follow up.|Z|1431; Duskwood|
 L Level 28|ACTIVE|70|N|You should be level 28 or close by now. We're about to go to Stormwind and train new skills, so if you're not 28, I suggest you go grind for it.|LVL|-28|
 
-F Stormwind|ACTIVE|70|M|77.50,44.30|N|Fly to Stormwind City.|Z|1431; Duskwood|
+F Stormwind|ACTIVE|70|M|77.50,44.30|N|Fly to Stormwind City.|Z|1431; Duskwood|TZ|Stormwind City|
 
-T The Tome of Valor|QID|1652|M|40,29.8|Z|1453; Stormwind City|N|To Duthorian Rall.|C|Paladin|
-A The Test of Righteousness|QID|1653|M|40,29.8|Z|1453; Stormwind City|N|From Duthorian Rall.|C|Paladin|PRE|1652|
-T Klaven's Tower|QID|2359|M|76,59.8|Z|1453; Stormwind City|N|To Master Mathias Shaw.|C|Rogue|
-A The Touch of Zanzil|QID|2607|M|76,59.8|Z|1453; Stormwind City|N|From Master Mathias Shaw. Optional quest if you need help displling the poison.|C|Rogue|PRE|2359|
-T The Touch of Zanzil|QID|2607|M|78,59|Z|1453; Stormwind City|N|To Doc Mixilpixil down in the basement.|C|Rogue|PRE|2359|
-A The Touch of Zanzil|QID|2608|M|76,59.8|Z|1453; Stormwind City|N|From Doc Mixilpixil.|C|Rogue|PRE|2607|
-C The Touch of Zanzil|QID|2608|M|76,59.8|Z|1453; Stormwind City|N|Target Doc Mixilpixil and type /lay. Wait for his diagnosis.|C|Rogue|
-T The Touch of Zanzil|QID|2608|M|76,59.8|Z|1453; Stormwind City|N|To Doc Mixilpixil.|C|Rogue|
-A The Touch of Zanzil|QID|2609|M|76,59.8|Z|1453; Stormwind City|N|From Doc Mixilpixil.|C|Rogue|PRE|2608|
-C The Touch of Zanzil|QID|2609|M|40,46.4;64.4,60.6|CS|Z|1453; Stormwind City|N|The thread is an object on the floor. The wildflowers can be bought from Felicia Gump. The vials can be found on any trade shop. The Bronze tube can be purchased sometimes from engineering suppliers, otherwise you need to buy them from the AH or have an Engineer make it for you. |C|Rogue|
-T The Touch of Zanzil|QID|2609|M|76,59.8|Z|1453; Stormwind City|N|To Doc Mixilpixil.|C|Rogue|
+T The Tome of Valor|QID|1652|M|50.63,47.49|Z|1453; Stormwind City|N|To Duthorian Rall.|C|Paladin|
+A The Test of Righteousness|QID|1653|M|50.63,47.49|Z|1453; Stormwind City|N|From Duthorian Rall.|C|Paladin|PRE|1652|
+T Klaven's Tower|QID|2359|M|78.48,70.71|Z|1453; Stormwind City|N|To Master Mathias Shaw.|C|Rogue|
+A The Touch of Zanzil|QID|2607|M|78.48,70.71|Z|1453; Stormwind City|N|From Master Mathias Shaw. Optional quest if you need help displling the poison.|C|Rogue|PRE|2359|
+T The Touch of Zanzil|QID|2607|M|80.03,70.09|Z|1453; Stormwind City|N|To Doc Mixilpixil down in the basement.|C|Rogue|PRE|2359|
+A The Touch of Zanzil|QID|2608|M|80.03,70.09|Z|1453; Stormwind City|N|From Doc Mixilpixil.|C|Rogue|PRE|2607|
+C The Touch of Zanzil|QID|2608|M|80.03,70.09|Z|1453; Stormwind City|N|Target Doc Mixilpixil and type /lay. Wait for his diagnosis.|C|Rogue|
+T The Touch of Zanzil|QID|2608|M|80.03,70.09|Z|1453; Stormwind City|N|To Doc Mixilpixil.|C|Rogue|
+A The Touch of Zanzil|QID|2609|M|80.03,70.09|Z|1453; Stormwind City|N|From Doc Mixilpixil.|C|Rogue|PRE|2608|
+C The Touch of Zanzil|QID|2609|M|50.63,60.34;64.72,71.24|CS|Z|1453; Stormwind City|N|The thread is an object on the floor. The wildflowers can be bought from Felicia Gump. The vials can be found on any trade shop. The Bronze tube can be purchased sometimes from engineering suppliers, otherwise you need to buy them from the AH or have an Engineer make it for you. |C|Rogue|
+T The Touch of Zanzil|QID|2609|M|80.03,70.09|Z|1453; Stormwind City|N|To Doc Mixilpixil.|C|Rogue|
 
 r Sell junk, repair, train etc|AVAILABLE|1243|S|
-T The Legend of Stalvan|QID|70|M|29.53,61.93|Z|1453; Stormwind City|N|To Caretaker Folsom.|
-A The Legend of Stalvan|QID|72|M|29.53,61.93|Z|1453; Stormwind City|N|From Caretaker Folsom.|PRE|70|
-T The Legend of Stalvan|QID|72|M|29.44,61.52|Z|1453; Stormwind City|N|Right-click the Sealed Crate just next to Caretaker Folsom.|
-A The Legend of Stalvan|QID|74|M|29.44,61.52|Z|1453; Stormwind City|N|From the Sealed Crate.|PRE|72|
-A The Missing Diplomat|QID|1274|M|41.2,30.6|Z|1453; Stormwind City|N|From Thomas.|
-T Seeking Wisdom|QID|269|M|39.11,27.85|Z|1453; Stormwind City|N|From Bishop Farthing.|
-A The Doomed Fleet|QID|270|M|39.11,27.85|Z|1453; Stormwind City|N|From Bishop Farthing.|PRE|269|
-T The Missing Diplomat|QID|1274|M|78.29,25.52|Z|1453; Stormwind City|N|To Bishop DeLavey.|
-A The Missing Diplomat|QID|1241|M|78.29,25.52|Z|1453; Stormwind City|N|From Bishop DeLavey.|PRE|1274|
-T An Old History Book|QID|337|ACTIVE|337|M|74.19,7.46|Z|1453; Stormwind City|N|To Milton Sheaf.|
-A Southshore|QID|538|M|74.19,7.46|Z|1453; Stormwind City|N|From Milton Sheaf.|PRE|337|
-T The Missing Diplomat|QID|1241|M|73.17,78.41|Z|1453; Stormwind City|N|To Jorgen. Fishing out in the Valley of Heroes.|
-A The Missing Diplomat|QID|1242|M|73.17,78.41|Z|1453; Stormwind City|N|From Jorgen. Fishing out in the Valley of Heroes.|PRE|1241|
-T The Missing Diplomat|QID|1242|M|59.90,64.19|Z|1453; Stormwind City|N|To Elling Trias upstairs in Cheese Shop.|
-A The Missing Diplomat|QID|1243|M|59.90,64.19|Z|1453; Stormwind City|N|From Elling Trias upstairs in Cheese Shop.|PRE|1242|
+T The Legend of Stalvan|QID|70|M|42.53,72.36|Z|1453; Stormwind City|N|To Caretaker Folsom.|
+A The Legend of Stalvan|QID|72|M|42.53,72.36|Z|1453; Stormwind City|N|From Caretaker Folsom.|PRE|70|
+T The Legend of Stalvan|QID|72|M|42.46,72.04|Z|1453; Stormwind City|N|Right-click the Sealed Crate just next to Caretaker Folsom.|
+A The Legend of Stalvan|QID|74|M|42.46,72.04|Z|1453; Stormwind City|N|From the Sealed Crate.|PRE|72|
+A The Missing Diplomat|QID|1274|M|51.56,48.11|Z|1453; Stormwind City|N|From Thomas.|
+T Seeking Wisdom|QID|269|M|49.94,45.98|Z|1453; Stormwind City|N|From Bishop Farthing.|
+A The Doomed Fleet|QID|270|M|49.94,45.98|Z|1453; Stormwind City|N|From Bishop Farthing.|PRE|269|
+T The Missing Diplomat|QID|1274|M|80.25,44.18|Z|1453; Stormwind City|N|To Bishop DeLavey.|
+A The Missing Diplomat|QID|1241|M|80.25,44.18|Z|1453; Stormwind City|N|From Bishop DeLavey.|PRE|1274|
+T An Old History Book|QID|337|ACTIVE|337|M|77.08,30.21|Z|1453; Stormwind City|N|To Milton Sheaf.|
+A Southshore|QID|538|M|77.08,30.21|Z|1453; Stormwind City|N|From Milton Sheaf.|PRE|337|
+T The Missing Diplomat|QID|1241|M|76.29,85.11|Z|1453; Stormwind City|N|To Jorgen. Fishing out in the Valley of Heroes.|
+A The Missing Diplomat|QID|1242|M|76.29,85.11|Z|1453; Stormwind City|N|From Jorgen. Fishing out in the Valley of Heroes.|PRE|1241|
+T The Missing Diplomat|QID|1242|M|66.02,74.11|Z|1453; Stormwind City|N|To Elling Trias upstairs in Cheese Shop.|
+A The Missing Diplomat|QID|1243|M|66.02,74.11|Z|1453; Stormwind City|N|From Elling Trias upstairs in Cheese Shop.|PRE|1242|
 
 F Darkshire|QID|1243|M|71,72.6|Z|1453; Stormwind City|N|Fly back to Darkshire, Duskwood.|
 T The Missing Diplomat|QID|1243|M|74.4,40.8|N|To Watcher Backus. He patrols the north road leading out of town.|Z|1431; Duskwood|
@@ -255,8 +293,10 @@ K Ghoul Fang|QID|101|M|24.00,36.00|QO|1|US|N|Kill ghoul mobs until you get 10 Gh
 C Ghoulish Effigy|QID|133|M|23.59,35.05|US|N|Kill ghouls that spawn around and loot their ribs.|Z|1431; Duskwood|
 T Ghoulish Effigy|QID|133|M|28.11,31.47|N|To Abercrombie.|Z|1431; Duskwood|
 A Ogre Thieves|QID|134|M|28.11,31.47|N|From Abercrombie.|PRE|133|Z|1431; Duskwood|
+C Merrick's Bow|QID|96138|M|33.85,69.15|Z|1431; Duskwood|N|Kill the ogres required for this quest.|S|
 C Ogre Thieves|QID|134|M|33.42,76.36|N|Find the crate to the right of the cave.|NC|Z|1431; Duskwood|
-C Look To The Stars|QID|181|M|34.1,77.3|N|Enter the ogre cave and find Zzarc' Vul, he can spawn at various locations inside the cave. Kill him and loot the Ogre's Monocle.|T|Zzarc' Vul|Z|1431; Duskwood|
+C Look to the Stars|QID|181|M|34.1,77.3|N|Enter the ogre cave and find Zzarc' Vul, he can spawn at various locations inside the cave. Kill him and loot the Ogre's Monocle.|T|Zzarc' Vul|Z|1431; Duskwood|
+C Merrick's Bow|QID|96138|M|33.85,69.15|Z|1431; Duskwood|N|Kill the ogres required for this quest.|US|
 C The Missing Diplomat|QID|1244|M|23.93,72.07|N|In the house, in a chest on the floor.|NC|Z|1431; Duskwood|
 T Ogre Thieves|QID|134|M|28.11,31.47|N|To Abercrombie.|Z|1431; Duskwood|
 A Note to the Mayor|QID|160|M|28.11,31.47|N|To Abercrombie.|PRE|134|Z|1431; Duskwood|
@@ -270,6 +310,8 @@ T The Night Watch|QID|58|M|73.56,46.85|N|To Commander Althea Ebonlocke.|Z|1431; 
 A The Legend of Stalvan|QID|80|M|73.56,46.85|N|From Commander Althea Ebonlocke.|PRE|79|Z|1431; Duskwood|
 T The Legend of Stalvan|QID|80|M|72.5,46.8|N|To Clerk Daltry.|Z|1431; Duskwood|
 A The Legend of Stalvan|QID|97|M|72.5,46.8|N|From Clerk Daltry.|PRE|80|Z|1431; Duskwood|
+T Merrick's Bow|QID|96138|M|72.58,47.52|Z|1431; Duskwood|N|To Sirra Von'Indi.|
+
 T Note to the Mayor|QID|160|M|71.93,46.43|N|To Lord Ello Ebonlocke.|Z|1431; Duskwood|
 A Translate Abercrombie's Note|QID|251|M|71.93,46.43|N|From Lord Ello Ebonlocke.|PRE|160|Z|1431; Duskwood|
 T Translate Abercrombie's Note|QID|251|M|72.65,47.64|N|To Sirra Von'lndi.|Z|1431; Duskwood|
@@ -277,18 +319,18 @@ A Wait for Sirra to Finish|QID|401|M|72.65,47.64|N|From Sirra Von'lndi.|PRE|251|
 T Wait for Sirra to Finish|QID|401|M|72.65,47.64|N|To Sirra Von'lndi.|Z|1431; Duskwood|
 A Translation to Ello|QID|252|M|72.65,47.64|N|From Sirra Von'lndi.|PRE|401|Z|1431; Duskwood|
 T Translation to Ello|QID|252|M|71.93,46.43|N|To Lord Ello Ebonlocke. Don't get Follow up for now.|Z|1431; Duskwood|
-N Trash the Letter|ACTIVE|181|S|N|Destroy Translated Letter from The Embalmer, it is useless and wastes precious bag space.|PRE|252|Z|1431; Duskwood|
+* Trash the Letter|ACTIVE|181|S|N|Destroy Translated Letter from The Embalmer, it is useless and wastes precious bag space.|PRE|252|Z|1431; Duskwood|U|3248|
 T The Legend of Stalvan|QID|97|M|73.56,46.85|N|To Commander Althea Ebonlocke. Don't get follow up for now.|Z|1431; Duskwood|
 T The Totem of Infliction|QID|101|M|75.8,45.3|N|To Madame Eva.|Z|1431; Duskwood|
 T The Missing Diplomat|QID|1244|M|74.4,40.8|N|To Watcher Backus. He patrols the north road leading out of town.|Z|1431; Duskwood|
 A The Missing Diplomat|QID|1245|M|74.4,40.8|N|To Watcher Backus. He patrols the north road leading out of town.|PRE|1244|Z|1431; Duskwood|
-T Look To The Stars|QID|181|M|79.79,48.06|N|To Viktori Prism'Antras.|Z|1431; Duskwood|
+T Look to the Stars|QID|181|M|79.79,48.06|N|To Viktori Prism'Antras.|Z|1431; Duskwood|
 
 F Ironforge|QID|1653|M|77.50,44.30|N|Fly to Ironforge.|C|Paladin|Z|1431; Duskwood|
-A The Brassbolts Brothers|QID|1179|M|72.60,93.80|Z|1455; Ironforge|N|From Pilot Longbeard at the back of the Military Ward.|C|Paladin|
+A The Brassbolts Brothers|QID|1179|ACTIVE|1653|M|72.60,93.80|Z|1455; Ironforge|N|From Pilot Longbeard at the back of the Military Ward.|C|Paladin|
 t The Test of Righteousness|QID|1653|M|52.6,36.8|Z|1426; Dun Morogh|N|To Jordan Stilwell right outside of the gates of Ironforge.|C|Paladin|
 A The Test of Righteousness|QID|1654|M|52.6,36.8|Z|1426; Dun Morogh|N|From Jordan Stilwell. We won't follow the rest of this quest as it takes you all over the world to complete, but you now have the quest in your logs to complete as you see fit.|C|Paladin|PRE|1653|
-F Menethil Harbor|QID|270|M|55.3,47.6|N|Fly to Menethil Harbor.|Z|1455; Ironforge|C|Paladin|
+F Menethil Harbor|ACTIVE|270|M|55.3,47.6|N|Fly to Menethil Harbor.|Z|1455; Ironforge|C|Paladin|
 
 ; Wetlands 28-29
 F Menethil Harbor|QID|270|M|77.50,44.30|N|Fly to Menethil Harbor.|C|-Paladin|Z|1431; Duskwood|
@@ -302,6 +344,29 @@ N Level 29|QID|472|N|You should be level 29 or close. If you are behind, don't w
 C The Cursed Crew|QID|289|M|14.07,30.53|S|N|Enter the boat through the hole in the side.|Z|1437; Wetlands|
 K First Mate Snellig|ACTIVE|289|M|14,29.8|QO|3|N|Kill First Mate Snellig and loot Snellig's Snuffbox.|Z|1437; Wetlands|T|First Mate Snellig|
 C The Cursed Crew|QID|289|M|14.07,30.53|US|N|Finish killing the cursed NPCs.|Z|1437; Wetlands|
+C Razormaw Needling|QID|98245|M|36.89,19.20|Z|1437; Wetlands|N|Kill Highland Razormaws and loot their teefers.|S|
+C Trying Times|QID|98246|M|36.89,19.20|Z|1437; Wetlands|N|Collect the eggs off the ground.|NC|
+C Razormaw Needling|QID|98245|M|36.89,19.20|Z|1437; Wetlands|N|Kill Highland Razormaws and loot their teefers.|US|
+C From the Ashes|QID|98221|QO|1|M|45.53,42.58|Z|1437; Wetlands|N|Menethil Harbor Plans.|NC|
+C From the Ashes|QID|98221|QO|3|M|45.46,45.69|Z|1437; Wetlands|N|Southshore Plans.|NC|
+C From the Ashes|QID|98221|QO|2|M|45.46,45.69|Z|1437; Wetlands|N|Thelsamar Plans.|NC|
+C From the Ashes|QID|98221|QO|4|M|38.50,46.07|Z|1437; Wetlands|N|Ironforge Plans.|NC|
+T Razormaw Needling|QID|98245|M|49.34,42.09|Z|1437; Wetlands|N|To Howin Kindfeather.|
+T Trying Times|QID|98246|M|49.34,42.09|Z|1437; Wetlands|N|To Howin Kindfeather.|
+
+A Death to the Dragonmaw|QID|98291|M|49.34,42.09|Z|1437; Wetlands|N|From Howin Kindfeather.|
+A Carnage|QID|98283|M|56.28,40.33|Z|1437; Wetlands|N|From Rethiel the Greenwarden.|
+
+C Crocs of the Sky|QID|98072|M|63.2,42.4|N|Kill the red whelplings.|Z|1437; Wetlands|S|
+C Death to the Dragonmaw|QID|98291|M|68.5,46.0|Z|1437; Wetlands|N|Murder all the Dragonmaw you need.|S|
+l Malignant Rotclaw Flesh|ACTIVE|98283|QO|1|L|280331|M|60.4,35.5|Z|1437; Wetlands|N|Kill Maddened Rotclaw until they drop the Malignant Rotclaw Flesh.|
+K Carnage|ACTIVE|98283|QO|2|M|69.6,29.0|Z|1437; Wetlands|N|Use the meat to summon Carnanage, then kill him and take his head.|T|Carnage|U|280331|
+C Death to the Dragonmaw|QID|98291|M|68.5,46.0|Z|1437; Wetlands|N|Murder all the Dragonmaw you need.|US|
+C Crocs of the Sky|QID|98072|M|63.2,42.4|N|Kill the red whelplings.|Z|1437; Wetlands|US|
+
+T Carnage|QID|98283|M|56.28,40.33|Z|1437; Wetlands|N|To Rethiel the Greenwarden.|
+T Death to the Dragonmaw|QID|98291|M|49.34,42.09|Z|1437; Wetlands|N|From Howin Kindfeather.|
+
 T Fall of Dun Modr|QID|472|M|49.81,18.26|N|To Longbraid the Grim. Don't get follow up.|Z|1437; Wetlands|
 R Arathi Highlands|QID|321|M|51.12,7.95|N|Run To Arathi, we need to get the flightpoint.|Z|1437; Wetlands|
 f Arathi Highlands|QID|321|M|45.74,46.1|Z|1417; Arathi Highlands|N|Follow the road to grab the flightpoint. Do NOT hearth back, we will need it again soon.|
@@ -319,21 +384,21 @@ A Cleansing the Eye|QID|293|M|10.6,60.6|N|From Glorin Steelbrow.|PRE|292|Z|1437;
 T The Lost Ingots|QID|324|M|10.6,60.6|N|To Glorin Steelbrow.|Z|1437; Wetlands|
 A Blessed Arm|QID|322|M|10.6,60.6|N|From Glorin Steelbrow.|PRE|324|Z|1437; Wetlands|
 
-F Stormwind|QID|322|N|Fly to Stormwind|M|9.50,59.70|Z|1437; Wetlands|
-t The Missing Diplomat|QID|1245|M|59.90,64.19|Z|1453; Stormwind City|N|To Elling Trias upstairs in Cheese Shop.|
-A The Missing Diplomat|QID|1246|M|59.90,64.19|Z|1453; Stormwind City|N|From Elling Trias upstairs in Cheese Shop.|PRE|1245|
-T The Missing Diplomat|QID|1246|M|70.56,44.89|Z|1453; Stormwind City|N|To Dashel Stonefist.|
-A The Missing Diplomat|QID|1447|M|70.56,44.89|Z|1453; Stormwind City|N|From Dashel Stonefist. Be ready for a fight. Just focus on him, he will give up at about 1/3 health and call off his goons.|PRE|1246|
-C The Missing Diplomat|QID|1447|M|70.56,44.89|Z|1453; Stormwind City|N|Defeat Dashel Stonefist. Just focus on him, he will give up at about 1/3 health and call off his goons.|
-T The Missing Diplomat|QID|1447|M|70.56,44.89|Z|1453; Stormwind City|N|To Dashel Stonefist.|
-A The Missing Diplomat|QID|1247|M|70.56,44.89|Z|1453; Stormwind City|N|To Dashel Stonefist.|PRE|1447|
-T The Missing Diplomat|QID|1247|M|59.90,64.19|Z|1453; Stormwind City|N|To Elling Trias upstairs in Cheese Shop.|
-A The Missing Diplomat|QID|1248|M|59.90,64.19|Z|1453; Stormwind City|N|From Elling Trias upstairs in Cheese Shop.|PRE|1247|
-T Cleansing the Eye|QID|293|M|39.6,27.23|Z|1453; Stormwind City|N|To Archbishop Benedictus.|
-T Blessed Arm|QID|322|M|51.75,12.12|Z|1453; Stormwind City|N|To Grimand Elmore.|
-A Armed and Ready|QID|325|M|51.75,12.12|Z|1453; Stormwind City|N|From Grimand Elmore.|PRE|322|
-t An Old History Book|QID|337|ACTIVE|337|M|74.19,7.46|Z|1453; Stormwind City|N|To Milton Sheaf.|
-A Southshore|QID|538|M|74.19,7.46|Z|1453; Stormwind City|N|From Milton Sheaf.|PRE|337|
+F Stormwind|QID|322|M|9.50,59.70|Z|1437; Wetlands|N|Fly to Stormwind|TZ|Stormwind City|
+t The Missing Diplomat|QID|1245|M|66.02,74.11|Z|1453; Stormwind City|N|To Elling Trias upstairs in Cheese Shop.|
+A The Missing Diplomat|QID|1246|M|66.02,74.11|Z|1453; Stormwind City|N|From Elling Trias upstairs in Cheese Shop.|PRE|1245|
+T The Missing Diplomat|QID|1246|M|74.27,59.17|Z|1453; Stormwind City|N|To Dashel Stonefist.|
+A The Missing Diplomat|QID|1447|M|74.27,59.17|Z|1453; Stormwind City|N|From Dashel Stonefist. Be ready for a fight. Just focus on him, he will give up at about 1/3 health and call off his goons.|PRE|1246|
+C The Missing Diplomat|QID|1447|M|74.27,59.17|Z|1453; Stormwind City|N|Defeat Dashel Stonefist. Just focus on him, he will give up at about 1/3 health and call off his goons.|
+T The Missing Diplomat|QID|1447|M|74.27,59.17|Z|1453; Stormwind City|N|To Dashel Stonefist.|
+A The Missing Diplomat|QID|1247|M|74.27,59.17|Z|1453; Stormwind City|N|To Dashel Stonefist.|PRE|1447|
+T The Missing Diplomat|QID|1247|M|66.02,74.11|Z|1453; Stormwind City|N|To Elling Trias upstairs in Cheese Shop.|
+A The Missing Diplomat|QID|1248|M|66.02,74.11|Z|1453; Stormwind City|N|From Elling Trias upstairs in Cheese Shop.|PRE|1247|
+T Cleansing the Eye|QID|293|M|50.32,45.50|Z|1453; Stormwind City|N|To Archbishop Benedictus.|
+T Blessed Arm|QID|322|M|59.72,33.81|Z|1453; Stormwind City|N|To Grimand Elmore.|
+A Armed and Ready|QID|325|M|59.72,33.81|Z|1453; Stormwind City|N|From Grimand Elmore.|PRE|322|
+t An Old History Book|QID|337|ACTIVE|337|M|77.08,30.21|Z|1453; Stormwind City|N|To Milton Sheaf.|
+A Southshore|QID|538|M|77.08,30.21|Z|1453; Stormwind City|N|From Milton Sheaf.|PRE|337|
 N Level 30|QID|1248|N|You are not supposed to be level 30 already, you're ahead of the curve, go train new skills now. Close this step when you're done.|LVL|30|
 N Buy/Repair/Sell/Train|QID|1248|N|Be sure to sell, auction, repair and do any major city stuff you need to do before moving on. Close this step when you're done.|
 H Deepwater Tavern|QID|1248|N|Hearth back to Menethil Harbor.|
@@ -401,7 +466,6 @@ T Raene's Cleansing|QID|1045|M|50.8,75|N|To Krolg. Be sure to use your rod so yo
 A Raene's Cleansing|QID|1046|M|50.8,75|N|From Krolg. Be sure to use your rod so you can speak with him.|U|5462|PRE|1045|RANK|3|Z|1440; Ashenvale|
 
 H Astranaar|QID|1032|ACTIVE|1046|M|36.97,49.26|N|Hearth or Run back to Astranaar.|Z|1440; Ashenvale|
-* Rod of Transformation|ACTIVE|1046|U|5462|M|36.6,49.6|S|N|Once you turn in the next step the Rod of Transformation will be removed from your inventory. If you haven't already be sure to discard it and request a new one from Raene before turning the quest in to be able to use the Item Restoration service.|Z|1440; Ashenvale|
 T Raene's Cleansing|QID|1046|M|36.6,49.6|N|To Raene Wolfrunner.|Z|1440; Ashenvale|
 F Talrendis Point|ACTIVE|1032|M|34.40,48.00|N|Fly to Talrendis Point|Z|1440; Ashenvale|
 C Satyr Slaying!|QID|1032|M|80,50|Z|1440; Ashenvale|N|Kill Satyr in Satynaar|
@@ -423,8 +487,8 @@ R Auberdine|QID|1037|AVAILABLE|981|M|36.34,45.58|Z|1439; Darkshore|N|Run back to
 F Stonetalon Peak|QID|1059|M|34.41,47.99|Z|1440; Ashenvale|N|Fly back to Stonetalon Peak.|PRE|1057|
 A Reclaiming the Charred Vale|QID|1059|M|37.11,8.10|Z|1442; Stonetalon Mountains|N|From Keeper Albagorm.|PRE|1057|
 
-F Rut'theran Village|QID|1037|M|34.41,47.99|N|Time to head to Darnassus.|R|NightElf|Z|1442; Stonetalon Mountains|
-F Auberdine|QID|1037|M|34.41,47.99|N|Time to head to Darnassus. If you already have the flightpath to Rut'theran Village you can fly directly there and skip the next boat step.|R|-NightElf|Z|1442; Stonetalon Mountains|
+F Rut'theran Village|QID|1037|M|36.44,7.18|N|Time to head to Darnassus.|R|NightElf|Z|1442; Stonetalon Mountains|
+F Auberdine|QID|1037|M|36.44,7.18|N|Time to head to Darnassus. If you already have the flightpath to Rut'theran Village you can fly directly there and skip the next boat step.|R|-NightElf|Z|1442; Stonetalon Mountains|
 b Rut'theran Village|QID|1038|M|33.19,40.1|Z|1439; Darkshore|N|Take the boat to Rut'theran Village.|R|-NightElf|
 R Darnassus|QID|1038|M|55.88,89.55|Z|1438; Teldrassil|N|Take the teleporter to Darnassus.|
 T Velinde Starsong|QID|1037|M|61.77,39.18|Z|1457; Darnassus|N|To Thyn'tel Bladeweaver.|
@@ -467,8 +531,8 @@ A Worgen in the Woods|QID|223|Z|1431; Duskwood|M|75.29,48.05|N|From Calor.|PRE|2
 T The Scythe of Elune|QID|1043|M|75.32,49.03|Z|1431; Duskwood|N|To Jonathan Carevin.|
 A Answered Questions|QID|1044|M|75.32,49.03|Z|1431; Duskwood|N|From Jonathan Carevin.|PRE|1043|
 T Worgen in the Woods|QID|223|M|75.32,49.03|Z|1431; Duskwood|N|To Jonathan Carevin.|
-F Trade District|QID|1044|M|77.50,44.30|N|Fly to Stormwind City.|C|Paladin,Warlock,Mage|
-N Train Here|QID|1044|M|55.6,60.42|Z|1453; Stormwind City|N|Darnassus doesn't have Paladin, Warlock or Mage trainers, so train while here.|C|Paladin,Warlock,Mage|
+F Trade District|QID|1044|M|77.50,44.30|Z|1431; Duskwood|N|Fly to Stormwind City.|C|Paladin,Warlock,Mage|
+N Train Here|QID|1044|M|62.70,71.19|Z|1453; Stormwind City|N|Darnassus doesn't have Paladin, Warlock or Mage trainers, so train while here.|C|Paladin,Warlock,Mage|
 H Darnassus|QID|1044|N|Hearth or fly/boat or otherwise make your way back to Darnassus.|
 T Answered Questions|QID|1044|M|61.77,39.18|Z|1457; Darnassus|N|To Thyn'tel Bladeweaver.|
 N Gnomeregan|QID|2929|N|If you wish to run Gnomeregan now is a good time to do so. Be sure to collect all the quests as they give a lot of experience|

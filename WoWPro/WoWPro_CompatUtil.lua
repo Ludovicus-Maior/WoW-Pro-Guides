@@ -6,114 +6,17 @@
     API that Retail uses or will use.
 ]]
 
-
---[[ C_GossipInfo ]]--
-function WoWPro.GossipInfo_GetActiveQuests()
-    if _G.GetGossipActiveQuests then
-        local result = {}
-        local npcQuests =  {_G.GetGossipActiveQuests()}
-        local numQuestData = #npcQuests
-
-        local npcCount = _G.GetNumGossipActiveQuests()
-        if npcCount == 0 then
-            return result
-        end
-        local numInfos = numQuestData / npcCount
-
-        -- classic has 6, BfA has 7
-        WoWPro:dbp("WoWPro.GossipInfo_GetActiveQuests(): numQuestData=%d, npcCount=%d, numInfos=%d", numQuestData, npcCount, numInfos)
-        for i = 1, numQuestData, numInfos do
-            -- titleText, level, isTrivial, isComplete, isLegendary, isIgnored
-            tinsert(result, {
-                title = npcQuests[i],
-                questLevel = npcQuests[i + 1],
-                isTrivial = npcQuests[i + 2],
-                --frequency = nil,
-                --repeatable = nil,
-                isComplete = npcQuests[i + 3],
-                isLegendary = npcQuests[i + 4],
-                isIgnored = npcQuests[i + 5],
-                --questID = nil,
-            })
-        end
-
-        return result
-    else
-        return _G.C_GossipInfo.GetActiveQuests()
-    end
-end
-
-function WoWPro.GossipInfo_GetAvailableQuests()
-    if _G.GetGossipAvailableQuests then
-        local result = {}
-        local npcQuests =  {_G.GetGossipAvailableQuests()}
-        local numQuestData = #npcQuests
-
-        local npcCount = _G.GetNumGossipAvailableQuests()
-        if npcCount == 0 then
-            return result
-        end
-        local numInfos = numQuestData / npcCount
-
-        -- classic has 7, BfA has 8
-        WoWPro:dbp("WoWPro.GossipInfo_GetAvailableQuests(): numQuestData=%d, npcCount=%d, numInfos=%d", numQuestData, npcCount, numInfos)
-        for i = 1, numQuestData, numInfos do
-            -- titleText, level, isTrivial, frequency, isRepeatable, isLegendary, isIgnored
-            tinsert(result, {
-                title = npcQuests[i],
-                questLevel = npcQuests[i + 1],
-                isTrivial = npcQuests[i + 2],
-                frequency = npcQuests[i + 3],
-                repeatable = npcQuests[i + 4],
-                --isComplete = nil,
-                isLegendary = npcQuests[i + 5],
-                isIgnored = npcQuests[i + 6],
-                --questID = nil,
-            })
-        end
-
-        return result
-    else
-        return _G.C_GossipInfo.GetAvailableQuests()
-    end
-end
-
-function WoWPro.GossipInfo_GetNumActiveQuests()
-    local GNAQ = _G.GetNumGossipActiveQuests or _G.C_GossipInfo.GetNumActiveQuests
-    return GNAQ()
-end
-
-function WoWPro.GossipInfo_GetNumAvailableQuests()
-    local GNAQ =_G.GetNumGossipAvailableQuests or _G.C_GossipInfo.GetNumAvailableQuests
-    return GNAQ()
-end
-
-function WoWPro.GossipInfo_GetText()
-    local GT = _G.GetGossipText or _G.C_GossipInfo.GetText
-    return GT()
-end
-
 function WoWPro.GossipInfo_SelectActiveQuest(index)
-    if _G.SelectGossipActiveQuest then
-        WoWPro:dbp("GossipInfo_SelectActiveQuest(~RETAIL): pick %d", index)
-        return _G.SelectGossipActiveQuest(index)
-    else
-        local aQuests = _G.C_GossipInfo.GetActiveQuests()
-        local qid = aQuests[index].questID
-        WoWPro:dbp("GossipInfo_SelectActiveQuest(RETAIL): pick %d/%d", index, qid)
-        return _G.C_GossipInfo.SelectActiveQuest(qid)
-    end
-end
+    local aQuests = _G.C_GossipInfo.GetActiveQuests()
+    local qid = aQuests[index].questID
+    WoWPro:dbp("GossipInfo_SelectActiveQuest(RETAIL): pick %d/%d", index, qid)
+    return _G.C_GossipInfo.SelectActiveQuest(qid)
+ end
 function WoWPro.GossipInfo_SelectAvailableQuest(index)
-    if _G.SelectGossipAvailableQuest then
-        WoWPro:dbp("GossipInfo_SelectAvailableQuest(~RETAIL): pick %d", index)
-        return _G.SelectGossipAvailableQuest(index)
-    else
-        local aQuests = _G.C_GossipInfo.GetAvailableQuests()
-        local qid = aQuests[index].questID
-        WoWPro:dbp("GossipInfo_SelectAvailableQuest(RETAIL): pick %d/%d", index, qid)
-        return _G.C_GossipInfo.SelectAvailableQuest(qid)
-    end
+    local aQuests = _G.C_GossipInfo.GetAvailableQuests()
+    local qid = aQuests[index].questID
+    WoWPro:dbp("GossipInfo_SelectAvailableQuest(RETAIL): pick %d/%d", index, qid)
+    return _G.C_GossipInfo.SelectAvailableQuest(qid)
 end
 
 
@@ -190,10 +93,6 @@ function WoWPro.QuestLog_IsComplete(questID)
     end
 end
 
-function WoWPro.QuestLog_IsQuestFlaggedCompleted(questID)
-    return _G.C_QuestLog.IsQuestFlaggedCompleted(questID)
-end
-
 function WoWPro.QuestLog_IsQuestFlaggedCompletedOnAccount(questID)
     if not _G.C_QuestLog then
         return false
@@ -207,25 +106,12 @@ function WoWPro.QuestLog_IsQuestFlaggedCompletedOnAccount(questID)
     return false
 end
 
-
-
 --[[ C_SuperTrack ]]--
 function WoWPro.SuperTrack_SetSuperTrackedQuestID(questID)
     if not _G.SetSuperTrackedQuestID then
         return _G.C_SuperTrack.SetSuperTrackedQuestID(questID)
     else
         return _G.SetSuperTrackedQuestID(questID)
-    end
-end
-
-function WoWPro.SetResizeBounds(frame, minWidth, minHeight, maxWidth, maxHeight)
-    if frame.SetResizeBounds then
-       frame:SetResizeBounds(minWidth, minHeight, maxWidth, maxHeight)
-    else
-        frame:SetMinResize(minWidth, minHeight)
-        if maxWidth then
-            frame:SetMaxResize(maxWidth, maxHeight)
-        end
     end
 end
 
@@ -287,79 +173,12 @@ function WoWPro.C_Spell_GetSpellInfo(spellID)
     end
 end
 
---[[C_ScenarioInfo.GetCriteriaInfo]]
-function WoWPro.C_ScenarioInfo_GetCriteriaInfo(criteriaIndex)
-    if not _G.C_Scenario or not _G.C_Scenario.GetCriteriaInfo then
-        return _G.C_ScenarioInfo.GetCriteriaInfo(criteriaIndex)
-    else
-        local criteriaString, criteriaType, completed, quantity, totalQuantity, flags, assetID, _, criteriaID, duration, elapsed, criteriaFailed, isWeightedProgress = _G.C_Scenario.GetCriteriaInfo(criteriaIndex);
-
-        return{
-           criteriaID = criteriaID,
-           description = criteriaString,
-           elapsed = elapsed,
-           duration = duration,
-           isWeightedProgress = isWeightedProgress,
-           completed = completed,
-           quantity = quantity,
-           -- isFormatted
-           failed = criteriaFailed,
-           assetID = assetID,
-           flags = flags,
-           criteriaType = criteriaType,
-           totalQuantity = totalQuantity
-        }
-    end
-end
-
 --[[C_Spell.GetSpellLink]]
 function WoWPro.C_Spell_GetSpellLink(spellID)
     if not _G.GetSpellLink then
         return _G.C_Spell.GetSpellLink(spellID)
     else
         return _G.GetSpellLink(spellID)
-    end
-end
-
---[[C_Item.GetItemInfo]]
-function WoWPro.C_Item_GetItemInfo(itemID)
-    if not _G.GetItemInfo then
-        return _G.C_Item.GetItemInfo(itemID)
-    else
-        return _G.GetItemInfo(itemID)
-    end
-end
-
---[[C_Item.GetItemCount]]
-function WoWPro.C_Item_GetItemCount(itemID, includeBank)
-    if not _G.GetItemCount then
-        return _G.C_Item.GetItemCount(itemID, includeBank)
-    else
-        return _G.GetItemCount(itemID, includeBank)
-    end
-end
-
-function WoWPro.C_Item_GetItemIconByID(itemID)
-    if not _G.GetItemIcon then
-        return _G.C_Item.GetItemIconByID(itemID)
-    else
-        return _G.GetItemIcon(itemID)
-    end
-end
-
-function WoWPro.C_CurrencyInfo_GetCoinTextureString(itemID)
-    if not _G.GetCoinTextureString then
-        return _G.C_CurrencyInfo.GetCoinTextureString(itemID)
-    else
-        return _G.GetCoinTextureString(itemID)
-    end
-end
-
-function WoWPro.C_Item_IsEquippedItem(itemID)
-    if not  _G.IsEquippedItem then
-        return 	_G.C_Item.IsEquippedItem(itemID)
-    else
-        return _G.IsEquippedItem(itemID)
     end
 end
 
@@ -460,31 +279,15 @@ function WoWPro.EasyMenu(menuList, menuFrame, anchor, x, y, displayMode, autoHid
     end
 end
 
-function WoWPro.IsValidAchievement(achnum)
-    if not _G.GetAchievementInfo then
-        return _G.C_AchievementInfo.IsValidAchievement(achnum)
-    else
-     local _, name = _G.GetAchievementInfo(achnum)
-        return name
-    end
-end
-
 function WoWPro.UnitAura(Unit, BuffIndex, filter)
-    if _G.UnitAura then
-        -- name, icon, count, dispelType, duration, expirationTime, source, isStealable,
-        -- nameplateShowPersonal, spellId, canApplyAura, isBossDebuff, castByPlayer, nameplateShowAll, timeMod
-        local ret = {_G.UnitAura(Unit, BuffIndex, filter)}
-        return unpack(ret)
+    local ret = _G.C_UnitAuras.GetAuraDataByIndex(Unit, BuffIndex, filter)
+    -- ret.applications might be wrong. See https://warcraft.wiki.gg/wiki/API_C_UnitAuras.GetAuraDataByIndex
+    if ret then
+        return ret.name, ret.icon, ret.applications, ret.dispelName, ret.duration, ret.expirationTime, ret.sourceUnit, ret.isStealable,
+                ret.nameplateShowPersonal, ret.spellId, ret.canApplyAura, ret.isBossAura, ret.isFromPlayerOrPlayerPet, ret.nameplateShowAll,
+                ret.timeMod
     else
-        local ret = _G.C_UnitAuras.GetAuraDataByIndex(Unit, BuffIndex, filter)
-        -- ret.applications might be wrong. See https://warcraft.wiki.gg/wiki/API_C_UnitAuras.GetAuraDataByIndex
-        if ret then
-            return ret.name, ret.icon, ret.applications, ret.dispelName, ret.duration, ret.expirationTime, ret.sourceUnit, ret.isStealable,
-                 ret.nameplateShowPersonal, ret.spellId, ret.canApplyAura, ret.isBossAura, ret.isFromPlayerOrPlayerPet, ret.nameplateShowAll,
-                 ret.timeMod
-        else
-            return nil
-        end
+        return nil
     end
 end
 

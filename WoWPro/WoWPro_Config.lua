@@ -52,7 +52,22 @@ LSM:Register(MediaType_BORDER, "Eli Border", [[Interface\AddOns\WoWPro\Textures\
 
 local function ResolveFontPath(value)
     local fonts = LSM:HashTable("font")
-    return (fonts and fonts[value]) or value
+    local fontPath = fonts and fonts[value] or value
+    if _G.C_UIFileAsset and not _G.C_UIFileAsset.IsKnownFile(fontPath) then
+        WoWPro:Error("Font path %s is not available. Please check your LibSharedMedia installation, or select another font", fontPath)
+        return nil
+    end
+    return fontPath
+end
+
+local function BackgroundTextureValues()
+    local values = {}
+    local list = LSM:List("background")
+    local hashtable = LSM:HashTable("background")
+    for _, handle in ipairs(list) do
+        values[hashtable[handle]] = handle
+    end
+    return values
 end
 
 local function RefreshTextLayout()
@@ -63,6 +78,7 @@ local function RefreshTextLayout()
 end
 
 function WoWPro:RefreshConfig()
+    WoWProDB.profile.independentBordersMigrated = true
     WoWPro.HasRestoredThisSession = false
     WoWPro:LoadGuide()
     WoWPro:Trace("CustomizeFrames:FROM_CONFIG")
@@ -82,6 +98,16 @@ local soundfiles = {
     ["Map Ping"] = 567416,
     ["Boat Docked"] = 566652,
 }
+
+local function BorderTextures()
+    local values = {}
+    local list = LSM:List("border")
+    local hashtable = LSM:HashTable("border")
+    for _, handle in ipairs(list) do
+        values[hashtable[handle]] = handle
+    end
+    return values
+end
 
 local function createDisplayConfig()
     return {
@@ -476,49 +502,10 @@ local function createDisplayConfig()
                 name = L["Appearance"],
                 inline = false,
                 args = {
-                    bars = {
-                        order = 1,
-                        type = "group",
-                        name = L["Title Bar & Button Bar"],
-                        inline = true,
-                        args = {
-                            buttonbar = {
-                                order = 1,
-                                type = "toggle",
-                                name = L["Enable Button Bar"],
-                                desc = L["Enables/disables the button bar attached to the guide window."],
-                                get = function(info) return WoWProDB.profile.buttonbar ~= false end,
-                                set = function(info,val) WoWPro:HideAndSeek(WoWPro.ButtonBar, "buttonbar", val); WoWPro.MainFrameLayout(); WoWPro.RowSizeSet() end,
-                                width = "relative",
-                                relWidth = 0.5,
-                            },
-                            titlebar = {
-                                order = 2,
-                                type = "toggle",
-                                name = L["Enable Title Bar"],
-                                desc = L["Enables/disables the title bar attached to the guide window.\n\n** This does nothing if the guide window is hidden."],
-                                get = function(info) return WoWProDB.profile.titlebar end,
-                                set = function(info,val) WoWPro:HideAndSeek(WoWPro.TitleBar, "titlebar", val); WoWPro.MainFrameLayout(); WoWPro.RowSizeSet() end,
-                                width = "relative",
-                                relWidth = 0.5,
-                            },
-                            titlecolor = {
-                                order = 3,
-                                type = "color",
-                                name = L["Title Bar Color"],
-                                dialogControl = "WoWProColorPicker",
-                                desc = L["Background color for the title bar."],
-                                hasAlpha = true,
-                                get = function(info) return WoWProDB.profile.titlecolor[1], WoWProDB.profile.titlecolor[2], WoWProDB.profile.titlecolor[3] ,WoWProDB.profile.titlecolor[4] end,
-                                set = function(info,r,g,b,a) WoWProDB.profile.titlecolor = {r,g,b,a}; WoWPro:BackgroundSet() end,
-                                width = "full",
-                            },
-                        },
-                    },
                     guideBackground = {
                         order = 2,
                         type = "group",
-                        name = L["Guide Window Background"],
+                        name = L["Guide Window"],
                         inline = true,
                         args = {
                             bgtexture = {
@@ -526,13 +513,7 @@ local function createDisplayConfig()
                                 type = "select",
                                 name = L["Guide Window Background"],
                                 desc = L["Texture used for the guide window background."],
-                                values = function() local values = {}
-                                    local list = LSM:List("background")
-                                    local hashtable = LSM:HashTable("background")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    return values end,
+                                values = BackgroundTextureValues,
                                 get = function(info)
                                     return WoWProDB.profile.bgtexture end,
                                 set = function(info,val) WoWProDB.profile.bgtexture = val
@@ -554,30 +535,15 @@ local function createDisplayConfig()
                                 width = "relative",
                                 relWidth = 0.5,
                             },
-                        },
-                    },
-                    guideBorder = {
-                        order = 3,
-                        type = "group",
-                        name = L["Border"],
-                        inline = true,
-                        args = {
                             bordertexture = {
                                 order = 3,
                                 type = "select",
-                                name = L["Border Texture"],
-                                desc = L["Texture used for the guide window border."],
-                                values = function() local values = {}
-                                    local list = LSM:List("border")
-                                    local hashtable = LSM:HashTable("border")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    return values end,
+                                name = L["Outer Border Texture"],
+                                desc = L["Texture used for the outer border."],
+                                values = BorderTextures,
                                 get = function(info)
                                     return WoWProDB.profile.bordertexture end,
                                 set = function(info,val) WoWProDB.profile.bordertexture = val
-                                    WoWPro.border = true
                                     WoWPro.BackgroundSet() end,
                                 width = "relative",
                                 relWidth = 0.5,
@@ -585,11 +551,226 @@ local function createDisplayConfig()
                             border = {
                                 order = 4,
                                 type = "toggle",
-                                name = L["Enable Border"],
-                                desc = L["Enables/disables the border around the guide window."],
+                                name = L["Enable Outer Border"],
+                                desc = L["Enables/disables the border around the entire guide window."],
                                 get = function(info) return WoWProDB.profile.border end,
                                 set = function(info,val) WoWProDB.profile.border = val
                                     WoWPro.BackgroundSet() end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                        },
+                    },
+                    buttonBarBackground = {
+                        order = 2.5,
+                        type = "group",
+                        name = L["Button Bar"],
+                        inline = true,
+                        args = {
+                            buttonbar = {
+                                order = 0,
+                                type = "toggle",
+                                name = L["Enable Button Bar"],
+                                desc = L["Enables/disables the button bar attached to the guide window."],
+                                get = function(info) return WoWProDB.profile.buttonbar ~= false end,
+                                set = function(info,val) WoWPro:HideAndSeek(WoWPro.ButtonBar, "buttonbar", val); WoWPro.MainFrameLayout(); WoWPro.RowSizeSet() end,
+                                width = "full",
+                            },
+                            buttonbarbgtexture = {
+                                order = 1,
+                                type = "select",
+                                name = L["Button Bar Background"],
+                                desc = L["Texture used for the button bar background."],
+                                values = BackgroundTextureValues,
+                                get = function() return WoWProDB.profile.buttonbarbgtexture end,
+                                set = function(_, val)
+                                    WoWProDB.profile.buttonbarbgtexture = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            buttonbarbgcolor = {
+                                order = 2,
+                                type = "color",
+                                name = L["Button Bar Color"],
+                                dialogControl = "WoWProColorPicker",
+                                desc = L["Background color for the button bar."],
+                                hasAlpha = true,
+                                get = function()
+                                    local color = WoWProDB.profile.buttonbarbgcolor
+                                    return color[1], color[2], color[3], color[4]
+                                end,
+                                set = function(_, r, g, b, a)
+                                    WoWProDB.profile.buttonbarbgcolor = {r, g, b, a}
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            buttonbarbordertexture = {
+                                order = 3,
+                                type = "select",
+                                name = L["Button Bar Border Texture"],
+                                desc = L["Texture used for the button bar border."],
+                                values = BorderTextures,
+                                get = function() return WoWProDB.profile.buttonbarbordertexture end,
+                                set = function(_, val)
+                                    WoWProDB.profile.buttonbarbordertexture = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            buttonbarborder = {
+                                order = 4,
+                                type = "toggle",
+                                name = L["Enable Button Bar Border"],
+                                desc = L["Enables/disables the border around the button bar."],
+                                get = function() return WoWProDB.profile.buttonbarborder end,
+                                set = function(_, val)
+                                    WoWProDB.profile.buttonbarborder = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                        },
+                    },
+                    titleBarBackground = {
+                        order = 2.55,
+                        type = "group",
+                        name = L["Title Bar"],
+                        inline = true,
+                        args = {
+                            titlebar = {
+                                order = 0,
+                                type = "toggle",
+                                name = L["Enable Title Bar"],
+                                desc = L["Enables/disables the title bar attached to the guide window.\n\n** This does nothing if the guide window is hidden."],
+                                get = function(info) return WoWProDB.profile.titlebar end,
+                                set = function(info,val) WoWPro:HideAndSeek(WoWPro.TitleBar, "titlebar", val); WoWPro.MainFrameLayout(); WoWPro.RowSizeSet() end,
+                                width = "full",
+                            },
+                            titlebgtexture = {
+                                order = 1,
+                                type = "select",
+                                name = L["Title Bar Background"],
+                                desc = L["Texture used for the title bar background."],
+                                values = BackgroundTextureValues,
+                                get = function() return WoWProDB.profile.titlebgtexture end,
+                                set = function(_, val)
+                                    WoWProDB.profile.titlebgtexture = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            titlecolor = {
+                                order = 2,
+                                type = "color",
+                                name = L["Title Bar Color"],
+                                dialogControl = "WoWProColorPicker",
+                                desc = L["Background color for the title bar."],
+                                hasAlpha = true,
+                                get = function(info) return WoWProDB.profile.titlecolor[1], WoWProDB.profile.titlecolor[2], WoWProDB.profile.titlecolor[3] ,WoWProDB.profile.titlecolor[4] end,
+                                set = function(info,r,g,b,a) WoWProDB.profile.titlecolor = {r,g,b,a}; WoWPro:BackgroundSet() end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            titlebarbordertexture = {
+                                order = 3,
+                                type = "select",
+                                name = L["Title Bar Border Texture"],
+                                desc = L["Texture used for the title bar border."],
+                                values = BorderTextures,
+                                get = function() return WoWProDB.profile.titlebarbordertexture end,
+                                set = function(_, val)
+                                    WoWProDB.profile.titlebarbordertexture = val
+                                    WoWProDB.profile.titlebarborderedgesize = 16
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            titlebarborder = {
+                                order = 4,
+                                type = "toggle",
+                                name = L["Enable Title Bar Border"],
+                                desc = L["Enables/disables the border around the title bar."],
+                                get = function() return WoWProDB.profile.titlebarborder end,
+                                set = function(_, val)
+                                    WoWProDB.profile.titlebarborder = val
+                                    WoWProDB.profile.titlebarborderedgesize = 16
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                        },
+                    },
+                    guideFrameBackground = {
+                        order = 2.6,
+                        type = "group",
+                        name = L["Guide Frame"],
+                        inline = true,
+                        args = {
+                            guidebgtexture = {
+                                order = 1,
+                                type = "select",
+                                name = L["Guide Frame Background"],
+                                desc = L["Texture used for the guide frame background."],
+                                values = BackgroundTextureValues,
+                                get = function() return WoWProDB.profile.guidebgtexture end,
+                                set = function(_, val)
+                                    WoWProDB.profile.guidebgtexture = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            guidebgcolor = {
+                                order = 2,
+                                type = "color",
+                                name = L["Guide Frame Color"],
+                                dialogControl = "WoWProColorPicker",
+                                desc = L["Background color for the guide frame."],
+                                hasAlpha = true,
+                                get = function()
+                                    local color = WoWProDB.profile.guidebgcolor
+                                    return color[1], color[2], color[3], color[4]
+                                end,
+                                set = function(_, r, g, b, a)
+                                    WoWProDB.profile.guidebgcolor = {r, g, b, a}
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            guidebordertexture = {
+                                order = 3,
+                                type = "select",
+                                name = L["Guide Frame Border Texture"],
+                                desc = L["Texture used for the guide steps border."],
+                                values = BorderTextures,
+                                get = function() return WoWProDB.profile.guidebordertexture end,
+                                set = function(_, val)
+                                    WoWProDB.profile.guidebordertexture = val
+                                    WoWPro.BackgroundSet()
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            guideborder = {
+                                order = 4,
+                                type = "toggle",
+                                name = L["Enable Guide Frame Border"],
+                                desc = L["Enables/disables the border around the guide steps."],
+                                get = function() return WoWProDB.profile.guideborder end,
+                                set = function(_, val)
+                                    WoWProDB.profile.guideborder = val
+                                    WoWPro.BackgroundSet()
+                                end,
                                 width = "relative",
                                 relWidth = 0.5,
                             },
@@ -606,13 +787,7 @@ local function createDisplayConfig()
                                 type = "select",
                                 name = L["Sticky Background"],
                                 desc = L["Texture used for sticky step background."],
-                                values = function() local values = {}
-                                    local list = LSM:List("background")
-                                    local hashtable = LSM:HashTable("background")
-                                    for i,handle in ipairs(list) do
-                                        values[hashtable[handle]] = handle
-                                    end
-                                    return values end,
+                                values = BackgroundTextureValues,
                                 get = function(info)
                                     return WoWProDB.profile.stickytexture end,
                                 set = function(info,val) WoWProDB.profile.stickytexture = val
@@ -666,7 +841,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.stepfont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.stepfont = ResolveFontPath(val)
+                                    WoWProDB.profile.stepfont = ResolveFontPath(val) or WoWProDB.profile.stepfont
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -723,7 +898,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.notefont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.notefont = ResolveFontPath(val)
+                                    WoWProDB.profile.notefont = ResolveFontPath(val) or WoWProDB.profile.notefont
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -780,7 +955,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.trackfont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.trackfont = ResolveFontPath(val)
+                                    WoWProDB.profile.trackfont = ResolveFontPath(val) or WoWProDB.profile.trackfont
                                     WoWPro.RowFontSet()
                                     RefreshTextLayout() end,
                                 width = "relative",
@@ -837,7 +1012,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.titlefont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.titlefont = ResolveFontPath(val)
+                                    WoWProDB.profile.titlefont = ResolveFontPath(val) or WoWProDB.profile.titlefont
                                     WoWPro:TitleBarSet() end,
                                 width = "relative",
                                 relWidth = 0.4,
@@ -892,7 +1067,7 @@ local function createDisplayConfig()
                                     local hash = values[WoWProDB.profile.stickytitlefont]
                                     return hash end,
                                 set = function(info,val)
-                                    WoWProDB.profile.stickytitlefont = ResolveFontPath(val)
+                                    WoWProDB.profile.stickytitlefont = ResolveFontPath(val) or WoWProDB.profile.stickytitlefont
                                     WoWPro:StickyHeaderSet()
                                     WoWPro.RowFontSet()
                                     WoWPro.RowSizeSet() end,
@@ -1102,6 +1277,18 @@ local function createMainConfig()
                                 set = function(info,val) WoWProDB.profile.autoload = val end,
                                 relWidth = 0.5,
                             },
+                            questDifferenceReports = {
+                                order = 3,
+                                type = "toggle",
+                                name = L["Quest Difference Reports"],
+                                desc = L["Highlight possible quest differences and offer a copyable Discord report. Nothing is sent automatically. This setting applies to all characters."],
+                                width = "full",
+                                get = function() return WoWProDB.global.questDifferenceReports == true end,
+                                set = function(_, val)
+                                    WoWProDB.global.questDifferenceReports = val
+                                    _G.StaticPopup_Hide("WOWPRO_QUEST_REPORT_OPT_IN")
+                                end,
+                            },
                         },
                     },
                 },
@@ -1232,7 +1419,7 @@ local function createMainConfig()
                                     else
                                         WoWPro.DebugLevel = 1
                                     end
-                                    WoWProCharDB.DebugLevel = WoWPro.DebugLevel
+                                    WoWProCharDB.DebugLevel2 = WoWPro.DebugLevel
                                 end,
                                 width = "full",
                             },
@@ -1290,16 +1477,32 @@ local function createMainConfig()
                                 order = 1,
                                 type = "description",
                                 width = "full",
-                                name = L["Resetting WoW-Pro wipes saved state across all characters. Use the log tools first when troubleshooting."],
+                                name = L["Reset WoWPro core data for this character or all characters. Both options reload the UI."],
                             },
-                            resetGuide = {
+                            resetCharacter = {
                                 order = 2,
                                 type = "execute",
-                                name = L["Reset WoWPro Addons"],
-                                desc = L["If a WoWPro addon is behaving oddly, this wipes all saved state across all characters."],
+                                name = L["Reset this character"],
+                                desc = L["Clears this character's WoWPro guide progress and character settings and assigns a new default profile. Shared data and other characters are unchanged. Other addons and game quest progress are not reset."],
+                                confirm = true,
+                                confirmText = L["Reset this character's WoWPro data and assign a new default profile?"],
+                                func = function(info)
+                                    WoWPro:ResetCharacter()
+                                    _G.PlaySound(1026)
+                                end,
+                                width = "relative",
+                                relWidth = 0.5,
+                            },
+                            resetGuide = {
+                                order = 3,
+                                type = "execute",
+                                name = L["Reset all characters"],
+                                desc = L["Clears all WoWPro core profiles, shared data and guide progress. Other characters' character data is cleared when they next log in with WoWPro enabled. Other addons and game quest progress are not reset."],
+                                confirm = true,
+                                confirmText = L["Reset WoWPro core data for all characters? Other characters are reset when they next log in with WoWPro enabled."],
                                 func = function(info)
                                     WoWPro:RESET()
-                                    _G.PlaySound(1026) -- Rabitt death
+                                    _G.PlaySound(1026)
                                 end,
                                 width = "relative",
                                 relWidth = 0.5,
@@ -1470,7 +1673,7 @@ local function createAboutConfig()
                         type = "description",
                         fontSize = "medium",
                         width = "full",
-                        name = L["Tip: Include your guide name or ID and a short log snippet when asking for help in Discord."],
+                        name = L["Possible quest/guide differences may open a report. Copy it into a Discord ticket for developer verification; no report is sent automatically."],
                     },
                 },
             },
@@ -1782,7 +1985,7 @@ local function createExpertOptions()
                         name = L["Stay away from the below settings unless you are a developer"],
                     },
                     debugClasses = {
-                        order = 5,
+                        order = 4,
                         type = "toggle",
                         name = L["Debug Classes"],
                         desc = L["Enables/Disables loading of all class guides"],
@@ -1795,7 +1998,25 @@ local function createExpertOptions()
                             end
                             WoWProCharDB.DebugClasses = WoWPro.DebugClasses
                         end,
-                        width = "full",
+                        width = "relative",
+                        relWidth = 0.5,
+                    },
+                    checkStickies = {
+                        order = 5,
+                        type = "toggle",
+                        name = L["Check Stickies"],
+                        desc = L["Enables/Disables checking of S/US tag matches"],
+                        get = function(info) return WoWPro.CheckStickies end,
+                        set = function(info,val)
+                            if WoWPro.CheckStickies then
+                                WoWPro.CheckStickies = false
+                            else
+                                WoWPro.CheckStickies = true
+                            end
+                            WoWProCharDB.CheckStickies = WoWPro.CheckStickies
+                        end,
+                        width = "relative",
+                        relWidth = 0.5,
                     },
                     grail = {
                         order = 6,

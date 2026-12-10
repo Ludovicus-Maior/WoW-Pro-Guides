@@ -28,7 +28,7 @@ A Yelmak's Medley|QID|97242|M|56.14,34.32|Z|1454; Orgrimmar|N|From Kor'geld.|
 C Yelmak's Medley|QID|97242|M|71.25,32.39|Z|1454; Orgrimmar|N|Loot Cattails and Speargrass from around the pond.|
 T Yelmak's Medley|QID|97242|M|56.14,34.32|Z|1454; Orgrimmar|N|To Kor'geld.|
 A Whuut's the Rush|QID|97275|M|56.76,33.24|Z|1454; Orgrimmar|N|From Yelmak. Note: You will need to wait a few seconds for the quest to appear.|
-A Whuut's the Rush|QID|97275|M|55.84,32.95|Z|1454; Orgrimmar|N|To Whuut.|
+T Whuut's the Rush|QID|97275|M|55.84,32.95|Z|1454; Orgrimmar|N|To Whuut.|
 T Favorite Food|QID|97249|M|36.74,29.03|Z|1454; Orgrimmar|N|To Migi.|
 A Rocks to Rests|QID|97326|M|37.97,29.02|Z|1454; Orgrimmar|N|From Thra.|
 C Rocks to Rests|QID|97326|M|37.97,29.02|Z|1454; Orgrimmar|N|Loot Smooth Boulders from around the area.|

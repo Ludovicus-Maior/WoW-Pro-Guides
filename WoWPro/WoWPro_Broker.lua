@@ -841,13 +841,8 @@ _G.StaticPopupDialogs["WOWPRO_DELETE_ITEM"] = {
             WoWPro:print("WoWPro:WOWPRO_DELETE_ITEM OnAccept: missing step data for item %s", tostring(self.data and self.data.itemName))
         end
     end,
-    OnCancel = function (self, data, why)
+    OnCancel = function ()
         _G.ClearCursor()
-        if self.data and self.data.step then
-            WoWPro.CompleteStep(self.data.step, "Canceled Item trash: " .. self.data.itemName)
-        else
-            WoWPro:print("WoWPro:WOWPRO_DELETE_ITEM OnCancel: missing step data for item %s", tostring(self.data and self.data.itemName))
-        end
     end
 }
 
@@ -858,7 +853,7 @@ function WoWPro.TrashItem(use, step)
         for slot=1,slots do
             local id=_G.C_Container.GetContainerItemID(bag,slot)
             if id == use then
-                local itemName = WoWPro.C_Item_GetItemInfo(id) or "this item" -- On retail the API intermittantly fails to return the name
+                local itemName = _G.C_Item.GetItemInfo(id) or "this item" -- On retail the API intermittantly fails to return the name
                 local dialog = _G.StaticPopup_Show("WOWPRO_DELETE_ITEM", itemName)
                 dialog.data = { step = step, itemName = itemName}
                 dialog.data2 = {bag = bag, slot = slot}
@@ -868,18 +863,19 @@ function WoWPro.TrashItem(use, step)
     end
 end
 
-function WoWPro.BindKeysToButton(step)
+function WoWPro.BindKeysToButton(step, trash)
     if _G.InCombatLockdown() then
         WoWPro:dbp("Punting: WoWPro.BindKeysToButton() in combat")
         return
     end
 
     local key1, key2 = _G.GetBindingKey("CLICK WoWPro_FauxItemButton:LeftButton")
+    local buttonName = (trash and "WoWPro_itembutton" or "WoWPro_itembuttonSecure")..step
     if key1 then
-        _G.SetOverrideBindingClick(WoWPro.MainFrame, false, key1, "WoWPro_itembuttonSecure"..step, "LeftButton")
+        _G.SetOverrideBindingClick(WoWPro.MainFrame, false, key1, buttonName, "LeftButton")
     end
     if key2 then
-        _G.SetOverrideBindingClick(WoWPro.MainFrame, false, key2, "WoWPro_itembuttonSecure"..step, "LeftButton")
+        _G.SetOverrideBindingClick(WoWPro.MainFrame, false, key2, buttonName, "LeftButton")
     end
 end
 
@@ -923,7 +919,7 @@ local Stones = {
 function WoWPro.SelectHearthstone()
     local have={}
     for id, nomen in pairs(Stones) do
-        if  _G.WoWPro.C_Item_GetItemCount(id) > 0 then
+        if  _G._G.C_Item.GetItemCount(id) > 0 then
             tinsert(have, id)
         end
     end
@@ -939,7 +935,7 @@ function WoWPro.SelectItemToUse(use, debug)
         local items = {("&"):split(use)}
         local allPresent = true
         for _, item in ipairs(items) do
-            local count = _G.WoWPro.C_Item_GetItemCount(item)
+            local count = _G._G.C_Item.GetItemCount(item)
             if count == 0 then
                 allPresent = false
                 break
@@ -952,7 +948,7 @@ function WoWPro.SelectItemToUse(use, debug)
         WoWPro:dbp("SelectItemToUse(%q): & mode, result=%s", use, tostring(result and "table" or "nil"))
     elseif not use:find("^", 1, true) then
         -- Single item
-        local count = _G.WoWPro.C_Item_GetItemCount(use)
+        local count = _G._G.C_Item.GetItemCount(use)
         if count > 0 then
             result[use] = count
         else
@@ -961,9 +957,9 @@ function WoWPro.SelectItemToUse(use, debug)
         WoWPro:dbp("SelectItemToUse(%q): single, result=%s", use, tostring(result and "table" or "nil"))
     else
         -- ^ or | : select first available
-        local value = QidMapReduce(use, false, "^", nil, function (item) return (_G.WoWPro.C_Item_GetItemCount(item) > 0) and item end, "SelectItemToUse", debug or quids_debug)
+        local value = QidMapReduce(use, false, "^", nil, function (item) return (_G._G.C_Item.GetItemCount(item) > 0) and item end, "SelectItemToUse", debug or quids_debug)
         if value then
-            result[value] = _G.WoWPro.C_Item_GetItemCount(value)
+            result[value] = _G._G.C_Item.GetItemCount(value)
         else
             result = nil
         end
@@ -982,39 +978,97 @@ local function LootItemKey(lootitem)
     return table.concat(items, "|")
 end
 
+local function StickyPairMatches(usIndex, stickyIndex, usLootKey, collectMismatches)
+    local mismatches = collectMismatches and {} or nil
+    local qid = WoWPro.QID[usIndex]
+
+    if qid and WoWPro.QID[stickyIndex] ~= qid then
+        if not mismatches then return false end
+        table.insert(mismatches, "QID")
+    end
+    if WoWPro.step[stickyIndex] ~= WoWPro.step[usIndex] then
+        if not mismatches then return false end
+        table.insert(mismatches, "step text")
+    end
+    local stickyQuestText = WoWPro.questtext and WoWPro.questtext[stickyIndex]
+    local usQuestText = WoWPro.questtext and WoWPro.questtext[usIndex]
+    if stickyQuestText ~= usQuestText then
+        if not mismatches then return false end
+        table.insert(mismatches, "QO")
+    end
+    local stickyLoot = WoWPro.lootitem and WoWPro.lootitem[stickyIndex]
+    if LootItemKey(stickyLoot) ~= usLootKey then
+        if not mismatches then return false end
+        table.insert(mismatches, "L")
+    end
+
+    return not mismatches or #mismatches == 0, mismatches
+end
+
 function WoWPro.FindPairedStickyStep(usIndex)
     if not usIndex or not WoWPro.step[usIndex] then return nil end
-    local qid = WoWPro.QID[usIndex]
-    local questtext = WoWPro.questtext and WoWPro.questtext[usIndex]
-    local stepText = WoWPro.step[usIndex]
     local lootUS = WoWPro.lootitem and WoWPro.lootitem[usIndex]
     local lootKeyUS = LootItemKey(lootUS)
 
     for idx = 1, WoWPro.stepcount do
         if WoWPro.sticky[idx] and not WoWPro.unsticky[idx] then
-            local valid = true
-            if qid and WoWPro.QID[idx] ~= qid then
-                valid = false
-            end
-            if valid and WoWPro.step[idx] ~= stepText then
-                valid = false
-            end
-            if valid then
-                local qtextS = WoWPro.questtext and WoWPro.questtext[idx]
-                if questtext ~= qtextS then
-                    valid = false
-                end
-            end
-            if valid then
-                local lootS = WoWPro.lootitem and WoWPro.lootitem[idx]
-                local lootKeyS = LootItemKey(lootS)
-                if lootKeyS == lootKeyUS then
-                    return idx
-                end
+            if StickyPairMatches(usIndex, idx, lootKeyUS) then
+                return idx
             end
         end
     end
     return nil
+end
+
+function WoWPro:ValidateStickyPairs(GID)
+    local unstickySteps = {}
+    local unstickyLootKeys = {}
+    for idx = 1, WoWPro.stepcount do
+        if WoWPro.unsticky[idx] and not WoWPro.sticky[idx] then
+            table.insert(unstickySteps, idx)
+            local loot = WoWPro.lootitem and WoWPro.lootitem[idx]
+            unstickyLootKeys[idx] = LootItemKey(loot)
+        end
+    end
+
+    for stickyIndex = 1, WoWPro.stepcount do
+        if WoWPro.sticky[stickyIndex] and not WoWPro.unsticky[stickyIndex] then
+            local bestUS
+            local bestMismatches
+            local matched = false
+            for _, usIndex in ipairs(unstickySteps) do
+                local candidateMatches, mismatches = StickyPairMatches(usIndex, stickyIndex, unstickyLootKeys[usIndex], true)
+                if candidateMatches then
+                    matched = true
+                    break
+                end
+                if not bestMismatches or #mismatches < #bestMismatches then
+                    bestUS = usIndex
+                    bestMismatches = mismatches
+                end
+            end
+
+            if not matched then
+                if bestUS then
+                    WoWPro:dev_error(
+                        "Guide %s: Sticky S step %d [%s] has no matching US; closest US step %d differs in %s.",
+                        tostring(GID),
+                        stickyIndex,
+                        tostring(WoWPro.step[stickyIndex]),
+                        bestUS,
+                        table.concat(bestMismatches, ", ")
+                    )
+                else
+                    WoWPro:dev_error(
+                        "Guide %s: Sticky S step %d [%s] has no matching US step in the guide.",
+                        tostring(GID),
+                        stickyIndex,
+                        tostring(WoWPro.step[stickyIndex])
+                    )
+                end
+            end
+        end
+    end
 end
 
 -- Legacy row-content implementation retained below for reference.
@@ -1089,8 +1143,8 @@ function WoWPro:LegacyRowUpdate(offset)
                         showSticky = false
                     else
                         local isSUS = WoWPro.sticky[stepIdx] and WoWPro.unsticky[stepIdx]
-                        -- Never show sticky steps that are beyond current progression (except S!US, which stays visible until its condition completes)
-                        if not isSUS and stepIdx > stickyBoundary then
+                        -- Both S and S!US must be reached before becoming visible.
+                        if stepIdx > stickyBoundary then
                             showSticky = false
                         -- Respect AVAILABLE/ACTIVE tags for sticky visibility (filters, not triggers)
                         -- S!US should always show until completion, regardless of these filters
@@ -1131,8 +1185,7 @@ function WoWPro:LegacyRowUpdate(offset)
                                 showSticky = true
                             end
                         else
-                            -- S!US steps should remain visible while incomplete, even if they are past the current active step
-                            if isSUS or stepIdx <= k then
+                            if stepIdx <= stickyBoundary then
                                 showSticky = true
                             end
                         end
@@ -1312,7 +1365,7 @@ function WoWPro:LegacyRowUpdate(offset)
                 if not _G.InCombatLockdown() then
                     currentRow.itembutton:Show()
                 end
-                currentRow.itemicon:SetTexture(WoWPro.C_Item_GetItemIconByID(use))
+                currentRow.itemicon:SetTexture(_G.C_Item.GetItemIconByID(use))
                 currentRow.itembutton:SetAttribute("type1", "click1")
                 currentRow.itembutton:SetAttribute("click", "clickbutton")
                 currentRow.itembutton:SetScript("OnClick", function ()
@@ -1380,19 +1433,19 @@ function WoWPro:LegacyRowUpdate(offset)
                             timeElapsed = timeElapsed + elapsed
                             if timeElapsed > 0.05 then
                                 timeElapsed = 0
-                                local itemtexture = WoWPro.C_Item_GetItemIconByID(_use)
+                                local itemtexture = _G.C_Item.GetItemIconByID(_use)
                                 local start, duration, enabled = _G.WoWPro.GetItemCooldown(_use)
                                 if not start then
                                     WoWPro:dbp("RowUpdate(): U¦%s/%s¦ has bad GetItemCooldown()", use, _use)
                                 end
-                                if _G.WoWPro.C_Item_GetItemCount(_use) > 0 and not currentRow.itemicon.item_IsVisible then
+                                if _G._G.C_Item.GetItemCount(_use) > 0 and not currentRow.itemicon.item_IsVisible then
                                     currentRow.itemicon.item_IsVisible = true
                                     currentRow.itemicon:SetTexture(itemtexture)
                                     currentRow.itemicon.currentTexture = itemtexture
-                                elseif itemtexture ~= currentRow.itemicon.currentTexture and _G.WoWPro.C_Item_GetItemCount(_use) > 0 and currentRow.itemicon.item_IsVisible then
+                                elseif itemtexture ~= currentRow.itemicon.currentTexture and _G._G.C_Item.GetItemCount(_use) > 0 and currentRow.itemicon.item_IsVisible then
                                     currentRow.itemicon:SetTexture(itemtexture)
                                     currentRow.itemicon.currentTexture = itemtexture
-                                elseif _G.WoWPro.C_Item_GetItemCount(_use) == 0 and  currentRow.itemicon.item_IsVisible then
+                                elseif _G._G.C_Item.GetItemCount(_use) == 0 and  currentRow.itemicon.item_IsVisible then
                                     currentRow.itemicon.item_IsVisible = false
                                     currentRow.itemicon:SetTexture()
                                     currentRow.itemicon.currentTexture = nil
@@ -2011,7 +2064,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
             if stepAction == "*" then
                 if WoWPro.use and WoWPro.use[guideIndex] then
                         skip = false -- If the trash step has a use item and it's in the bag, it's NOT skipped --
-                    if _G.WoWPro.C_Item_GetItemCount(WoWPro.use[guideIndex]) >= 1 then
+                    if _G._G.C_Item.GetItemCount(WoWPro.use[guideIndex]) >= 1 then
                         WoWPro.why[guideIndex] = "NextStep(): Trash steps with an item to use that is present is not skipped."
                     else
                         skip = true -- No item, skip!
@@ -2029,7 +2082,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                 if WoWPro.lootitem and WoWPro.lootitem[guideIndex] then
                     local allPresent = true
                     for itemID, qty in pairs(WoWPro.lootitem[guideIndex]) do
-                        if qty > 0 and _G.WoWPro.C_Item_GetItemCount(itemID) < qty then
+                        if qty > 0 and _G._G.C_Item.GetItemCount(itemID) < qty then
                             allPresent = false
                             break
                         end
@@ -2053,7 +2106,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                             if WoWPro.lootitem and WoWPro.lootitem[guideIndex] and WoWPro.lootitem[guideIndex][tonumber(itemID)] then
                                 qty = WoWPro.lootitem[guideIndex][tonumber(itemID)]
                             end
-                            if _G.WoWPro.C_Item_GetItemCount(itemID) < qty then
+                            if _G._G.C_Item.GetItemCount(itemID) < qty then
                                 allPresent = false
                                 break
                             end
@@ -2079,7 +2132,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                         if WoWPro.lootitem and WoWPro.lootitem[guideIndex] and WoWPro.lootitem[guideIndex][tonumber(useTag)] then
                             qty = WoWPro.lootitem[guideIndex][tonumber(useTag)]
                         end
-                        showStep = (_G.WoWPro.C_Item_GetItemCount(useTag) >= qty)
+                        showStep = (_G._G.C_Item.GetItemCount(useTag) >= qty)
                         if showStep then
                             WoWPro.why[guideIndex] = "NextStep(): Optional U step with item present is not skipped."
                         else
@@ -2129,7 +2182,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                 if WoWPro.lootitem and WoWPro.lootitem[guideIndex] then
                     items = WoWPro.lootitem[guideIndex]
                     for itemID, qty in pairs(items) do
-                        if _G.WoWPro.C_Item_GetItemCount(itemID) < qty then
+                        if _G._G.C_Item.GetItemCount(itemID) < qty then
                             items = nil
                             break
                         end
@@ -2321,7 +2374,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
             -- Select the right C step with the QG tag that matches the gossip
             if WoWPro.GossipText and WoWPro.gossip[guideIndex] and not guide.completion[guideIndex] then
                 -- is gossip in GossipText?
-                if WoWPro.GossipText:find(WoWPro.gossip[guideIndex], 1 , true) then
+                if WoWPro.GossipText:find(WoWPro.gossip[guideIndex]:upper(), 1 , true) then
                     -- Found it
                     WoWPro:dbp("Step %s [%s] '%s' in GossipText",stepAction,step,WoWPro.gossip[guideIndex])
                     WoWPro.why[guideIndex] = "Located gossip word in gossip text"
@@ -2372,7 +2425,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
             end
 
             -- Equipped Item? Complete step
-            if WoWPro.equipped[guideIndex] and WoWPro.C_Item_IsEquippedItem(WoWPro.equipped[guideIndex]) then
+            if WoWPro.equipped[guideIndex] and _G.C_Item.IsEquippedItem(WoWPro.equipped[guideIndex]) then
                 WoWPro.CompleteStep(guideIndex,"Item "..tostring(WoWPro.equipped[guideIndex]).." equipped.")
                 skip = true
                 break
@@ -2905,7 +2958,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                     achflip = WoWPro.toboolean(achflip)
                     achall = WoWPro.toboolean(achall)
                     if achitem == "" or achitem == "0" then achitem = nil end
-                    if not WoWPro.IsValidAchievement(tonumber(achnum)) then
+                    if not _G.C_AchievementInfo.IsValidAchievement(tonumber(achnum)) then
                         why = "NextStep(): "..achnum.." is not valid. Punting on: "..aval
                         WoWPro:print(why)
                         achcheck = false
@@ -3575,7 +3628,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                 local allNegativeComplete = true
                 local hasNegative = false
                 for itemID, qty in pairs(WoWPro.lootitem[guideIndex]) do
-                    local count = _G.WoWPro.C_Item_GetItemCount(itemID)
+                    local count = _G._G.C_Item.GetItemCount(itemID)
                     if qty > 0 and count < qty then
                         allPositiveComplete = false
                     elseif qty < 0 then
@@ -3659,7 +3712,7 @@ function WoWPro.NextStep(guideIndex, rowIndex)
             else
                 -- Special for Buy steps where the step name is the item to buy and no |L| specified
                 if stepAction == "B" then
-                    if _G.WoWPro.C_Item_GetItemCount(step) > 0 then
+                    if _G._G.C_Item.GetItemCount(step) > 0 then
                         WoWPro.CompleteStep(guideIndex, "NextStep(): completed cause you bought enough named loot.")
                         skip = true
                     end
@@ -4163,7 +4216,7 @@ function WoWPro.ProcessScenarioCriteria(punt)
     ScenarioSerial = ScenarioSerial + 1
     WoWPro:print("WoWPro.ProcessScenarioCriteria: Serial %d, found %d criteria",WoWPro.Scenario.Criteria.serial, WoWPro.Scenario.numCriteria)
     for criteriaIndex = 1, WoWPro.Scenario.numCriteria do
-        local criteriaInfo = WoWPro.C_ScenarioInfo_GetCriteriaInfo(criteriaIndex);
+        local criteriaInfo = _G.C_ScenarioInfo.GetCriteriaInfo(criteriaIndex);
 
         if (criteriaInfo and criteriaInfo.description) then
             WoWPro.Scenario.Criteria[criteriaIndex] = WoWPro.Scenario.Criteria[criteriaIndex] or {}
@@ -4172,7 +4225,7 @@ function WoWPro.ProcessScenarioCriteria(punt)
             WoWPro.Scenario.Criteria[criteriaIndex].quantity = criteriaInfo.quantity
             WoWPro.Scenario.Criteria[criteriaIndex].totalQuantity = criteriaInfo.totalQuantity
             WoWPro.Scenario.Criteria[criteriaIndex].criteriaID = criteriaInfo.criteriaID
-            WoWPro:print("criteriaString=%s, criteriaType=%s, completed=%s, quantity=%s, totalQuantity=%s, flags=%s, assetID=%s, criteriaID=%s, duration=%s, elapsed=%s, isWeightedProgress=%s = WoWPro.C_ScenarioInfo_GetCriteriaInfo(%d)",
+            WoWPro:print("criteriaString=%s, criteriaType=%s, completed=%s, quantity=%s, totalQuantity=%s, flags=%s, assetID=%s, criteriaID=%s, duration=%s, elapsed=%s, isWeightedProgress=%s = _G.C_ScenarioInfo.GetCriteriaInfo(%d)",
                          criteriaInfo.description, tostring( criteriaInfo.criteriaType), tostring( criteriaInfo.completed), tostring( criteriaInfo.quantity),
                          tostring( criteriaInfo.totalQuantity), tostring( criteriaInfo.flags), tostring( criteriaInfo.assetID),tostring(criteriaInfo.criteriaID),
                          tostring(criteriaInfo.duration), tostring(criteriaInfo.elapsed), tostring(criteriaInfo.isWeightedProgress), criteriaIndex)
@@ -4220,7 +4273,7 @@ local function questCompleted(questID, force)
         return WoWProCharDB.completedQIDs[questID] or (useWarbandCompletion and WoWProCharDB.completedQIDsWarband[questID]) or false
     end
 
-    WoWProCharDB.completedQIDs[questID] = WoWPro.QuestLog_IsQuestFlaggedCompleted(questID) or false
+    WoWProCharDB.completedQIDs[questID] = _G.C_QuestLog.IsQuestFlaggedCompleted(questID) or false
     if useWarbandCompletion then
         WoWProCharDB.completedQIDsWarband[questID] = WoWPro.QuestLog_IsQuestFlaggedCompletedOnAccount(questID) or false
     end

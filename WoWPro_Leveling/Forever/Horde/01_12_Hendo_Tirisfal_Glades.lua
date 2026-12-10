@@ -256,11 +256,11 @@ K Commander Rudolph Gelhardt|ACTIVE|91317|QO|1|M|14.8,64.6|Z|1420; Tirisfal Glad
 C The Tarnished|QID|91317|QO|2|M|14.8,64.6|Z|1420; Tirisfal Glades|N|Murderfy all the Tarnished Drudge.|R|Undead|C|Paladin|US|
 C The Tarnished|QID|91317|QO|3|M|14.8,64.6|Z|1420; Tirisfal Glades|N|Murderfy all the Tarnished Zealots.|R|Undead|C|Paladin|US|
 T The Tarnished|QID|91317|M|22.08,44.71|Z|1420; Tirisfal Glades|N|To Danitha Morr.|R|Undead|C|Paladin|
-A A Lesson in Divinity|QID|94427|M|22.08,44.71|Z|1420; Tirisfal Glades|N|From Danitha Morr.|R|Undead|C|Paladin|
+A A Lesson in Divinity|QID|94427|M|22.08,44.71|Z|1420; Tirisfal Glades|N|From Danitha Morr.|R|Undead|C|Paladin|LVL|12|
 A A Token of Good Faith|QID|95803|M|22.08,44.71|Z|1420; Tirisfal Glades|N|From Danitha Morr.|R|Undead|C|Paladin|
 A Making Repairs|QID|91316|M|22.65,44.73|Z|1420; Tirisfal Glades|N|From Jorin Croge.|R|Undead|C|Paladin|
 C Making Repairs|QID|91316|M|12.93,65.72|Z|1420; Tirisfal Glades|N|Down in the cellar loot the wood you need. .|R|Undead|C|Paladin|S|
-C Making Repairs|QID|91316|M|12.93,65.72|Z|1420; Tirisfal Glades|N|Down in the cellar loot the wood you need. .|R|Undead|C|Paladin|S|
+C Making Repairs|QID|91316|M|12.93,65.72|Z|1420; Tirisfal Glades|N|Down in the cellar loot the wood you need. .|R|Undead|C|Paladin|US|
 T Making Repairs|QID|91316|M|22.65,44.73|Z|1420; Tirisfal Glades|N|To Jorin Croge.|R|Undead|C|Paladin|
 ; --- Undercity
 T The Argent Emissary|QID|96895|M|65.87,61.08|Z|1420; Tirisfal Glades|N|To Hadric Harison.|R|Undead|
@@ -314,7 +314,7 @@ N Voidwalker|ACTIVE|405|PRE|1471|N|Congratulations! Now you need to start collec
 T The Prodigal Lich|QID|405|M|84.05,17.37|Z|1458; Undercity|N|To Bethor Iceshard in the Magic Quarter.|
 A The Lich's Identity|QID|357|PRE|405|M|84.05,17.37|Z|1458; Undercity|N|From Bethor Iceshard.|
 R Leave Undercity|ACTIVE|357|M|61.88,64.87|Z|1420; Tirisfal Glades|TZ|Tirisfal Glades|N|Take the elevator up and leave Undercity through the front gates.|
-C At War With The Scarlet Crusade|QID|427|M|37.59,48.09;32.86,47.47|CC|Z|1420; Tirisfal Glades|N|Kill the Scarlet Warriors located along the road south of Solliden Farmstead. \n[color=FF0000]NOTE: [/color]Watch for the Farmers and Farmerhands to avoid unnecessary fights.|T|Scarlet Warrior|S|
+C At War With The Scarlet Crusade|QID|427|M|37.59,48.09;32.86,47.47|CC|Z|1420; Tirisfal Glades|N|Kill the Scarlet Warriors located along the road south of Solliden Farmstead. \n[color=FF0000]NOTE: [/color]Watch for the Farmers and Farmerhands to avoid unnecessary fights.|T|Scarlet Warrior|
 A Seeking Refuge|QID|99144|M|31.95,46.33|Z|1420; Tirisfal Glades|N|From Bareth Dawnstone.|
 C Seeking Refuge|QID|99144|M|39.00,48.73|Z|1420; Tirisfal Glades|N|Escort Bareth Dawnstone back to Brill.|
 H Brill|AVAILABLE|99144|M|61.97,51.28|Z|1420; Tirisfal Glades|N|Hearth back to Brill, or grind your way back.|TZ|Gallows' End Tavern|

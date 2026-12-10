@@ -109,8 +109,19 @@ function WoWPro:Warning(message, ...)
 end
 WoWPro:Export("Warning")
 
--- WoWPro Error function, log and console --
+-- WoWPro dev_error function, log and maybe console --
 local LogErrorCount = 0
+function WoWPro:dev_error(message, ...)
+    if message ~= nil then
+
+        local msg = ("|cffff7d0a%s|r: "..message):format(self.name or "Wow-Pro", ...)
+        WoWPro:Add2Log(1, msg)
+        LogErrorCount = LogErrorCount + 1
+    end
+end
+WoWPro:Export("dev_error")
+
+-- WoWPro Error function, log and console --
 function WoWPro:Error(message, ...)
     if message ~= nil then
 
@@ -341,10 +352,23 @@ local defaults = { profile = {
     resizeoverride = false,
     titlebar = true,
     titlecolor = {0.5, 0.5, 0.5, 1},
+    titlebgtexture = [[Interface\Tooltips\UI-Tooltip-Background]],
+    titlebarbordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
+    titlebarborder = true,
+    -- Preserve the original thin border until its controls are changed.
+    titlebarborderedgesize = 1,
     bgtexture = [[Interface\Tooltips\UI-Tooltip-Background]],
     bgcolor = {0, 0, 0, 0.8},
+    buttonbarbgtexture = [[Interface\Tooltips\UI-Tooltip-Background]],
+    buttonbarbgcolor = {0, 0, 0, 0},
+    guidebgtexture = [[Interface\Tooltips\UI-Tooltip-Background]],
+    guidebgcolor = {0, 0, 0, 0},
     bordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
     border = false,
+    buttonbarbordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
+    buttonbarborder = false,
+    guidebordertexture = [[Interface\Tooltips\UI-Tooltip-Border]],
+    guideborder = false,
     stickytexture = [[Interface\Tooltips\UI-Tooltip-Background]],
     stickycolor = {0.8, 0.8, 0.8, 0.7},
     stepfont = [[Fonts\FRIZQT__.TTF]],
@@ -384,6 +408,15 @@ local function MigrateProfileSettings()
 
     for _, profile in pairs(savedData.profiles) do
         if type(profile) == "table" then
+            if not profile.independentBordersMigrated then
+                if profile.buttonbarborder == nil then
+                    profile.buttonbarborder = profile.border == true
+                end
+                if profile.buttonbarbordertexture == nil then
+                    profile.buttonbarbordertexture = profile.bordertexture or [[Interface\Tooltips\UI-Tooltip-Border]]
+                end
+                profile.independentBordersMigrated = true
+            end
             if profile.userPad == nil and profile.pad ~= nil then
                 profile.userPad = profile.pad
             end
@@ -419,6 +452,7 @@ local function RegisterThemeProfile()
         space = 6,
         titlecolor = {0.5019607843137255, 0.5019607843137255, 0.5019607843137255, 0},
         bordertexture = [[Interface\AddOns\WoWPro\Textures\Eli-Edge.tga]],
+        buttonbarbordertexture = [[Interface\AddOns\WoWPro\Textures\Eli-Edge.tga]],
         stickytitlefontsize = 14,
         stepfont = [[Fonts\MORPHEUS_CYR.TTF]],
         stickycolor = {1, 1, 1, 0.162651002407074},
@@ -436,10 +470,16 @@ end
 
 function WoWPro:OnInitialize()
     local isNewInstall = not _G.WoWProData or next(_G.WoWProData) == nil
+    local resetGeneration = _G.WoWProData and _G.WoWProData.global and _G.WoWProData.global.resetGeneration
+    if resetGeneration and (not WoWProCharDB or WoWProCharDB.resetGeneration ~= resetGeneration) then
+        WoWProCharDB = { resetGeneration = resetGeneration }
+    end
     MigrateProfileSettings()
+
     -- Seed presets before AceDB caches the active profile and applies defaults.
     RegisterThemeProfile()
     WoWProDB = _G.LibStub("AceDB-3.0"):New("WoWProData", defaults, true) -- Creates DB object to use with Ace
+    WoWProDB.profile.independentBordersMigrated = true
     WoWPro:InitializeTutorial(isNewInstall)
     -- Setting up callbacks for use with profiles --
     WoWProDB.RegisterCallback(self, "OnProfileChanged", "RefreshConfig")
@@ -457,7 +497,7 @@ function WoWPro:OnInitialize()
         stackTopInset  = 2,
         stackSideInset = 2,
     }
-        WoWProCharDB = WoWProCharDB or {}
+    WoWProCharDB = WoWProCharDB or {}
     WoWProDB.char = WoWProDB.char or {}
     WoWProCharDB.Guide = WoWProCharDB.Guide or {}
     WoWProCharDB.completedQIDs = WoWProCharDB.completedQIDs or {}
@@ -506,7 +546,8 @@ function WoWPro:OnInitialize()
         WoWProCharDB.Enabled = true
     end
     WoWProDB.global.Log = {}
-    WoWProCharDB.DebugLevel = WoWProCharDB.DebugLevel or WoWPro.DebugLevel
+    WoWProCharDB.DebugLevel = nil -- Deprecated
+    WoWProCharDB.DebugLevel2 = WoWProCharDB.DebugLevel2 or 0
     WoWProDB.global.Deltas = nil
     if WoWProCharDB.AutoHideInsideInstances == nil then
         WoWProCharDB.AutoHideInsideInstances = true
@@ -532,8 +573,9 @@ function WoWPro:OnInitialize()
     if WoWProCharDB.EnableDungeons == nil then
         WoWProCharDB.EnableDungeons = true
     end
-    WoWPro.DebugLevel = WoWProCharDB.DebugLevel
+    WoWPro.DebugLevel = WoWProCharDB.DebugLevel2
     WoWPro.DebugClasses = (WoWPro.DebugLevel > 0) and WoWProCharDB.DebugClasses
+    WoWPro.CheckStickies = WoWProCharDB.CheckStickies or false
     WoWPro.GossipText = nil
     WoWPro.GuideLoaded = false
     WoWPro.GuideUpdated = false
@@ -544,13 +586,69 @@ function WoWPro:OnInitialize()
     end
     WoWPro.inhibit_oldQuests_update = false
 
+    -- Validate Font selection
+    if _G.C_UIFileAsset then
+        local profile = WoWProDB and WoWProDB.profile
+        local fallbackFont = "Fonts\\FRIZQT__.TTF"
+        if not _G.C_UIFileAsset.IsKnownFile(profile.titlefont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid titlefont %s, reverting to fallback font %s", profile.titlefont, fallbackFont)
+            profile.titlefont = fallbackFont
+        end
+        if not _G.C_UIFileAsset.IsKnownFile(profile.stickytitlefont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid stickytitlefont %s, reverting to fallback font %s", profile.stickytitlefont, fallbackFont)
+            profile.stickytitlefont = fallbackFont
+        end
+        if not _G.C_UIFileAsset.IsKnownFile(profile.stepfont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid stepfont %s, reverting to fallback font %s", profile.stepfont, fallbackFont)
+            profile.stepfont = fallbackFont
+        end
+        if not _G.C_UIFileAsset.IsKnownFile(profile.notefont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid notefont %s, reverting to fallback font %s", profile.notefont, fallbackFont)
+            profile.notefont = fallbackFont
+        end
+        if not _G.C_UIFileAsset.IsKnownFile(profile.trackfont) then
+            WoWPro:Error("WoWPro:OnInitialize(): Invalid trackfont %s, reverting to fallback font %s", profile.trackfont, fallbackFont)
+            profile.trackfont = fallbackFont
+        end
+    end
+
 end
 
 function WoWPro:RESET()
-    -- Lets try to get things back on track
+    -- Other characters' per-character SavedVariables can only be cleared when they log in.
+    local generation = (WoWProDB.global.resetGeneration or 0) + 1
+    _G.WoWProData = { global = { resetGeneration = generation } }
     WoWProDB = nil
     WoWProCharDB = nil
-    WoWPro:OnInitialize()
+    _G.ReloadUI()
+end
+
+function WoWPro:ResetCharacter()
+    local data = WoWProDB.sv
+    local charKey = WoWProDB.keys.char
+    local baseName = "Reset - " .. charKey
+    local profileName = baseName
+    local suffix = 1
+    local function profileInUse(name)
+        if data.profiles and data.profiles[name] then
+            return true
+        end
+        for _, profile in pairs(data.profileKeys) do
+            if profile == name then
+                return true
+            end
+        end
+        return false
+    end
+    while profileInUse(profileName) do
+        suffix = suffix + 1
+        profileName = baseName .. " " .. suffix
+    end
+    data.profileKeys[charKey] = profileName
+    for key in pairs(WoWProDB.char) do
+        WoWProDB.char[key] = nil
+    end
+    WoWProCharDB = nil
     _G.ReloadUI()
 end
 
@@ -707,10 +805,12 @@ function WoWPro:OnEnable()
         module:Enable()
     end
     WoWPro:QueueTutorial()
+    WoWPro.QueueQuestReportPrompt()
 end
 
 -- Called when the addon is disabled --
 function WoWPro:OnDisable()
+    _G.StaticPopup_Hide("WOWPRO_QUEST_REPORT_OPT_IN")
     WoWPro:StopTutorial()
     -- Module Disabling --
     for name, module in WoWPro:IterateModules() do
@@ -1230,6 +1330,9 @@ function WoWPro.TestGuideLoad(guidID)
             end
         end
     end
+    if WoWPro.CheckStickies then
+        WoWPro:ValidateStickyPairs(guidID)
+    end
     if WoWPro.Guides[guidID].faction then
         if WoWPro.Guides[guidID].faction == "Alliance" then WoWPro.LoadAll.aCount = WoWPro.LoadAll.aCount + 1 end
         if WoWPro.Guides[guidID].faction == "Neutral"  then WoWPro.LoadAll.nCount = WoWPro.LoadAll.nCount + 1 end
@@ -1335,5 +1438,15 @@ if not TourGuide['RegisterGuide'] then
         WoWPro:GuideNextGuide(guide, nextGID)
         WoWPro:GuideName(guide, zonename)
         WoWPro:GuideSteps(guide, steps)
+    end
+end
+
+local _, AceDB_minor = _G.LibStub:GetLibrary("AceDB-3.0")
+if WoWPro.FOREVER then
+    local required_minor = 40
+    if AceDB_minor < required_minor then
+        WoWPro:Error("AceDB-3.0 is version %d, must be at least %d", AceDB_minor, required_minor)
+    else
+        WoWPro:print("FOREVER: AceDB-3.0 is version %d", AceDB_minor)
     end
 end

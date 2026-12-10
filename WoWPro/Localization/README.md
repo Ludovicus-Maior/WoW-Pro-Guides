@@ -34,11 +34,10 @@ is always safe to ship.
 | zhCN | `WoWPro_Localization_zhCN.lua` | complete |
 | zhTW | `WoWPro_Localization_zhTW.lua` | complete |
 
-"Complete" means every string the addon currently looks up through
-`L[...]`/`WoWPro_Locale[...]` has an entry, including keys that are built at
-runtime (module names such as `Leveling` and their `... Rank
-(Difficulty/Completeness)` labels). Strings that are still hard-coded in the
-Lua sources are not covered yet.
+"Complete" refers to the original localization baseline, including keys built
+at runtime (module names such as `Leveling` and their `... Rank
+(Difficulty/Completeness)` labels). Strings added in later updates may fall
+back to English until translated. Hard-coded strings are not covered.
 
 ## Notes
 

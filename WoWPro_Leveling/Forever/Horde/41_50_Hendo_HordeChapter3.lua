@@ -328,8 +328,8 @@ f Mudsprocket|AVAILABLE|11158|M|42.82,72.43|Z|1445; Dustwallow Marsh|N|At Dyslix
 A Bloodfen Feathers|QID|11158|M|41.86,73.98|Z|1445; Dustwallow Marsh|N|From Brogg, inside the Inn.|
 R The Den of Flame|ACTIVE|1168|M|40,67|Z|1445; Dustwallow Marsh|N|Head north to The Den of Flame.|
 K Army of the Black Dragon|ACTIVE|1168|QO|1;2;3|M|40,67|Z|1445; Dustwallow Marsh|N|Kill every Dragonkin you come across.\n[color=FF0000]NOTE: [/color]The Scalebanes are inside the Den of Flame cave.|S|
-C Identifying the Brood|QID|1169|M|44.23,76.67|Z|1445; Dustwallow Marsh|L|5840 7|ITEM|5840|N|Searing Whelps and Hatchlings|S|
-C Identifying the Brood.|QID|1169|M|44.23,76.67|Z|1445; Dustwallow Marsh|L|5841 7|ITEM|5841|N|Searing Whelps and Hatchlings|S|
+C Identifying the Brood|QID|1169|QO|1|M|44.23,76.67|Z|1445; Dustwallow Marsh|ITEM|5840|N|Searing Whelps and Hatchlings|S|
+C Identifying the Brood.|QID|1169|QO|2|M|44.23,76.67|Z|1445; Dustwallow Marsh|ITEM|5841|N|Searing Whelps and Hatchlings|S|
 C Mok'Morokk's Grog|QID|1166|M|38.66,65.57|Z|1445; Dustwallow Marsh|L|5835|N|Loot Mok'Morokk's Grog just outside the cave entrance.|
 C Mok'Morokk's Strongbox|QID|1166|M|36.64,69.57|Z|1445; Dustwallow Marsh|L|5836|N|Staying to the left side, head into the cave to find the Strongbox.|
 K Firemane Scalebane|ACTIVE|1168|QO|3|M|37.40,68.52|Z|1445; Dustwallow Marsh|
@@ -346,8 +346,8 @@ K Deadmire|ACTIVE|1205|M|50.89,53.55|Z|1445; Dustwallow Marsh|L|5945|ITEM|5945|N
 R Beezil's Wreck|ACTIVE|1205^1187|M|50.04,58.66|Z|1445; Dustwallow Marsh|N|Follow the road east from Tabetha's Farm.|
 C Gizmorium Shipping Crate|QID|1187|M|54.07,56.49|Z|1445; Dustwallow Marsh|L|5862|N|Continue following the road until you reach Beezil's Camp. The crate is located in the wreckage of Beezil's ship. Click on it to loot the Seaforium Booster.|
 K Deadmire|ACTIVE|1205|M|50.89,53.55|Z|1445; Dustwallow Marsh|L|5945|ITEM|5945|N|Deadmire\n[color=FF0000]NOTE: [/color]Deadmire is a white Lv 41 Crocolisk that roams the area in a circlish pattern between Tabetha's Farm in the south and Beezil's Wreck to the north.|T|Deadmire|US|
-C Identifying the Brood|QID|1169|M|44.23,76.67|Z|1445; Dustwallow Marsh|L|5840 7|ITEM|5840|N|Searing Whelps and Hatchlings\nLots can be found east and southeast of town.|US|
-C Identifying the Brood.|QID|1169|M|44.23,76.67|Z|1445; Dustwallow Marsh|L|5841 7|ITEM|5841|N|Searing Whelps and Hatchlings\nLots can be found east and southeast of Mudsprocket.|US| ; '.' to make the steps work as intended - Hendo72|
+C Identifying the Brood|QID|1169|QO|1|M|44.23,76.67|Z|1445; Dustwallow Marsh|ITEM|5840|N|Searing Whelps and Hatchlings\nLots can be found east and southeast of town.|US|
+C Identifying the Brood.|QID|1169|QO|2|M|44.23,76.67|Z|1445; Dustwallow Marsh|ITEM|5841|N|Searing Whelps and Hatchlings\nLots can be found east and southeast of Mudsprocket.|US| ; '.' to make the steps work as intended - Hendo72|
 R Mudsprocket|ACTIVE|11158|M|42.63,73.75|Z|1445; Dustwallow Marsh|
 T Bloodfen Feathers|QID|11158|M|41.86,73.98|Z|1445; Dustwallow Marsh|N|To Brogg, inside the Inn.|
 F Brackenwall Village|ACTIVE|1166|M|42.82,72.43|Z|1445; Dustwallow Marsh|

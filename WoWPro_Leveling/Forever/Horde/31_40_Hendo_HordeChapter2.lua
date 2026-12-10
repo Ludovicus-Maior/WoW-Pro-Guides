@@ -73,7 +73,7 @@ A Assassination Plot|QID|4881|M|PLAYER|CC|N|Click on the Assassination Note to s
 R Whitereach Post|ACTIVE|5151|M|22.28,31.56|Z|1441; Thousand Needles|N|Run back to Whitereach Post.|
 t Hypercapacitor Gizmo|QID|5151|M|21.43,32.55|Z|1441; Thousand Needles|N|To Wizlo Bearingshiner.|IZ|Whitereach Post|
 T Assassination Plot|QID|4881|M|21.24,32.06|Z|1441; Thousand Needles|N|To Kanati Greycloud.|
-A Protect Kanati Greycloud|QID|4966|M|21.24,32.06|Z|1441; Thousand Needles|N|From Kanati Greycloud.|NA|
+A Protect Kanati Greycloud|QID|4966|PRE|4881|M|21.24,32.06|Z|1441; Thousand Needles|N|From Kanati Greycloud.|NA|
 C Protect Kanati Greycloud|QID|4966|M|21.24,32.06|Z|1441; Thousand Needles|N|As you lead Kanati, a group of 3 Galak Assassins will spawn and attack you. Defeat them to complete the quest.|
 T Protect Kanati Greycloud|QID|4966|M|21.24,32.06|Z|1441; Thousand Needles|N|To Kanati Greycloud.|
 C Incendia Agave|ACTIVE|5062|M|33.69,34.09;33.36,32.88;34.96,33.20;36.05,33.51;34.87,34.82;35.61,36.17;36.63,36.23;36.06,37.40;36.59,38.77|CN|Z|1441; Thousand Needles|L|12732 10|N|Loot these from in and around the pond.|
@@ -110,7 +110,7 @@ T Test of Strength|QID|1151|M|53.94,41.49|Z|1441; Thousand Needles|N|To Dorn Pla
 A Test of Lore|QID|1152|PRE|1151|M|53.94,41.49|Z|1441; Thousand Needles|N|From Dorn Plainstalker.|
 C A New Ore Sample|QID|1153|Z|1441; Thousand Needles|N|Kill Gravelsnout Surveyors and Diggers until one drops an Unrefined Ore Sample. They are spread out over the east and west ends of Thousand Needles.|US|
 C Hypercapacitor Gizmo|QID|5151|QO|1|M|22.81,24.45|Z|1441; Thousand Needles|L|12946|ITEM|12946|N|Enraged Panther.\n[color=FF0000]NOTE: [/color]Make your way to the area where the cage is and once you're there, clear the area of any and all mobs. When you're ready, open the cage and prepare to fight.\n\nThis'll be your last chance to do it.|
-R Whitereach Post|ACTIVE|1153|M|22.28,31.56|Z|1441; Thousand Needles|N|Run back to Whitereach Post.|
+R Whitereach Post|ACTIVE|5151|M|22.28,31.56|Z|1441; Thousand Needles|N|Run back to Whitereach Post.|
 
 ; --- The Barrens
 H Freewind Post|ACTIVE|1153|M|46.84,47.18|Z|1441; Thousand Needles|N|Hearth back to Freewind Post.\n[color=FF0000]NOTE: [/color]If you used it already, you'll have to run back.|
@@ -624,6 +624,8 @@ R Strahnbrad|ACTIVE|503|M|55.63,19.55;50.62,56.20;55.34,49.20|CC|Z|1416; Alterac
 K Jailor Borhuin|QID|503|QO|1|M|62.69,40.15|Z|1416; Alterac Mountains|N|You'll find him inside the town hall in the far corner.\nEnter the building cautiously and pull the mobs singly as best you can. Wizards will follow the rule of LoS after their first cast. If pulled singly, make sure you get between them and the other mobs. They will back up to maintain range distance, possibly aggroing others.\n[color=FF0000]NOTE: [/color]Do not enter the main room. Pull from the doorway and draw them back to the entrance.|
 T Gol'dir|QID|503|M|60.62,43.87;60.01,43.76|CC|Z|1416; Alterac Mountains|N|Enter the building and work your way upstairs to where Gol'dir is being held.|
 A Blackmoore's Legacy|QID|506|PRE|503|M|60.01,43.76|Z|1416; Alterac Mountains|N|From Gol'dir.|
+T Blackmoore's Legacy|QID|506|M|63.24,20.66|Z|1424; Hillsbrad Foothills|N|To Krusk.|
+A Lord Aliden Perenolde|QID|507|PRE|506|M|63.24,20.66|Z|1424; Hillsbrad Foothills|N|From Krusk.|
 R Dalaran|ACTIVE|557^545|M|48.94,71.34;41.51,81.86;29.72,78.88|CS|Z|1416; Alterac Mountains|N|Make your way northwest to Dalaran. Cutting across the plateaus is the fastest way there.\nMake sure to avoid the Alliance outpost.|
 C Bracers of Binding|QID|557|L|3715 4|ITEM|3715|N|<coords>Elemental Slaves.|S|
 C Dalaran Patrols|QID|545|QO|1;2|N|<coords>Kill 12 Elemental Slaves and 6 Dalaran Summoners.|

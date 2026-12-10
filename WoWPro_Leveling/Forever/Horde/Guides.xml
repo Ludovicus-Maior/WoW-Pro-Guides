@@ -4,7 +4,7 @@
   <Script file="01_12_Hendo_Tirisfal_Glades.lua"/>
   <Script file="01_12_Zephras_Isle_H.lua"/>
   <Script file="12_15_Hendo_Silverpine_Forest.lua"/>
-  ;<Script file="15_21_Hendo_The_Barrens.lua"/>
+  <!--<Script file="15_21_Hendo_The_Barrens.lua"/>-->
   <Script file="15_18_Hendo_The_Barrens1.lua"/>
   <Script file="18_21_Hendo_The_Barrens2.lua"/>
   <Script file="21_30_Hendo_HordeChapter1.lua"/>
@@ -15,6 +15,7 @@
   <Script file="53_54_Burning_Steppes.lua"/>
   <Script file="54_55_Winterspring.lua"/>
   <Script file="9_19_Dungeon_Ragefire_Chasm.lua"/>
+  <Script file="15_20_Dungeon_Ruins_of_Lordaeron.lua"/>
   <Script file="15_24_Dungeon_Wailing_Caverns.lua"/>
   <Script file="18_28_Dungeon_Shadowfang_Keep.lua"/>
   <Script file="21_30_Dungeon_Blackfathom.lua"/>

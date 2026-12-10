@@ -175,7 +175,7 @@ function WoWPro:ResizeSet(skipLayout)
         if WoWPro.ResizeBL then WoWPro.ResizeBL:Hide() end
         if WoWPro.ResizeBR then WoWPro.ResizeBR:Hide() end
     end
-        WoWPro.SetResizeBounds(MF, WoWPro.GetMinMainFrameWidth(), WoWPro.GetMinMainFrameHeight())
+        MF:SetResizeBounds(WoWPro.GetMinMainFrameWidth(), WoWPro.GetMinMainFrameHeight())
     local minH = WoWPro.GetMinMainFrameHeight()
     local minW = WoWPro.GetMinMainFrameWidth()
     if MF:GetWidth() < minW or MF:GetHeight() < minH then
@@ -225,20 +225,56 @@ function WoWPro:HideAndSeek(bar, key, isVisible, toggleGF)
     WoWPro:MainFrameLayout()
 end
 
--- Flip the side buttons when the window is pinned to the edge their side occupies; a flip only happens when the other side has room
+local function GetMainFrameContentPad()
+    local pad = tonumber(WoWProDB.profile.userPad) or 0
+    if WoWProDB.profile.border then
+        local metrics = WoWPro:GetBorderMetrics()
+        pad = pad + (metrics.edgeSize or 0)
+    end
+    return pad
+end
+
+local function GetFlyoutOffset(useActive)
+    return GetMainFrameContentPad() + 10 + (WoWProDB.profile.guidescroll and 16 or 0)
+        + (useActive and 36 or 0)
+end
+
+-- Only flip when the full visible flyout group fits on the opposite side.
 function WoWPro.ApplySideSwitch()
     local Profile = WoWProDB.profile
-    if not Profile.buttonbar or not WoWPro.rows or not WoWPro.rows[1] then return false end
-    local screenMargin = 50
-    local screenRight = _G.UIParent:GetWidth()
-    local windowLeft = WoWPro.MainFrame:GetLeft()
-    local windowRight = WoWPro.MainFrame:GetRight()
+    if not WoWPro.rows or not WoWPro.rows[1] then return false end
+    local mainFrame = WoWPro.MainFrame
+    local scale = mainFrame:GetEffectiveScale()
+    local screenRight = _G.UIParent:GetWidth() * _G.UIParent:GetEffectiveScale()
+    local windowLeft = mainFrame:GetLeft()
+    local windowRight = mainFrame:GetRight()
     if not windowLeft or not windowRight then return false end
+    windowLeft, windowRight = windowLeft * scale, windowRight * scale
+
+    local leftExtent, rightExtent = 0, 0
+    for _, row in ipairs(WoWPro.rows) do
+        if row:IsShown() then
+            local rowLeft, rowRight = row:GetLeft(), row:GetRight()
+            if rowLeft and rowRight then
+                local rowScale = row:GetEffectiveScale()
+                local useShown = row.itembutton and row.itembutton:IsShown()
+                for _, key in ipairs({"itembutton", "targetbutton", "jumpbutton", "eabutton"}) do
+                    local button = row[key]
+                    if button and button:IsShown() then
+                        local extent = (GetFlyoutOffset(key == "targetbutton" and useShown) + button:GetWidth())
+                            * button:GetEffectiveScale()
+                        leftExtent = math.max(leftExtent, extent - (rowLeft * rowScale - windowLeft))
+                        rightExtent = math.max(rightExtent, extent - (windowRight - rowRight * rowScale))
+                    end
+                end
+            end
+        end
+    end
 
     local newLeftside
-    if Profile.leftside and windowLeft < screenMargin and windowRight <= screenRight - screenMargin then
+    if Profile.leftside and windowLeft < leftExtent and screenRight - windowRight >= rightExtent then
         newLeftside = false
-    elseif not Profile.leftside and windowRight > screenRight - screenMargin and windowLeft >= screenMargin then
+    elseif not Profile.leftside and screenRight - windowRight < rightExtent and windowLeft >= leftExtent then
         newLeftside = true
     else
         return false
@@ -257,10 +293,7 @@ function WoWPro:PositionFlyoutButton(button, row, useActive)
     if not button or not row then return end
 
     local profile = WoWProDB.profile
-    local offset = 10 + (profile.guidescroll and 16 or 0)
-    if useActive then
-        offset = offset + 36
-    end
+    local offset = GetFlyoutOffset(useActive)
 
     button:ClearAllPoints()
     if profile.leftside then
@@ -285,17 +318,16 @@ local FLYOUT_KEYS = { "itembutton", "targetbutton", "jumpbutton", "eabutton", "i
 function WoWPro:UpdateFlyoutClip()
     local GF = WoWPro.GuideFrame
     if not GF or not WoWPro.rows then return end
-    local top, bottom = GF:GetTop(), GF:GetBottom()
-    if not top or not bottom then return end
-    local contentTop, contentBottom = top, bottom
+    local contentBottom = GF:GetBottom()
+    if not contentBottom then return end
 
     for _, row in ipairs(WoWPro.rows) do
         local title = row.step
         local rowTop = row:GetTop()
         local titleHeight = title and title:GetHeight()
         local titleBottom = rowTop and titleHeight and rowTop - titleHeight
-        local inView = row:IsShown() and rowTop ~= nil and titleBottom ~= nil
-            and rowTop <= contentTop and titleBottom >= contentBottom
+        local inView = row:IsShown() and titleBottom ~= nil
+            and titleBottom >= contentBottom
         for _, key in ipairs(FLYOUT_KEYS) do
             local b = row[key]
             if b then
@@ -340,6 +372,28 @@ function WoWPro:BackgroundSet()
         insets   = insets
     })
 
+    if BB and BB.SetBackdrop then
+        BB:SetBackdrop({
+            bgFile   = Profile.buttonbarbgtexture,
+            edgeFile = Profile.buttonbarbordertexture,
+            tile     = true,
+            tileSize = 16,
+            edgeSize = 16,
+            insets   = { left = 4, right = 3, top = 4, bottom = 3 }
+        })
+    end
+
+    if TB and TB.SetBackdrop then
+        TB:SetBackdrop({
+            bgFile   = Profile.titlebgtexture,
+            edgeFile = Profile.titlebarbordertexture,
+            edgeSize = Profile.titlebarborderedgesize,
+            tile     = true,
+            tileSize = 16,
+            insets   = { left = 0, right = 0, top = 0, bottom = 0 }
+        })
+    end
+
     -- StickyHeader backdrop (optional)
     if SH then
         if type(SH.SetBackdrop) == "function" then
@@ -353,9 +407,11 @@ function WoWPro:BackgroundSet()
 
     if GF and GF.SetBackdrop then
         GF:SetBackdrop({
-            bgFile   = Profile.bgtexture,
+            bgFile   = Profile.guidebgtexture,
+            edgeFile = Profile.guidebordertexture,
             tile     = true,
-            tileSize = 16
+            tileSize = 16,
+            edgeSize = 16
         })
     end
 
@@ -371,10 +427,10 @@ function WoWPro:BackgroundSet()
 
     if BB and type(BB.SetBackdropColor) == "function" then
         BB:SetBackdropColor(
-            Profile.bgcolor[1],
-            Profile.bgcolor[2],
-            Profile.bgcolor[3],
-            0
+            Profile.buttonbarbgcolor[1],
+            Profile.buttonbarbgcolor[2],
+            Profile.buttonbarbgcolor[3],
+            Profile.buttonbarbgcolor[4]
         )
     end
 
@@ -400,10 +456,10 @@ function WoWPro:BackgroundSet()
 
     if GF and type(GF.SetBackdropColor) == "function" then
         GF:SetBackdropColor(
-            Profile.bgcolor[1],
-            Profile.bgcolor[2],
-            Profile.bgcolor[3],
-            0
+            Profile.guidebgcolor[1],
+            Profile.guidebgcolor[2],
+            Profile.guidebgcolor[3],
+            Profile.guidebgcolor[4]
         )
     end
 
@@ -413,13 +469,28 @@ function WoWPro:BackgroundSet()
         end
     end
 
-    -- Border enable/disable
-    local alpha = Profile.border and 1 or 0
     if MF and type(MF.SetBackdropBorderColor) == "function" then
-        MF:SetBackdropBorderColor(1, 1, 1, alpha)
+        MF:SetBackdropBorderColor(1, 1, 1, Profile.border and 1 or 0)
     end
     if BB and type(BB.SetBackdropBorderColor) == "function" then
-        BB:SetBackdropBorderColor(1, 1, 1, alpha)
+        BB:SetBackdropBorderColor(1, 1, 1, Profile.buttonbarborder and 1 or 0)
+    end
+    if TB and type(TB.SetBackdropBorderColor) == "function" then
+        TB:SetBackdropBorderColor(1, 1, 1, Profile.titlebarborder and 1 or 0)
+    end
+    if GF and type(GF.SetBackdropBorderColor) == "function" then
+        GF:SetBackdropBorderColor(1, 1, 1, Profile.guideborder and 1 or 0)
+    end
+    if GF and WoWPro.rows then
+        local inset = Profile.guideborder and 8 or 0
+        for i, row in ipairs(WoWPro.rows) do
+            row:SetPoint("LEFT", GF, "LEFT", inset, 0)
+            row:SetPoint("RIGHT", GF, "RIGHT", -inset, 0)
+            if i == 1 then
+                row:SetPoint("TOPLEFT", GF, "TOPLEFT", inset, -inset)
+                row:SetPoint("TOPRIGHT", GF, "TOPRIGHT", -inset, -inset)
+            end
+        end
     end
 
     -- Recorder customization (optional)
@@ -435,7 +506,7 @@ function WoWPro:SetRowBackdrop(row)
     if not row or not row.SetBackdrop then return end
     local Profile = WoWProDB.profile
     local sticky = row.index and WoWPro.sticky and WoWPro.sticky[row.index]
-    local texture = sticky and (Profile.stickytexture or Profile.bgtexture) or Profile.bgtexture
+    local texture = sticky and (Profile.stickytexture or Profile.guidebgtexture) or Profile.guidebgtexture
     local color = sticky and Profile.stickycolor or Profile.bgcolor
 
     row:SetBackdrop({
@@ -475,15 +546,6 @@ function WoWPro:GetBorderMetrics()
 end
 
 WoWPro.ShownRows = 0
-
-local function GetMainFrameContentPad()
-    local pad = tonumber(WoWProDB.profile.userPad) or 0
-    if WoWProDB.profile.border then
-        local metrics = WoWPro:GetBorderMetrics()
-        pad = pad + (metrics.edgeSize or 0)
-    end
-    return pad
-end
 
 -- Minimum MainFrame height: visible bars plus one row, never below the user's vminresize
 function WoWPro.GetMinMainFrameHeight()
@@ -949,6 +1011,11 @@ function WoWPro.MainFrameLayout()
     if WoWPro.ApplySideSwitch() then
         WoWPro.MainFrameLayout()
     end
+    for _, row in ipairs(WoWPro.rows) do
+        WoWPro:PositionTargetUseButtons(row)
+        WoWPro:PositionFlyoutButton(row.jumpbutton, row)
+        WoWPro:PositionFlyoutButton(row.eabutton, row)
+    end
     WoWPro:UpdateFlyoutClip()
 end
 
@@ -972,7 +1039,8 @@ function WoWPro:GuideWindowLayout()
         totalHeight = minHeight
     end
 
-    GF:SetHeight(totalHeight + (WoWProDB.profile.space or 0))
+    local borderPadding = WoWProDB.profile.guideborder and 16 or 0
+    GF:SetHeight(totalHeight + (WoWProDB.profile.space or 0) + borderPadding)
 end
 
 -- Create Dialog Box --
@@ -1367,16 +1435,21 @@ function WoWPro:CreateButtonBar()
 
     -- Backdrop
     BB:SetBackdrop({
-        bgFile   = Profile.bgtexture,
-        edgeFile = Profile.bordertexture,
+        bgFile   = Profile.buttonbarbgtexture,
+        edgeFile = Profile.buttonbarbordertexture,
         tile     = true,
         tileSize = 16,
         edgeSize = 16,
         insets   = { left = 4, right = 3, top = 4, bottom = 3 }
     })
 
-    BB:SetBackdropColor(Profile.bgcolor[1], Profile.bgcolor[2], Profile.bgcolor[3], 0)
-    BB:SetBackdropBorderColor(1, 1, 1, Profile.border and 1 or 0)
+    BB:SetBackdropColor(
+        Profile.buttonbarbgcolor[1],
+        Profile.buttonbarbgcolor[2],
+        Profile.buttonbarbgcolor[3],
+        Profile.buttonbarbgcolor[4]
+    )
+    BB:SetBackdropBorderColor(1, 1, 1, Profile.buttonbarborder and 1 or 0)
 
     -- Button container
     BB.Buttons = {}
@@ -1505,13 +1578,14 @@ function WoWPro:CreateTitleBar()
 
     -- Backdrop
     TB:SetBackdrop({
-        bgFile = "Interface\\Tooltips\\UI-Tooltip-Background",
-        edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border",
-        edgeSize = 1,
+        bgFile = Profile.titlebgtexture,
+        edgeFile = Profile.titlebarbordertexture,
+        edgeSize = Profile.titlebarborderedgesize,
         tile = true,
         tileSize = 16,
         insets = { left = 0, right = 0, top = 0, bottom = 0 }
     })
+    TB:SetBackdropBorderColor(1, 1, 1, Profile.titlebarborder and 1 or 0)
 
     -- User font settings
     local fontName  = Profile.titlefont or "Fonts\\FRIZQT__.TTF"
@@ -1918,6 +1992,7 @@ end
 
 -- Mini-map Button --
 function WoWPro:CreateMiniMapButton()
+    if WoWPro.MinimapButton then return end
     local ldb = _G.LibStub:GetLibrary("LibDataBroker-1.1")
     local icon = _G.LibStub("LibDBIcon-1.0")
 
