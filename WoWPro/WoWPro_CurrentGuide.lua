@@ -234,7 +234,7 @@ local function ShowStepDevTooltip(icon)
     gt:ClearLines()
     AddStepDevInfo(gt, k, icon.tooltip.text)
     gt:AddLine(" ")
-    gt:AddLine("Click to report a problem with this step", 0.4, 0.8, 1)
+    gt:AddLine("Click to report a problem with this step, including objectives", 0.4, 0.8, 1)
     gt:Show()
 end
 
