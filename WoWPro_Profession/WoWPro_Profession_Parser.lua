@@ -40,18 +40,29 @@ function WoWPro.Profession:PreRowUpdate(row)
 	if WoWPro.prof[k] and WoWPro.mats[k] and WoWPro.craft[k] then
 		WoWPro.step[k] = WoWPro.ExpandMarkup(WoWPro.step[k])
 		local _, profnum, proflvl, _, profmaxlvl = (";"):split(WoWPro.prof[k])
+		local tradeskills = type(WoWProCharDB.Tradeskills) == 'table' and WoWProCharDB.Tradeskills or {}
 		if proflvl == '*' then
 			local skill = tonumber(profnum)
-			if WoWPro.tradeskills[skill] then
-				proflvl = WoWPro.tradeskills[skill].skillMax + 1
+			if tradeskills[skill] then
+				proflvl = tostring(tradeskills[skill].skillMax + 1)
 			end
 		end
 		if not proflvl then
 			WoWPro.Profession:Error("P tag [%s] malformed at [%s] QID %s", WoWPro.prof[k], WoWPro.step[k], tostring(WoWPro.QID[k]))
 			return
 		end
-		local _, proflvls = ("+"):split(proflvl)
-        proflvl = tonumber(proflvls) or 1
+		-- proflvl is either "exp+level" or just "level", same as in the broker
+		local profexps, proflvls = ("+"):split(proflvl)
+        proflvl = tonumber(proflvls or profexps) or 1
+        local profexp = proflvls and tonumber(profexps)
+        -- Use the expansion specific skill line when the P tag names an expansion,
+        -- otherwise GetProfessionInfo reports the current expansion's skill.
+        local expSkill
+        if profexp then
+            local mapped = WoWPro.ProfessionExpansion2Skill[tonumber(profnum)]
+            mapped = mapped and mapped[profexp]
+            expSkill = mapped and tradeskills[mapped]
+        end
         profmaxlvl = tonumber(profmaxlvl) or 0
 		if (k == WoWPro.rows[WoWPro:GetActiveStickyCount()+1].index) then
             local profs = {}
@@ -60,6 +71,10 @@ function WoWPro.Profession:PreRowUpdate(row)
 				for p=1,6 do
 					if profs[p] then
 						local _, _, skillRank, _, _, _, skillnum, rankModifier = _G.GetProfessionInfo(profs[p])
+						if expSkill and expSkill.skillLvl then
+							skillRank = expSkill.skillLvl
+							rankModifier = expSkill.skillMod or 0
+						end
 						--  _, skillLoc, ...  															-- skillLoc changed to _ it is needed for Target
 						if (tonumber(skillnum) == tonumber(profnum)) then
 							-- How take racial bonuses into account using rankModifier
