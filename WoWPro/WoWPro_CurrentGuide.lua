@@ -326,6 +326,12 @@ local function ShowReport(title, text, automatic)
         box:SetWidth(500)
         box:SetScript("OnEscapePressed", function() f:Hide() end)
         box:SetScript("OnEditFocusGained", function(self) self:HighlightText() end)
+        box:SetScript("OnTextChanged", function(self)
+            if self:GetText() ~= f.reportText then
+                self:SetText(f.reportText)
+                self:HighlightText()
+            end
+        end)
         scroll:SetScrollChild(box)
         f.box = box
 
@@ -362,7 +368,8 @@ local function ShowReport(title, text, automatic)
     end
     reportFrame.urlText = REPORT_URL
     reportFrame.url:SetText(reportFrame.urlText)
-    reportFrame.box:SetText("**" .. title .. "**\n\n" .. text)
+    reportFrame.reportText = "**" .. title .. "**\n\n" .. text
+    reportFrame.box:SetText(reportFrame.reportText)
     reportFrame:Show()
     reportFrame.box:SetFocus()
     reportFrame.box:HighlightText()
