@@ -1281,7 +1281,7 @@ local function createMainConfig()
                                 order = 3,
                                 type = "toggle",
                                 name = L["Quest Difference Reports"],
-                                desc = L["Highlight possible quest differences and offer a copyable Discord report. Nothing is sent automatically. This setting applies to all characters."],
+                                desc = L["Highlight possible quest differences and offer a copyable Discord report. Nothing is sent automatically. This setting applies to all characters. To report an objective problem, open Current Guide and click the step icon."],
                                 width = "full",
                                 get = function() return WoWProDB.global.questDifferenceReports == true end,
                                 set = function(_, val)

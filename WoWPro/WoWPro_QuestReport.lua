@@ -56,7 +56,7 @@ local function DialogNPC()
 end
 
 function WoWPro.CaptureQuestReportContext(action)
-    contexts[action] = nil
+    contexts.A, contexts.T = nil, nil
     if _G.WoWProDB.global.questDifferenceReports ~= true then return end
     if not _G.GetQuestID then return end
     local qid = _G.GetQuestID()
@@ -64,10 +64,15 @@ function WoWPro.CaptureQuestReportContext(action)
     local title = _G.GetTitleText()
     if not Available(title) or type(title) ~= "string" then title = nil end
     local x, y, mapID = WoWPro:GetPlayerZonePosition()
-    local context = { qid = qid, title = title, npc = DialogNPC(), x = x, y = y, mapID = mapID }
-    contexts[action] = context
-    _G.C_Timer.After(30, function()
-        if contexts[action] == context then contexts[action] = nil end
+    contexts[action] = { qid = qid, title = title, npc = DialogNPC(), x = x, y = y, mapID = mapID }
+end
+
+function WoWPro.ClearQuestReportContexts()
+    local accept, turnin = contexts.A, contexts.T
+    -- Let quest events in the same frame consume the closing dialog's context.
+    _G.C_Timer.After(0, function()
+        if contexts.A == accept then contexts.A = nil end
+        if contexts.T == turnin then contexts.T = nil end
     end)
 end
 
@@ -134,8 +139,7 @@ local function RelatedAcceptStep(qid, title, context)
 end
 
 local function FindStep(action, qid, title, context)
-    local matched, questStep, named
-    local nameCount = 0
+    local matched, questStep
     for i = 1, WoWPro.stepcount or 0 do
         if WoWPro.action[i] == "C" and HasQID(WoWPro.QID[i], qid) and not questStep then
             questStep = i
@@ -145,14 +149,10 @@ local function FindStep(action, qid, title, context)
                 if not matched or (IsVisibleStep(i) and not IsVisibleStep(matched)) then
                     matched = i
                 end
-            elseif title and title ~= "" and title == WoWPro.step[i] and
-                tonumber(WoWPro.QID[i]) and IsVisibleStep(i) then
-                named, nameCount = i, nameCount + 1
             end
         end
     end
     if matched then return matched, true end
-    if nameCount == 1 then return named, false end
     if action == "A" then
         local related = RelatedAcceptStep(qid, title, context)
         if related then return related, false, "related completion step" end
@@ -171,29 +171,15 @@ local function AddLocationDifference(lines, index, context, guide)
         local x, y = coord:match("^%s*([%d%.]+)%s*,%s*([%d%.]+)%s*$")
         x, y = tonumber(x), tonumber(y)
         if not x or not y then return end
-        local dx, dy = context.x * 100 - x, context.y * 100 - y
-        local distance = math.sqrt(dx * dx + dy * dy)
-        if not nearest or distance < nearest then nearest = distance end
+        if x ~= 0 or y ~= 0 then
+            local dx, dy = context.x * 100 - x, context.y * 100 - y
+            local distance = math.sqrt(dx * dx + dy * dy)
+            if not nearest or distance < nearest then nearest = distance end
+        end
     end
     if nearest and nearest > 10 then
         lines[#lines + 1] = ("Step %d coordinates: guide %s; player %.2f,%.2f on map %s (%.1f points from nearest waypoint).")
             :format(index, coords, context.x * 100, context.y * 100, tostring(context.mapID), nearest)
-    end
-end
-
-local function AddObjectiveDifferences(lines, qid, objectives)
-    if type(objectives) ~= "table" or #objectives == 0 then return end
-    for i = 1, WoWPro.stepcount or 0 do
-        local tags = WoWPro.questtext and WoWPro.questtext[i]
-        if tags and tonumber(WoWPro.QID[i]) == qid then
-            for tag in tags:gmatch("[^;]+") do
-                local number = WoWPro.ValidObjective(tag)
-                if number and number > 0 and not objectives[number] then
-                    lines[#lines + 1] = ("Step %d objective: guide QO %s references objective %d; game returned %d objectives.")
-                        :format(i, tags, number, #objectives)
-                end
-            end
-        end
     end
 end
 
@@ -204,8 +190,11 @@ function WoWPro.CheckQuestReport(action, qid)
     local guide = gid and WoWPro.Guides[gid]
     if not guide then return end
     local context = contexts[action]
-    if not context or context.qid ~= qid then context = nil end
-    contexts[action] = nil
+    if context and context.qid == qid then
+        contexts[action] = nil
+    else
+        context = nil
+    end
     local title = context and context.title
     if not title and _G.C_QuestLog and _G.C_QuestLog.GetTitleForQuestID then
         title = _G.C_QuestLog.GetTitleForQuestID(qid)
@@ -220,7 +209,7 @@ function WoWPro.CheckQuestReport(action, qid)
     local lines = {}
     if not idMatched then
         lines[#lines + 1] = ("Step %d quest ID: guide %s; game %d (matched by %s).")
-            :format(index, tostring(WoWPro.QID[index]), qid, matchReason or "title")
+            :format(index, tostring(WoWPro.QID[index]), qid, matchReason)
     end
     if compareTitles and WoWPro.action[index] == action and (idMatched and tonumber(WoWPro.QID[index]) == qid or matchReason) and
         title and title ~= "" and title ~= WoWPro.step[index] then
@@ -242,12 +231,7 @@ function WoWPro.CheckQuestReport(action, qid)
         AddLocationDifference(lines, index, context, guide)
     end
 
-    -- Later quest objectives may be hidden until the quest is completed.
-    if action == "T" and idMatched and _G.C_QuestLog and _G.C_QuestLog.GetQuestObjectives then
-        local objectives = _G.C_QuestLog.GetQuestObjectives(qid)
-        AddObjectiveDifferences(lines, qid, objectives)
-    end
-
+    -- Do not report missing objectives: the game's list can be incomplete even at turn-in.
     _G.C_Timer.After(1, function()
         if _G.WoWProDB.global.questDifferenceReports ~= true or
             not WoWPro.GuideLoaded or _G.WoWProDB.char.currentguide ~= gid or
