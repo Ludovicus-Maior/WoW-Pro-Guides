@@ -1985,6 +1985,24 @@ function WoWPro.NextStep(guideIndex, rowIndex)
             local step = WoWPro.step[guideIndex]
             local stepAction = WoWPro.action[guideIndex]
 
+            local petSpeciesID = WoWPro.petowned and WoWPro.petowned[guideIndex]
+            if petSpeciesID then
+                if not _G.C_PetJournal or not _G.C_PetJournal.GetNumCollectedInfo then
+                    WoWPro:Error("PETOWNED requires C_PetJournal.GetNumCollectedInfo.")
+                else
+                    local collected = _G.C_PetJournal.GetNumCollectedInfo(petSpeciesID)
+                    if collected == nil then
+                        WoWPro:Error("PETOWNED: unable to check species ID %s.", tostring(petSpeciesID))
+                    elseif collected > 0 then
+                        if not guide.completion[guideIndex] then
+                            WoWPro.CompleteStep(guideIndex, "NextStep(): Pet collected.", true)
+                        end
+                        skip = true
+                        break
+                    end
+                end
+            end
+
             if guide.completion[guideIndex]
                and stepAction == "C"
                and WoWPro.lootitem and WoWPro.lootitem[guideIndex]

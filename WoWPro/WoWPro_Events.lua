@@ -813,6 +813,14 @@ WoWPro.RegisterEventHandler("NEW_RECIPE_LEARNED", function(event, ...)
     WoWPro.LearnRecipe(...)
 end)
 
+if _G.C_PetJournal and _G.C_PetJournal.GetNumCollectedInfo then
+    WoWPro.RegisterEventHandler("PET_JOURNAL_LIST_UPDATE", function(event)
+        if WoWPro.petowned and next(WoWPro.petowned) then
+            WoWPro:UpdateGuide(event)
+        end
+    end)
+end
+
 -- Auto-Completion --
 WoWPro.RegisterEventHandler("TRAINER_SHOW", function(event, ...)
     WoWPro:AutoCompleteTrain(event, ...)
