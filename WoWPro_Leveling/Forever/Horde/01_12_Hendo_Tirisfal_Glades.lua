@@ -275,11 +275,11 @@ B Skinning Knife|ACTIVE|405|M|70.05,58.45|Z|1458; Undercity|L|7005|ITEM|7005|N| 
 T Speak with Anastasia|QID|1881|M|85.13,10.07|Z|1458; Undercity|N|To Anastasia Hartwell in the Magic Quarter.|
 A The Balnir Farmstead|QID|1882|PRE|1881|M|85.13,10.07|Z|1458; Undercity|N|From Anastasia Hartwell.|R|Undead|C|Mage|
 ; --- Paladin
-T Lesson in Divinity|QID|94427|M|65.51,37.69|Z|1458; Undercity|N|To Danitha Morr.|R|Undead|C|Paladin|
-A Lesson in Divinity|QID|94434|M|65.51,37.69|Z|1458; Undercity|N|From Danitha Morr.|R|Undead|C|Paladin|
-C Lesson in Divinity|QID|94434|M|65.51,37.69|Z|1458; Undercity|L|2589 10|N|Gather your linen cloth from the bank or buy it from the AH.|R|Undead|C|Paladin|
-T Lesson in Divinity|QID|94434|M|65.51,37.69|Z|1458; Undercity|N|To Danitha Morr.|R|Undead|C|Paladin|
-A Lesson in Divinity|QID|94435|M|65.51,37.69|Z|1458; Undercity|N|From Danitha Morr.|R|Undead|C|Paladin|
+T A Lesson in Divinity|QID|94427|M|65.51,37.69|Z|1458; Undercity|N|To Danitha Morr.|R|Undead|C|Paladin|
+A A Lesson in Divinity|QID|94434|M|65.51,37.69|Z|1458; Undercity|N|From Danitha Morr.|R|Undead|C|Paladin|
+C A Lesson in Divinity|QID|94434|M|65.51,37.69|Z|1458; Undercity|L|2589 10|N|Gather your linen cloth from the bank or buy it from the AH.|R|Undead|C|Paladin|
+T A Lesson in Divinity|QID|94434|M|65.51,37.69|Z|1458; Undercity|N|To Danitha Morr.|R|Undead|C|Paladin|
+A A Lesson in Divinity|QID|94435|M|65.51,37.69|Z|1458; Undercity|N|From Danitha Morr.|R|Undead|C|Paladin|
 T A Token of Good Faith|QID|95803|M|57.82,91.72|Z|1458; Undercity|N|To Lady Sylvanas Windrunner.|R|Undead|C|Paladin|
 ; --- Priest
 A Touch of Weakness|QID|5658|M|49.28,18.36|Z|1458; Undercity|N|From Aelthalyste in the War Quarter.|R|Undead|C|Priest|
@@ -335,9 +335,9 @@ T At War With The Scarlet Crusade|QID|370|M|60.57,51.77|Z|1420; Tirisfal Glades|
 A At War With The Scarlet Crusade|QID|371|PRE|370|M|60.57,51.77|Z|1420; Tirisfal Glades|N|From Executor Zygand in Brill.|
 R Gunther's Retreat|ACTIVE|357|QO|1|M|68.00,42.10|Z|1420; Tirisfal Glades|N|Make your way to Gunther's Retreat, the island in Brightwater Lake.|
 C The Lich's Identity|QID|357|M|67.97,42.10|Z|1420; Tirisfal Glades|L|2833|N|Loot the Lich's Spellbook from Gunther's Books on the table at his camp site.|
-T Lesson in Divinity|QID|94435|M|22.09,44.73|Z|1420; Tirisfal Glades|N|To Danitha Morr.|R|Undead|C|Paladin|
-A Lesson in Divinity|QID|94436|M|22.09,44.73|Z|1420; Tirisfal Glades|N|From Danitha Morr.|R|Undead|C|Paladin|
-T Lesson in Divinity|QID|94436|M|21.94,44.50|Z|1420; Tirisfal Glades|N|To Deathguard Billmuth.|R|Undead|C|Paladin|
+T A Lesson in Divinity|QID|94435|M|22.09,44.73|Z|1420; Tirisfal Glades|N|To Danitha Morr.|R|Undead|C|Paladin|
+A A Lesson in Divinity|QID|94436|M|22.09,44.73|Z|1420; Tirisfal Glades|N|From Danitha Morr.|R|Undead|C|Paladin|
+T A Lesson in Divinity|QID|94436|M|21.94,44.50|Z|1420; Tirisfal Glades|N|To Deathguard Billmuth.|R|Undead|C|Paladin|
 A Lesson in Divinity|QID|94438|M|21.94,44.50|Z|1420; Tirisfal Glades|N|From Deathguard Billmuth.|R|Undead|C|Paladin|
 R Balnir Farmstead|ACTIVE|356|M|76.09,60.26|Z|1420; Tirisfal Glades|N|Follow the road east until you see it to the north of you.|
 C Tomb Weed|QID|99142|M|58.28,49.82|Z|1420; Tirisfal Glades|N|Loot the Tomb Weed from the fields.|R|Undead|S|
@@ -348,12 +348,12 @@ C Tomb Weed|QID|99142|M|58.28,49.82|Z|1420; Tirisfal Glades|N|Loot the Tomb Weed
 R Crusader Outpost|ACTIVE|371|QO|1;2|M|76.92,56.34|Z|1420; Tirisfal Glades|N|Head north from Balnir Farmstead up into the hills.|
 C At War With The Scarlet Crusade|QID|371|QO|2|M|79.20,54.55|Z|1420; Tirisfal Glades|N|Kill 5 Scarlet Friars.|S|
 K Captain Vachon|ACTIVE|371|QO|1|M|79.20,54.55|Z|1420; Tirisfal Glades|N|Kill Captain Vachon outside outside the tower after clearing the entrance.\n[color=FF0000]NOTE: [/color]Captain Vachon is level 11 and can be difficult for some classes (especially, since he has an add who will heal him). Now is a good time to use your Slumber Sand to crowd control the Friar while you kill Captain Vachon.\nIf you find it difficult to get around the tower from the rear, drop down and work your way around to the front entrance.|U|3434|S|
-T Lesson in Divinity|QID|94438|M|86.77,47.79|Z|1420; Tirisfal Glades|N|T Deathguard Falgan.|R|Undead|C|Paladin|T|Deathguard Falgan|U|6866|
-A Lesson in Divinity|QID|94440|M|86.77,47.79|Z|1420; Tirisfal Glades|N|From Deathguard Falgan.|R|Undead|C|Paladin|
-C Lesson in Divinity|QID|94440|M|79.20,54.55|Z|1420; Tirisfal Glades|N|Murderfy all the Scarlett doods till they drop the Attack Plans.|R|Undead|C|Paladin|S|
+T A Lesson in Divinity|QID|94438|M|86.77,47.79|Z|1420; Tirisfal Glades|N|T Deathguard Falgan.|R|Undead|C|Paladin|T|Deathguard Falgan|U|6866|
+A A Lesson in Divinity|QID|94440|M|86.77,47.79|Z|1420; Tirisfal Glades|N|From Deathguard Falgan.|R|Undead|C|Paladin|
+C A Lesson in Divinity|QID|94440|M|79.20,54.55|Z|1420; Tirisfal Glades|N|Murderfy all the Scarlett doods till they drop the Attack Plans.|R|Undead|C|Paladin|S|
 K Captain Vachon|ACTIVE|371|QO|1|M|79.20,54.55|Z|1420; Tirisfal Glades|N|Kill Captain Vachon outside outside the tower after clearing the entrance.\n[color=FF0000]NOTE: [/color]Captain Vachon is level 11 and can be difficult for some classes (especially, since he has an add who will heal him). Now is a good time to use your Slumber Sand to crowd control the Friar while you kill Captain Vachon.\nIf you find it difficult to get around the tower from the rear, drop down and work your way around to the front entrance.|U|3434|US|
 C At War With The Scarlet Crusade|QID|371|QO|2|M|79.20,54.55|Z|1420; Tirisfal Glades|N|Kill 5 Scarlet Friars.|US|
-C Lesson in Divinity|QID|94440|M|79.20,54.55|Z|1420; Tirisfal Glades|N|Murderfy all the Scarlett doods till they drop the Attack Plans.|R|Undead|C|Paladin|US|
+C A Lesson in Divinity|QID|94440|M|79.20,54.55|Z|1420; Tirisfal Glades|N|Murderfy all the Scarlett doods till they drop the Attack Plans.|R|Undead|C|Paladin|US|
 R Venomweb Vale|ACTIVE|369|QO|1|M|82.20,53.95|Z|1420; Tirisfal Glades|N|Leave Crusader Outpost from the east entrance.|
 C A New Plague|QID|369|M|86.72,51.99|Z|1420; Tirisfal Glades|L|2872 4|ITEM|2872|N|Vicious Night Web Spiders.|T|Vicious Night Web Spider|US|
 C Remnants of War|QID|96898|M|67.43,63.17|Z|1420; Tirisfal Glades|N|Collect the crystal fragments off the ground.|S|
@@ -384,9 +384,9 @@ A At War With The Scarlet Crusade|QID|372|PRE|371|M|60.57,51.77|Z|1420; Tirisfal
 T A New Plague|QID|369|M|59.44,52.39|Z|1420; Tirisfal Glades|N|To Apothecary Johaan.|
 A A New Plague|QID|492|PRE|369|M|59.44,52.39|Z|1420; Tirisfal Glades|N|From Apothecary Johaan.|
 T A New Plague|QID|492|M|61.93,51.40|Z|1420; Tirisfal Glades|N|To the Captured Mountaineer in the basement of the Tavern.|
-T Lesson in Divinity|QID|94440|M|21.94,44.50|Z|1420; Tirisfal Glades|N|To Deathguard Billmuth.|R|Undead|C|Paladin|
-A Lesson in Divinity|QID|94441|M|21.94,44.50|Z|1420; Tirisfal Glades|N|From Deathguard Billmuth.|R|Undead|C|Paladin|
-T Lesson in Divinity|QID|94441|M|22.07,44.72|Z|1420; Tirisfal Glades|N|To Danitha Morr.|R|Undead|C|Paladin|
+T A Lesson in Divinity|QID|94440|M|21.94,44.50|Z|1420; Tirisfal Glades|N|To Deathguard Billmuth.|R|Undead|C|Paladin|
+A A Lesson in Divinity|QID|94441|M|21.94,44.50|Z|1420; Tirisfal Glades|N|From Deathguard Billmuth.|R|Undead|C|Paladin|
+T A Lesson in Divinity|QID|94441|M|22.07,44.72|Z|1420; Tirisfal Glades|N|To Danitha Morr.|R|Undead|C|Paladin|
 T Tomb Weed|QID|99142|M|58.28,49.82|Z|1420; Tirisfal Glades|N|To Junior Apothecary Holland.|R|Undead|
 R Scarlet Watch Post|ACTIVE|372|M|79.30,28.40|Z|1420; Tirisfal Glades|N|Go northeast to the Scarlet Crusade camp east of the lake.\n[color=FF0000]NOTE: [/color]You can either follow the road around or go cross country through the hills.|
 C At War With The Scarlet Crusade|QID|372|QO|1;2|M|79.50,25.91|Z|1420; Tirisfal Glades|N|Kill Captain Melrache and his bodyguards inside the tower.\n[color=FF0000]NOTE: [/color]As you approach the tower, it's best to pull the mobs singly.\n \nIf you wait, one of each pair will start to wander, allowing pull them singly. Make sure you clear ALL around the tower before proceeding further.\nCrowd control one of the bodyguards (Slumber Sand if you stll have some).\n \nBe quick as the mobs respawn rather quickly.|U|3434|
