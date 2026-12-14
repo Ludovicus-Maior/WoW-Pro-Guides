@@ -9,20 +9,7 @@ WoWPro:GuideLevels(guide, 12, 20)
 WoWPro:GuideNextGuide(guide, 'ClassicAlliance1925')
 WoWPro:GuideSteps(guide, function () return [[
 
-; -- Paladin Lv 12 Class quest cont.
-A The Tome of Divinity|QID|1645|AVAILABLE|3000|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge in the Mystic Ward (on the upper deck).|C|Paladin|R|Dwarf|
-A The Tome of Divinity|QID|1646|AVAILABLE|3000|M|PLAYER|CC|N|Use the book you were just given to start the quest.|U|6916|C|Paladin|R|Dwarf|O|
-T The Tome of Divinity|QID|1646|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge in the Mystic Ward.|C|Paladin|R|Dwarf|
-A The Tome of Divinity|QID|1647|PRE|1646|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge.|C|Paladin|R|Dwarf|
-T The Tome of Divinity|QID|1647|M|21.40,53.40;42.60,84.20|Z|1455;Ironforge|CC|N|To John Turner pathing between the two waypoints.|C|Paladin|R|Dwarf|
-A The Tome of Divinity|QID|1648|PRE|1647|M|PLAYER|Z|1455;Ironforge|CC|N|From John Turner.|C|Paladin|R|Dwarf|
-C Linen Cloth|QID|1648|M|PLAYER|Z|1455;Ironforge|CC|L|2589 10|N|Beg, borrow, or steal the Linen Cloth.|C|Paladin|R|Dwarf|
-T The Tome of Divinity|QID|1648|M|21.40,53.40;42.60,84.20|Z|1455;Ironforge|CC|N|To John Turner pathing between the two waypoints.|C|Paladin|R|Dwarf|
-A The Tome of Divinity|QID|1778|PRE|1648|M|PLAYER|Z|1455;Ironforge|CC|N|From John Turner.|C|Paladin|R|Dwarf|
-T The Tome of Divinity|QID|1778|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge in the Mystic Ward.|C|Paladin|R|Dwarf|
-A The Tome of Divinity|QID|1779|PRE|1778|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge.|C|Paladin|R|Dwarf|
-T The Tome of Divinity|QID|1779|M|23.54,8.31|Z|1455;Ironforge|N|To Muiredon Battleforge just behind you.|C|Paladin|R|Dwarf|
-A The Tome of Divinity|QID|1783|PRE|1779|M|23.54,8.31|Z|1455;Ironforge|N|From Muiredon Battleforge.|C|Paladin|R|Dwarf|
+N Ironforge|QID|96394|M|33.67,48.37|Z|1455; Ironforge|N|This guide begins in Ironforge.|
 
 A The Restless Dead|QID|96394|M|33.67,48.37|Z|1455; Ironforge|N|From Afadra Dunwall. Go to the throne room and then down into Old Ironforge.|DUNGEON|
 A Important Heirlooms|QID|96403|M|32.68,44.15|Z|1455; Ironforge|N|From Thom Filch.|DUNGEON|
@@ -113,12 +100,17 @@ T Filthy Paws|QID|307|M|24.77,18.39|Z|1432;Loch Modan|N|To Mountaineer Stormpike
 C Thelsamar Blood Sausages|QID|418|M|32.28,31.08|Z|1432;Loch Modan|CN|QO|1;2;3|N|Finish this quest now.|US|
 T Rat Catching|QID|416|M|34.8,47.1|Z|1432;Loch Modan|N|To Mountaineer Kadrell.|
 T Thelsamar Blood Sausages|QID|418|M|34.8,49.3|Z|1432;Loch Modan|N|To Vidra Hearthstove inside Stoutlager Inn.|
-F Stormwind|ACTIVE|1338|M|33.94,50.95|Z|1432;Loch Modan|TZ|Stormwind City|N|Fly to Stormwind from Thelsamar.|
+F Stormwind|ACTIVE|1338|M|33.94,50.95|Z|1432;Loch Modan|TZ|Stormwind City|N|Fly to Stormwind from Thelsamar.|TAXI|Stormwind|
+
+F Ironforge|ACTIVE|1338|M|33.94,50.95|Z|1432;Loch Modan|N|Fly to Ironforge from Thelsamar.|TAXI|-Stormwind|
+R Deeprun Tram|ACTIVE|1338|M|76.83,51.28|Z|1455; Ironforge|N|Go to Tinker Town and zone into the Deeprun Tram.|TAXI|-Stormwind|
+R Stormwind City|ACTIVE|1338|N|Take the tram to Stormwind.|TAXI|-Stormwind|
 
 T Dungar Longdrink|QID|6261|M|71.29,72.23|Z|1453; Stormwind City|N|To Dungar Longdrink.|
 A Return to Lewis|QID|6285|PRE|6261|M|71.29,72.23|Z|1453; Stormwind City|N|From Dungar Longdrink.|
 A Humble Beginnings|QID|399|M|57.75,47.86|Z|1453; Stormwind City|N|From Baros Alexston, in Cathedral Square.|
 T Stormpike's Order|QID|1338|M|64.63,37.26|Z|1453; Stormwind City|N|To Furen Longbeard, in the Dwarven District.|
+f Stormwind City|ACTIVE|1338|M|71.29,72.23|Z|1453; Stormwind City|N|Grab the Stormwind Flight path.|TAXI|-Stormwind|
 R Elwynn Forest|ACTIVE|6285|M|32.03,49.18|Z|1429; Elwynn Forest|N|Make your way to the front gate.|
 A Bounty on Murlocs|QID|46|M|73.97,72.18|Z|1429; Elwynn Forest|N|From Guard Thomas at the east Elwynn bridge.|PRE|39|
 

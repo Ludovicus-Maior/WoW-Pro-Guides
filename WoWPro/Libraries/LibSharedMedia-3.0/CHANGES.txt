@@ -1,9 +1,28 @@
 ------------------------------------------------------------------------
-r181 | funkehdude | 2026-10-10 15:15:08 +0000 (Sat, 10 Oct 2026) | 1 line
+r189 | funkehdude | 2026-12-08 14:21:32 +0000 (Tue, 08 Dec 2026) | 1 line
 Changed paths:
-   M /trunk/.luacheckrc
    M /trunk/LibSharedMedia-3.0/LibSharedMedia-3.0.lua
 
-Convert to a soft error for now
+Allow .WAV sound files, apparently WoW supports them
+------------------------------------------------------------------------
+r188 | funkehdude | 2026-12-08 14:16:07 +0000 (Tue, 08 Dec 2026) | 1 line
+Changed paths:
+   M /trunk/LibSharedMedia-3.0.toc
+
+Bump toc
+------------------------------------------------------------------------
+r187 | elkano | 2026-11-25 19:56:29 +0000 (Wed, 25 Nov 2026) | 1 line
+Changed paths:
+   M /trunk/LibSharedMedia-3.0/LibSharedMedia-3.0.lua
+
+removed game's "AR HeiUHK BD" font again as it's not available on Classic flavours
+------------------------------------------------------------------------
+r186 | elkano | 2026-11-09 11:01:43 +0000 (Mon, 09 Nov 2026) | 2 lines
+Changed paths:
+   M /trunk/LibSharedMedia-3.0/LibSharedMedia-3.0.lua
+   M /trunk/LibSharedMedia-3.0.toc
+
+- add TOC category
+- add game's "AR HeiUHK BD" font
 ------------------------------------------------------------------------
 
