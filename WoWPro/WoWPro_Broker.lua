@@ -531,6 +531,8 @@ function WoWPro.LoadGuideReal()
         WoWPro:dbp("Resetting Guide "..GID.." due to upgrade.  Forgetting skipped steps.")
         WoWProCharDB.Guide[GID].completion =  {}
         WoWProCharDB.Guide[GID].skipped =  {}
+        WoWProCharDB.Guide[GID].restrictionSources = nil
+        WoWProCharDB.Guide[GID].restrictionStates = nil
         WoWProCharDB.Guide[GID].Version = WoWPro.Version
     end
 
@@ -539,6 +541,8 @@ function WoWPro.LoadGuideReal()
         WoWPro:Print("Manual reset of Guide "..GID..".")
         WoWProCharDB.Guide[GID].completion =  {}
         WoWProCharDB.Guide[GID].skipped =  {}
+        WoWProCharDB.Guide[GID].restrictionSources = nil
+        WoWProCharDB.Guide[GID].restrictionStates = nil
         WoWProCharDB.Guide[GID].Version = WoWPro.Version
     end
 
@@ -4002,6 +4006,7 @@ function WoWPro.OrderSteps(update)
     -- Wipe completion/skipped to limit errors, let the broker deal with it.
     WoWProCharDB.Guide[WoWProDB.char.currentguide].completion = {}
     WoWProCharDB.Guide[WoWProDB.char.currentguide].skipped = {}
+    WoWPro.ClearRestrictionStates(WoWProCharDB.Guide[WoWProDB.char.currentguide], true, true)
     if update then
         WoWPro:UpdateGuide("WoWPro.OrderSteps")
     end
