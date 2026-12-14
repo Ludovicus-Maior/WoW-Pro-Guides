@@ -627,6 +627,7 @@ WoWPro.RegisterEventHandler("QUEST_GREETING", function(event, ...)
     end)
 
 WoWPro.RegisterEventHandler("QUEST_FINISHED", function(event, ...)
+    WoWPro.ClearQuestReportContexts()
     WoWPro.QuestDialogActive = nil
     WoWPro.QuestCount = nil
     WoWPro.QuestStep = nil
