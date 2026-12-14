@@ -1,7 +1,7 @@
 --@curseforge-project-slug: libsharedmedia-3-0@
 --[[
 Name: LibSharedMedia-3.0
-Revision: $Revision: 181 $
+Revision: $Revision: 189 $
 Author: Elkano (elkano@gmx.de)
 Inspired By: SurfaceLib by Haste/Otravi (troeks@gmail.com)
 Website: https://www.curseforge.com/wow/addons/libsharedmedia-3-0
@@ -10,7 +10,7 @@ Dependencies: LibStub, CallbackHandler-1.0
 License: LGPL v2.1
 ]]
 
-local MAJOR, MINOR = "LibSharedMedia-3.0", 12000004 -- 12.0.0 v4 / increase manually on changes
+local MAJOR, MINOR = "LibSharedMedia-3.0", 12000005 -- 12.0.0 v5 / increase manually on changes
 local lib = LibStub:NewLibrary(MAJOR, MINOR)
 
 if not lib then return end
@@ -94,14 +94,16 @@ lib.DefaultMedia.border = "None"
 if not lib.MediaTable.font then lib.MediaTable.font = {} end
 local SML_MT_font = lib.MediaTable.font
 --[[
-All font files are currently in all clients, the following table depicts which font supports which charset as of 5.0.4
-Fonts were checked using langcover.pl from DejaVu fonts (http://sourceforge.net/projects/dejavu/) and FontForge (http://fontforge.org/)
+All font files are currently in all clients, the following table depicts which font supports which charset
+Fonts used to be checked using langcover.pl from DejaVu fonts (http://sourceforge.net/projects/dejavu/) and FontForge (http://fontforge.org/)
+Later https://fontdrop.info/ and https://hyperglot.rosettatype.com/ were used.
 latin means check for: de, en, es, fr, it, pt
 
 file                name                            latin   koKR    ruRU    zhCN    zhTW
 2002.ttf            2002                            X       X       X       -       -
 2002B.ttf           2002 Bold                       X       X       X       -       -
 ARHei.ttf           AR CrystalzcuheiGBK Demibold    X       -       X       X       X
+arheiuhk_bd.ttf     AR HeiUHK BD                    x       -       X       X       X       (only on mainline)
 ARIALN.TTF          Arial Narrow                    X       -       X       -       -
 ARKai_C.ttf         AR ZhongkaiGBK Medium (Combat)  X       -       X       X       X
 ARKai_T.ttf         AR ZhongkaiGBK Medium           X       -       X       X       X
@@ -110,7 +112,7 @@ bHEI01B.ttf         AR Heiti2 Bold B5               -       -       -       -   
 bKAI00M.ttf         AR Kaiti Medium B5              -       -       -       -       X
 bLEI00D.ttf         AR Leisu Demi B5                -       -       -       -       X
 FRIZQT__.TTF        Friz Quadrata TT                X       -       -       -       -
-FRIZQT___CYR.TTF    FrizQuadrataCTT                 x       -       X       -       -
+FRIZQT___CYR.TTF    FrizQuadrataCTT                 X       -       X       -       -
 K_Damage.TTF        YDIWingsM                       -       X       X       -       -
 K_Pagetext.TTF      MoK                             X       X       X       -       -
 MORPHEUS.TTF        Morpheus                        X       -       -       -       -
@@ -118,9 +120,6 @@ MORPHEUS_CYR.TTF    Morpheus                        X       -       X       -   
 NIM_____.ttf        Nimrod MT                       X       -       X       -       -
 SKURRI.TTF          Skurri                          X       -       -       -       -
 SKURRI_CYR.TTF      Skurri                          X       -       X       -       -
-
-WARNING: Although FRIZQT___CYR is available on western clients, it doesn't support special European characters e.g. é, ï, ö
-Due to this, we cannot use it as a replacement for FRIZQT__.TTF
 ]]
 
 if locale == "koKR" then
@@ -139,6 +138,7 @@ elseif locale == "zhCN" then
     SML_MT_font["伤害数字"] = [[Fonts\ARKai_C.ttf]]
     SML_MT_font["默认"]     = [[Fonts\ARKai_T.ttf]]
     SML_MT_font["聊天"]     = [[Fonts\ARHei.ttf]]
+    -- SML_MT_font["AR HeiUHK BD"]                     = [[Fonts\arheiuhk_bd.TTF]]
 --
     lib.DefaultMedia["font"] = "默认" -- someone from zhCN please adjust if needed
 --
@@ -149,6 +149,7 @@ elseif locale == "zhTW" then
     SML_MT_font["聊天"]     = [[Fonts\bHEI01B.ttf]]
     SML_MT_font["傷害數字"] = [[Fonts\bKAI00M.ttf]]
     SML_MT_font["預設"]     = [[Fonts\bLEI00D.ttf]]
+    -- SML_MT_font["AR HeiUHK BD"]                     = [[Fonts\arheiuhk_bd.TTF]]
 --
     lib.DefaultMedia["font"] = "預設" -- someone from zhTW please adjust if needed
 
@@ -158,6 +159,7 @@ elseif locale == "ruRU" then
     SML_MT_font["2002"]                             = [[Fonts\2002.TTF]]
     SML_MT_font["2002 Bold"]                        = [[Fonts\2002B.TTF]]
     SML_MT_font["AR CrystalzcuheiGBK Demibold"]     = [[Fonts\ARHei.TTF]]
+    -- SML_MT_font["AR HeiUHK BD"]                     = [[Fonts\arheiuhk_bd.TTF]]
     SML_MT_font["AR ZhongkaiGBK Medium (Combat)"]   = [[Fonts\ARKai_C.TTF]]
     SML_MT_font["AR ZhongkaiGBK Medium"]            = [[Fonts\ARKai_T.TTF]]
     SML_MT_font["Arial Narrow"]                     = [[Fonts\ARIALN.TTF]]
@@ -176,6 +178,7 @@ else
     SML_MT_font["2002"]                             = [[Fonts\2002.TTF]]
     SML_MT_font["2002 Bold"]                        = [[Fonts\2002B.TTF]]
     SML_MT_font["AR CrystalzcuheiGBK Demibold"]     = [[Fonts\ARHei.TTF]]
+    -- SML_MT_font["AR HeiUHK BD"]                     = [[Fonts\arheiuhk_bd.TTF]]
     SML_MT_font["AR ZhongkaiGBK Medium (Combat)"]   = [[Fonts\ARKai_C.TTF]]
     SML_MT_font["AR ZhongkaiGBK Medium"]            = [[Fonts\ARKai_T.TTF]]
     SML_MT_font["Arial Narrow"]                     = [[Fonts\ARIALN.TTF]]
@@ -249,8 +252,8 @@ do
         mediatype = mediatype:lower()
         if mediatype == lib.MediaType.FONT then
             if not IsKnownFile(data) then -- Reject fonts that don't exist
-                --error(("%s: Attempt to register a font that doesn't exist ('%s')"):format(MAJOR, data))
-                geterrorhandler()(("%s: Attempt to register a font that doesn't exist ('%s')"):format(MAJOR, data))
+                --error(("%s: Attempt to register an invalid font ('%s')"):format(MAJOR, data))
+                geterrorhandler()(("%s: Attempt to register an invalid font ('%s')"):format(MAJOR, data))
                 return false
             end
             if (langmask and band(langmask, LOCALE_MASK) == 0) or not (langmask or locale_is_western) then
@@ -260,17 +263,21 @@ do
         end
         if type(data) == "string" and (mediatype == lib.MediaType.BACKGROUND or mediatype == lib.MediaType.BORDER or mediatype == lib.MediaType.STATUSBAR or mediatype == lib.MediaType.SOUND) then
             if not IsKnownFile(data) then -- Reject files that don't exist
-                --error(("%s: Attempt to register a file that doesn't exist ('%s')"):format(MAJOR, data))
-                geterrorhandler()(("%s: Attempt to register a file that doesn't exist ('%s')"):format(MAJOR, data))
+                --error(("%s: Attempt to register an invalid file ('%s')"):format(MAJOR, data))
+                geterrorhandler()(("%s: Attempt to register an invalid file ('%s')"):format(MAJOR, data))
                 return false
             end
             local path = data:lower()
             if not path:find("^interface") then
                 -- files accessed via path only allowed from interface folder
+                --error(("%s: The media path must start with 'interface' ('%s')"):format(MAJOR, data))
+                geterrorhandler()(("%s: The media path must start with 'interface' ('%s')"):format(MAJOR, data))
                 return false
             end
-            if mediatype == lib.MediaType.SOUND and not (path:find(".ogg", nil, true) or path:find(".mp3", nil, true)) then
-                -- only ogg and mp3 are valid sounds
+            if mediatype == lib.MediaType.SOUND and not (path:find(".ogg", nil, true) or path:find(".mp3", nil, true) or path:find(".wav", nil, true)) then
+                -- valid sounds: .mp3, .ogg, .wav
+                --error(("%s: Sound files must end in .ogg or .mp3 or .wav ('%s')"):format(MAJOR, data))
+                geterrorhandler()(("%s: Sound files must end in .ogg or .mp3 or .wav ('%s')"):format(MAJOR, data))
                 return false
             end
         end
