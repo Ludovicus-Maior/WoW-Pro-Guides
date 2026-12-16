@@ -1281,7 +1281,7 @@ local function createMainConfig()
                                 order = 3,
                                 type = "toggle",
                                 name = L["Quest Difference Reports"],
-                                desc = L["Highlight possible quest differences and offer a copyable Discord report. Nothing is sent automatically. This setting applies to all characters."],
+                                desc = L["Highlight possible quest differences and offer a copyable Discord report. Nothing is sent automatically. This setting applies to all characters. To report an objective problem, open Current Guide and click the step icon."],
                                 width = "full",
                                 get = function() return WoWProDB.global.questDifferenceReports == true end,
                                 set = function(_, val)
@@ -2175,6 +2175,7 @@ local function createRankConfig()
                     set = function(info,val) WoWProDB.profile.rank = val
                         if WoWProDB.char.currentguide and WoWProCharDB.Guide[WoWProDB.char.currentguide] then
                             WoWProCharDB.Guide[WoWProDB.char.currentguide].skipped = {}
+                            WoWPro.ClearRestrictionStates(WoWProCharDB.Guide[WoWProDB.char.currentguide], false, true)
                         end
                         WoWPro.UpdateGuide("Config: GRank") end,
                     width = "full"
@@ -2190,6 +2191,7 @@ local function createRankConfig()
                     set = function(info,val) WoWProCharDB.Rank[1] = val
                         if WoWProDB.char.currentguide and WoWProCharDB.Guide[WoWProDB.char.currentguide] then
                             WoWProCharDB.Guide[WoWProDB.char.currentguide].skipped = {}
+                            WoWPro.ClearRestrictionStates(WoWProCharDB.Guide[WoWProDB.char.currentguide], false, true)
                         end
                         WoWPro.UpdateGuide("Config: TRank") end,
                     width = "full"
@@ -2225,6 +2227,7 @@ local function createRankConfig()
                     set = function(info,val) WoWProDB.profile[name.."rank"] = val
                         if WoWProDB.char.currentguide and WoWProCharDB.Guide[WoWProDB.char.currentguide] then
                             WoWProCharDB.Guide[WoWProDB.char.currentguide].skipped = {}
+                            WoWPro.ClearRestrictionStates(WoWProCharDB.Guide[WoWProDB.char.currentguide], false, true)
                         end
                         WoWPro.UpdateGuide("Config: mRank") end,
                     width = "full"
