@@ -25,7 +25,7 @@ A A Good Friend|QID|4495|M|60.90,41.97|Z|1438;Teldrassil|N|From Dirania Silversh
 
 r Sell|ACTIVE|458|M|59.31,41.09|Z|1438;Teldrassil|N|Sell your trash to Keina in Aldrassil.|
 
-A The Goddess Provides|QID|97979|M|59.19,40.52|Z|1438; Teldrassil|N|From Shandra upstairs in the building.|
+A The Goddess Provides|QID|97979|PRE|456|M|59.19,40.52|Z|1438; Teldrassil|N|From Shandra upstairs in the building.|
 C The Goddess Provides|QID|97979|M|59.19,40.52|Z|1438; Teldrassil|N|Cast your racial abilities, Shadowmeld and Elune's Light.|
 T The Goddess Provides|QID|97979|M|59.19,40.52|Z|1438; Teldrassil|N|To Shandra upstairs in the building.|
 
@@ -39,10 +39,10 @@ T Verdant Sigil|QID|3120|M|58.62,40.29|Z|1438;Teldrassil|N|To Mardant Strongoak.
 = Level 2 Training|ACTIVE|458|M|PLAYER|CC|N|Do your level 2 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|2|
 
 K The Balance of Nature|QID|457|QO|1;2|M|61.08,34.71|Z|1438;Teldrassil|N|Kill any Mangy Nightsabers and Thistle Boars you come across.\n[color=FF0000]NOTE: [/color]Young Thistle Boars do not count.|S|
-R Shadowglen Moonwell|ACTIVE|77574|QO|1|M|59.93,33.08|Z|1438;Teldrassil|N|Exit the building (if you haven't yet) and run north to the Moonwell.|BUFF|419308^419307|C|Priest|
+R Shadowglen Moonwell|ACTIVE|77574|QO|1|M|59.93,33.08|Z|1438;Teldrassil|N|Exit the building (if you haven't yet) and run north to the Moonwell.|C|Priest|BUFF|419308^419307|
 T The Woodland Protector|QID|458|M|57.73,45.23|Z|1438;Teldrassil|N|To Tarindrella.|
 A The Woodland Protector|QID|459|PRE|458|M|57.73,45.23|Z|1438;Teldrassil|N|From Tarindrella.|
-A Nature's Call|QID|97977|M|57.73,45.23|Z|1438;Teldrassil|N|From Tarindrella.|
+A Nature's Call|QID|97977|PRE|458|M|57.73,45.23|Z|1438;Teldrassil|N|From Tarindrella.|
 
 C Nature's Call|QID|97977|M|55.91,45.79|Z|1438;Teldrassil|N|Loot Gnarlpine Totem's off the ground.|S|
 C The Woodland Protector|QID|459|M|55.91,45.79|Z|1438;Teldrassil|L|3297 8|ITEM|3297|N|Grell found in camps along the east mountains.|T|Grell|
@@ -53,7 +53,7 @@ L Level 3|AVAILABLE|916|N|Grind until you're within 5 bubbles of level 3|LVL|2;-
 T The Woodland Protector|QID|459|M|57.73,45.23|Z|1438;Teldrassil|N|To Tarindrella.|
 T Nature's Call|QID|97977|M|57.73,45.23|Z|1438;Teldrassil|N|To Tarindrella.|
 A Webwood Venom|QID|916|M|57.81,41.65|Z|1438;Teldrassil|N|From Gilshalan Windwalker.|LVL|3|
-C Webwood Venom|QID|916|M|56.80,29.20|Z|1438;Teldrassil|L|5166 10|ITEM|5166|N|Webwood Spiders found in the northwest corner of Shadowglen.|S|QO|1|
+C Webwood Venom|QID|916|QO|1|M|56.80,29.20|Z|1438;Teldrassil|L|5166 10|ITEM|5166|N|Webwood Spiders found in the northwest corner of Shadowglen.|S|
 T A Good Friend|QID|4495|M|54.60,32.99|Z|1438;Teldrassil|N|To Iverron, in the alcove before the cave entrance.|
 A A Friend in Need|QID|3519|PRE|4495|M|54.60,32.99|Z|1438;Teldrassil|N|From Iverron.|
 
@@ -63,12 +63,12 @@ r Sell/Repair|AVAILABLE|3521|M|59.31,41.09|Z|1438;Teldrassil|N|Clear some bag sp
 
 T A Friend in Need|QID|3519|M|60.90,41.97|Z|1438;Teldrassil|N|To Dirania Silvershine.|
 A Iverron's Antidote|QID|3521|PRE|3519|M|60.90,41.96|Z|1438;Teldrassil|N|From Dirania Silvershine.|
-C Hyacinth Mushrooms|QID|3521|M|55.43,39.30|Z|1438;Teldrassil|L|10639 7|ITEM|10639|N|Grell/Grellkin\nThey are purple/brown and found at the base of the trees.|S|QO|1|
-C Moonpetal Lily|QID|3521|M|57.69,37.59|Z|1438;Teldrassil|L|10641 4|N|You'll find plenty at the lake behind Aldrassil.|QO|2|
-C Webwood Ichor|QID|3521|M|56.80,31.60|Z|1438;Teldrassil|L|10640|ITEM|10640|N|Webwood Spiders found in the northwest corner of Shadowglen.|QO|3|
-C Webwood Venom|QID|916|M|56.80,29.20|Z|1438;Teldrassil|L|5166 10|ITEM|5166|N|Webwood Spiders found in the northwest corner of Shadowglen and inside the Shadowthread Cave.|US|QO|1|
+C Hyacinth Mushrooms|QID|3521|QO|1|M|55.43,39.30|Z|1438;Teldrassil|L|10639 7|ITEM|10639|N|Grell/Grellkin\nThey are purple/brown and found at the base of the trees.|S|
+C Moonpetal Lily|QID|3521|QO|2|M|57.69,37.59|Z|1438;Teldrassil|L|10641 4|N|You'll find plenty at the lake behind Aldrassil.|
+C Webwood Ichor|QID|3521|QO|3|M|56.80,31.60|Z|1438;Teldrassil|L|10640|ITEM|10640|N|Webwood Spiders found in the northwest corner of Shadowglen.|
+C Webwood Venom|QID|916|QO|1|M|56.80,29.20|Z|1438;Teldrassil|L|5166 10|ITEM|5166|N|Webwood Spiders found in the northwest corner of Shadowglen and inside the Shadowthread Cave.|US|
 K The Balance of Nature|ACTIVE|457|QO|1;2|M|61.08,34.71|Z|1438;Teldrassil|N|Kill any Mangy Nightsabers and Thistle Boars you come across.\n[color=FF0000]NOTE: [/color]Young Thistle Boars do not count.|US|
-C Hyacinth Mushrooms|QID|3521|M|55.43,39.30|Z|1438;Teldrassil|L|10639 7|ITEM|10639|N|Grell/Grellkin\nThey are purple/brown and found at the base of the trees.|US|QO|1|
+C Hyacinth Mushrooms|QID|3521|QO|1|M|55.43,39.30|Z|1438;Teldrassil|L|10639 7|ITEM|10639|N|Grell/Grellkin\nThey are purple/brown and found at the base of the trees.|US|
 
 L Level 4|ACTIVE|916|N|Grind until you're at least halfway level 4.|LVL|3;-680|
 
@@ -79,7 +79,7 @@ r Sell/Repair|AVAILABLE|3522|M|59.31,41.09|Z|1438;Teldrassil|N|Sell/repair at Ke
 A Webwood Egg|QID|917|PRE|916|M|57.81,41.65|Z|1438;Teldrassil|N|From Gilshalan Windwalker.|
 T The Balance of Nature|QID|457|M|58.69,44.27|Z|1438;Teldrassil|N|To Conservator Ilthalaine.|
 
-N Skinning or Herbalism|ACTIVE|3521|M|59.85,41.34;59.85,41.34|Z|1438;Teldrassil|N|If you're interested, grab Herbalism or Skinning.\n[color=FF0000]NOTE: [/color]Manually check this step off if you wish.|CN|
+N Skinning or Herbalism|ACTIVE|3521|M|59.85,41.34;59.85,41.34|CN|Z|1438;Teldrassil|N|If you're interested, grab Herbalism or Skinning.\n[color=FF0000]NOTE: [/color]Manually check this step off if you wish.|
 
 B Skinning Knife|ACTIVE|3521|M|59.53,40.92|CN|Z|1438;Teldrassil|L|7005|N|You'll need to buy this from Lyrai if you picked up Skinning.|P|Skinning;393;0+1|
 
@@ -94,7 +94,7 @@ C Amidst the Shadowed Webs|QID|77575|QO|1|M|56.7,31.7|Z|1438;Teldrassil|N|any we
 K Githyiss the Vile Hunt|AVAILABLE|97236|M|56.65,25.74|Z|1438;Teldrassil|L|277190|N|Kill Githyiss who is guarding the eggs and loot his fang.|S|
 C Webwood Egg|QID|917|M|56.66,29.33;56.87,27.24;55.72,25.12;56.65,25.74|CS|Z|1438;Teldrassil|L|5167|N|Loot one of the eggs from the ground.\n[color=FF0000]NOTE: [/color]Take the middle path and go left. The right path is just a longer route to the same location. The left path is a dead-end with a drop to the same location as the other two.|
 K Githyiss the Vile Hunt|AVAILABLE|97236|M|56.65,25.74|Z|1438;Teldrassil|L|277190|N|Kill Githyiss who is guarding the eggs and loot his fang.|US|
-A Fang of Githyiss|QID|97236|M|PLAYER|N|Right click on the Fang of Githyiss in your inventory to accept the quest.|O|U|277190|
+A Fang of Githyiss|QID|97236|M|PLAYER|N|Right click on the Fang of Githyiss in your inventory to accept the quest.|U|277190|O|
 H Shadowglen|ACTIVE|917|M|58.54,44.64|Z|1438;Teldrassil|N|Hearth out of the cave.|
 T Webwood Egg|QID|917|M|57.81,41.65|Z|1438;Teldrassil|N|To Gilshalan Windwalker.|
 T Fang of Githyiss|QID|97236|M|57.81,41.65|Z|1438;Teldrassil|N|To Gilshalan Windwalker.|
@@ -106,14 +106,14 @@ A Crown of the Earth|QID|921|PRE|920|M|59.06,39.44|Z|1438;Teldrassil|N|From Tena
 r Sell/Repair|ACTIVE|921|M|59.31,41.09|Z|1438;Teldrassil|N|Sell/repair at Keina.|
 
 R Shadowglen Moonwell|ACTIVE|921|QO|1|M|59.86,33.40|CC|Z|1438;Teldrassil|N|Head back down the ramp to the bottom (if you haven't yet) and run north to the Moonwell.|
-C Crown of the Earth|ACTIVE|921|QO|1|M|59.88,33.33|Z|1438;Teldrassil|N|Use the Crystal Phial at the moonwell.|U|5185|NC|
+C Crown of the Earth|QO|1|ACTIVE|921|M|59.88,33.33|Z|1438;Teldrassil|N|Use the Crystal Phial at the moonwell.|U|5185|NC|
 
 L Level 5|ACTIVE|921|N|Grind until you're within 3.5 bubbles of level 5.|LVL|4;-340|
 
 T Crown of the Earth|QID|921|M|57.64,41.70;59.06,39.44|CS|Z|1438;Teldrassil|N|To Tenaron Stormgrip at the top of the tree.|
 A Crown of the Earth|QID|928|PRE|921|M|59.06,39.44|Z|1438;Teldrassil|N|From Tenaron Stormgrip.|
 A The Adventurer|QID|96630|PRE|921|M|59.06,39.44|Z|1438;Teldrassil|N|From Lost Journal.|
-A In Favor of Elune|QID|5622|M|59.18,40.45|CC|Z|1438;Teldrassil|N|Grab your class quest before you go.|C|Priest|LVL|5|
+A In Favor of Elune|QID|5622|M|59.18,40.45|CC|Z|1438;Teldrassil|N|Grab your class quest before you go.|LVL|5|C|Priest|
 
 A Dolanaar Delivery|QID|2159|M|61.16,47.64|Z|1438;Teldrassil|N|From Porthannius, on the road to Dolanaar|
 A Zenn's Bidding|QID|488|M|60.43,56.25|Z|1438;Teldrassil|N|From Zenn Foulhoof.\n[color=FF0000]NOTE: [/color]If he is a frog, wait up to 1 minute (another player has just done a later stage of the quest).|
@@ -121,21 +121,21 @@ A Zenn's Bidding|QID|488|M|60.43,56.25|Z|1438;Teldrassil|N|From Zenn Foulhoof.\n
 ;--- Camping 101
 T The Adventurer|QID|96630|M|57.59,56.67|Z|1438; Teldrassil|N|To Lyreena Duskblade.|
 A The Great Outdoors|QID|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|
-C The Great Outdoors|ACTIVE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|/Sit next to the campfire for 1 minute to complete the quest.|QO|1|
+C The Great Outdoors|QO|1|ACTIVE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|/Sit next to the campfire for 1 minute to complete the quest.|
 T The Great Outdoors|QID|96606|M|57.59,56.67|Z|1438; Teldrassil|N|To Lyreena Duskblade.|
 
-A Camping 101: Cooking|QID|96634|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|
-A Camping 101: First Aid|QID|97942|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|First Aid;129|SPELL|First Aid; 3273; Flip|IZ|Teldrassil|
-A Camping 101: Fishing|QID|97943|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Fishing;356|SPELL|Fishing; 7620; Flip|IZ|Teldrassil|
-A Camping 101: Herbalism|QID|97944|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Herbalism;182|SPELL|Herbalism; 2366; Flip|IZ|Teldrassil|
-A Camping 101: Skinning|QID|97949|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Skinning;393|SPELL|Skinning; 8613; Flip|IZ|Teldrassil|
-A Camping 101: Mining|QID|97948|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Mining;186|SPELL|Mining; 2575; Flip|IZ|Teldrassil|
-A Camping 101: Alchemy|QID|97938|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Alchemy;171|SPELL|Alchemy; 2259; Flip|IZ|Teldrassil|
-A Camping 101: Leatherworking|QID|97946|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Leatherworking;165|SPELL|Leatherworking; 2108; Flip|IZ|Teldrassil|
-A Camping 101: Blacksmithing|QID|97939|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Blacksmithing;164|SPELL|Blacksmithing; 2018; Flip|IZ|Teldrassil|
-A Camping 101: Enchanting|QID|97940|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Enchanting;333|SPELL|Enchanting; 7411; Flip|IZ|Teldrassil|
-A Camping 101: Engineering|QID|97941|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Engineering;202|SPELL|Engineering; 4036; Flip|IZ|Teldrassil|
-A Camping 101: Tailoring|QID|97950|PRE|96606|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Tailoring;197|SPELL|Tailoring; 3908; Flip|IZ|Teldrassil|
+A Camping 101: Cooking|QID|96634|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|
+A Camping 101: First Aid|QID|97942|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|First Aid;129|SPELL|First Aid; 3273; Flip|IZ|Teldrassil|
+A Camping 101: Fishing|QID|97943|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Fishing;356|SPELL|Fishing; 7620; Flip|IZ|Teldrassil|
+A Camping 101: Herbalism|QID|97944|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Herbalism;182|SPELL|Herbalism; 2366; Flip|IZ|Teldrassil|
+A Camping 101: Skinning|QID|97949|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Skinning;393|SPELL|Skinning; 8613; Flip|IZ|Teldrassil|
+A Camping 101: Mining|QID|97948|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Mining;186|SPELL|Mining; 2575; Flip|IZ|Teldrassil|
+A Camping 101: Alchemy|QID|97938|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Alchemy;171|SPELL|Alchemy; 2259; Flip|IZ|Teldrassil|
+A Camping 101: Leatherworking|QID|97946|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Leatherworking;165|SPELL|Leatherworking; 2108; Flip|IZ|Teldrassil|
+A Camping 101: Blacksmithing|QID|97939|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Blacksmithing;164|SPELL|Blacksmithing; 2018; Flip|IZ|Teldrassil|
+A Camping 101: Enchanting|QID|97940|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Enchanting;333|SPELL|Enchanting; 7411; Flip|IZ|Teldrassil|
+A Camping 101: Engineering|QID|97941|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Engineering;202|SPELL|Engineering; 4036; Flip|IZ|Teldrassil|
+A Camping 101: Tailoring|QID|97950|PRE|95998^96101^96604^96605^96606^96607^96608|M|57.59,56.67|Z|1438; Teldrassil|N|From Lyreena Duskblade.|P|Tailoring;197|SPELL|Tailoring; 3908; Flip|IZ|Teldrassil|
 
 A The Sisterhood of Elune|QID|98391|M|55.57,56.79|Z|1438; Teldrassil|N|From Laurna Morninglight.|
 
@@ -144,7 +144,7 @@ A The Emerald Dreamcatcher|QID|2438|M|55.58,56.95|Z|1438;Teldrassil|N|From Tallo
 A Twisted Hatred|QID|932|M|55.58,56.95|Z|1438;Teldrassil|N|From Tallonkai Swiftroot.|
 
 = Apprentice First Aid|ACTIVE|2159|M|55.29,56.82|Z|1438;Teldrassil|N|If you want to learn First Aid, now is your chance from Byancie, inside the building on the lowest floor.|P|First Aid;129;0;true|
-= Professions|ACTIVE|2159|M|PLAYER|CC|N|This is a good time to consider your professions. If this is your first character you may want two gathering professions to make more money. The Herbalist and Alchemist Trainers are on the southern side of town. If you want Skinning, Leather Working or Mining, I highly recommend that you wait until after the next circuit (or you'll have one heck of a detour to take). All of the others are in Darnassus.\n[color=FF0000]NOTE: [/color]Manually check this step off if you wish.|S|IZ|Dolanaar|
+= Professions|ACTIVE|2159|M|PLAYER|CC|N|This is a good time to consider your professions. If this is your first character you may want two gathering professions to make more money. The Herbalist and Alchemist Trainers are on the southern side of town. If you want Skinning, Leather Working or Mining, I highly recommend that you wait until after the next circuit (or you'll have one heck of a detour to take). All of the others are in Darnassus.\n[color=FF0000]NOTE: [/color]Manually check this step off if you wish.|IZ|Dolanaar|S|
 
 h Dolanaar|ACTIVE|2159|M|55.62,59.79|Z|1438;Teldrassil|N|Set your Hearthstone to Dolanaar.|
 T Dolanaar Delivery|QID|2159|M|55.62,59.79|Z|1438;Teldrassil|N|To Innkeeper Keldamyr.|
@@ -217,10 +217,10 @@ r Sell/Repair|ACTIVE|997|M|56.24,59.51|Z|1438;Teldrassil|N|Sell/Repair at one of
 T Denalan's Earth|QID|997|M|60.90,68.50|Z|1438;Teldrassil|N|To Denalan.|
 A Timberling Seeds|QID|918|PRE|997|M|60.90,68.50|Z|1438;Teldrassil|N|From Denalan.\n[color=FF0000]NOTE: [/color]It will take a few moments for this quest to be offerred.|
 A Timberling Sprouts|QID|919|PRE|997|M|60.90,68.50|Z|1438;Teldrassil|N|From Denalan.|
-C Timberling Sprouts|QID|919|M|60.81,65.71;58.11,71.76|CN|Z|1438;Teldrassil|L|5169 12|N|Loot Sprouts from the ground in the area around Lake Al'Ameth.|S|QO|1|
-C Timberling Seeds|QID|918|M|60.81,65.71;58.11,71.76|CN|Z|1438;Teldrassil|L|5168 8|ITEM|5168|N|Timberlings in the area around Lake Al'Ameth.|S|QO|1|
-C Timberling Seeds|QID|918|M|60.81,65.71;58.11,71.76|CN|Z|1438;Teldrassil|L|5168 8|ITEM|5168|N|Timberlings in the area around Lake Al'Ameth.|US|QO|1|
-C Timberling Sprouts|QID|919|M|60.81,65.71;58.11,71.76|CN|Z|1438;Teldrassil|L|5169 12|N|Loot Sprouts from the ground in the area around Lake Al'Ameth.|US|QO|1|
+C Timberling Sprouts|QID|919|QO|1|M|60.81,65.71;58.11,71.76|CN|Z|1438;Teldrassil|L|5169 12|N|Loot Sprouts from the ground in the area around Lake Al'Ameth.|S|
+C Timberling Seeds|QID|918|QO|1|M|60.81,65.71;58.11,71.76|CN|Z|1438;Teldrassil|L|5168 8|ITEM|5168|N|Timberlings in the area around Lake Al'Ameth.|S|
+C Timberling Seeds|QID|918|QO|1|M|60.81,65.71;58.11,71.76|CN|Z|1438;Teldrassil|L|5168 8|ITEM|5168|N|Timberlings in the area around Lake Al'Ameth.|US|
+C Timberling Sprouts|QID|919|QO|1|M|60.81,65.71;58.11,71.76|CN|Z|1438;Teldrassil|L|5169 12|N|Loot Sprouts from the ground in the area around Lake Al'Ameth.|US|
 T Timberling Seeds|QID|918|M|60.90,68.50|Z|1438;Teldrassil|N|To Denalan.|
 T Timberling Sprouts|QID|919|M|60.90,68.50|Z|1438;Teldrassil|N|To Denalan.|
 A Rellian Greenspyre|QID|922|PRE|918|M|60.90,68.50|Z|1438;Teldrassil|N|From Denalan.|
@@ -240,12 +240,12 @@ R Twisted Hatred|ACTIVE|932|QO|1|M|54.59,51.33;53.75,50.59;52.45,49.17;51.57,49.
 
 K Lord Melenas|QID|932|M|51.45,49.91;51.22,50.74|CN|Z|1438;Teldrassil|L|5221|N|Kill and loot Lord Melenas.\n[color=FF0000]NOTE: [/color]He spawns in three places, on the ledge, in the cavern below it, or in an alcove along the tunnel leading to the ledge.\nHe's level 8 and hits very hard for his level, transforming into a cat during the fight. He usually has two adds and will become a cat at some point in the fight. His adds can be pulled single if you do it right.\nIf you're a caster, pull him from max range and use a Severed Voodoo Claw on him. It will reduce his damage a little.|T|Lord Melenas|
 
-H Hearth or Grind|ACTIVE|932|M|55.62,59.79|Z|1438;Teldrassil|N|As most of the mobs you've killed on the way in have respawned by now, use your Hearth or grind your way out.|TZ|Dolanaar|
+H Hearth or Grind|ACTIVE|932|M|55.62,59.79|Z|1438;Teldrassil|TZ|Dolanaar|N|As most of the mobs you've killed on the way in have respawned by now, use your Hearth or grind your way out.|
 
-A The Road to Darnassus|QID|487|M|55.84,58.30|Z|1438;Teldrassil|N|From Moon Priestess Amara.\n[color=FF0000]NOTE: [/color]Only if she's waiting on the road.|S|IZ|Dolanaar|
+A The Road to Darnassus|QID|487|M|55.84,58.30|Z|1438;Teldrassil|N|From Moon Priestess Amara.\n[color=FF0000]NOTE: [/color]Only if she's waiting on the road.|IZ|Dolanaar|S|
 
 T Twisted Hatred|QID|932|M|55.58,56.95|Z|1438;Teldrassil|N|To Tallonkai Swiftroot at the top of the tree.|
-A Twisted Hatred|QID|98403|M|55.58,56.95|Z|1438;Teldrassil|N|From Tallonkai Swiftroot at the top of the tree.|
+A Twisted Hatred|QID|98403|PRE|932|M|55.58,56.95|Z|1438;Teldrassil|N|From Tallonkai Swiftroot at the top of the tree.|
 
 ;B Skinning Knife|ACTIVE|922|M|55.27,57.15|Z|1438;Teldrassil|L|7005|N|If you plan on learning skinning, get your [color=33fff9]Skinning Knife[/color] now from Narret Shadowgrove. Otherwise, you'll have to wait until you get to Darnassus before you can do any skinning.\n[color=FF0000]NOTE: [/color]Manually check this step off if you don't want it.|
 
@@ -270,12 +270,12 @@ A The Temple of the Moon|QID|2519|M|28.99,45.69|Z|1457; Darnassus|N|From Sister 
 A Eyes of the Sentinels|QID|98067|M|39.70,89.25|Z|1457; Darnassus|N|From Sentinel Dalia Sunblade.|
 T The Temple of the Moon|QID|2519|M|36.44,85.83|Z|1457; Darnassus|N|To Priestess A'moora on the top level of the Temple of the Moon.|
 A Tears of the Moon|QID|2518|M|36.44,85.83|Z|1457; Darnassus|N|From Priestess A'moora on the top level of the Temple of the Moon.|
-C Eyes of the Sentinels|QID|98067|M|40.81,43.59|Z|1457; Darnassus|NC|N|Darnassus Bank.|QO|2|U|279378|
+C Eyes of the Sentinels|QID|98067|QO|2|M|40.81,43.59|Z|1457; Darnassus|N|Darnassus Bank.|U|279378|NC|
 T Rellian Greenspyre|QID|922|M|38.24,21.61|Z|1457;Darnassus|N|To Rellian Greenspyre.|
 A Tumors|QID|923|PRE|922|M|38.24,21.61|Z|1457;Darnassus|N|From Rellian Greenspyre.|
-C Eyes of the Sentinels|QID|98067|M|33.55,16.46|Z|1457; Darnassus|NC|N|Cenarion Hold depths entrance.|QO|1|U|279378|
-C Eyes of the Sentinels|QID|98067|M|66.90,15.05|Z|1457; Darnassus|NC|N|Craftsman's Terrace Inn.|QO|3|U|279378|
-C Eyes of the Sentinels|QID|98067|M|88.50,35.40|Z|1457; Darnassus|NC|N|City Gate (on road under the arch).|QO|4|U|279378|
+C Eyes of the Sentinels|QID|98067|QO|1|M|33.55,16.46|Z|1457; Darnassus|N|Cenarion Hold depths entrance.|U|279378|NC|
+C Eyes of the Sentinels|QID|98067|QO|3|M|66.90,15.05|Z|1457; Darnassus|N|Craftsman's Terrace Inn.|U|279378|NC|
+C Eyes of the Sentinels|QID|98067|QO|4|M|88.50,35.40|Z|1457; Darnassus|N|City Gate (on road under the arch).|U|279378|NC|
 T Eyes of the Sentinels|QID|98067|M|39.70,89.25|Z|1457; Darnassus|N|To Sentinel Dalia Sunblade.|
 
 R Teldrassil|ACTIVE|933|M|35.71,54.37|Z|1438;Teldrassil|N|Exit Darnassus.|
@@ -307,41 +307,41 @@ R Exit Ban'ethil Barrow Den|ACTIVE|487|M|44.41,57.81|Z|1438;Teldrassil|N|Follow 
 C Bounty: Gnarlpine Furbolg|QID|490|M|46.21,52.96|Z|1438;Teldrassil|N|Kill and loot the Gnarlpine Ambushers.|US|
 T Bounty: Gnarlpine Furbolg|QID|490|M|40.41,50.74|Z|1438; Teldrassil|N|To Sentinel Shayla Nightbreeze.|
 T The Road to Darnassus|QID|487|M|50.21,53.87;55.74,58.35|CS|Z|1438;Teldrassil|N|To Moon Priestess Amara, patrolling the road to Darnassus.|
-R Dolanaar|ACTIVE|933|M|55.62,59.79|Z|1438;Teldrassil|N|Head towards Dolanaar.|S|LVL|9;-775|
+R Dolanaar|ACTIVE|933|M|55.62,59.79|Z|1438;Teldrassil|N|Head towards Dolanaar.|LVL|9;-775|S|
 L Level 10|ACTIVE|933|M|53.94,58.13|Z|1438;Teldrassil|N|Grind until you're within 2 bubbles of level 10.|LVL|9;-775|
 H Dolanaar|ACTIVE|933|M|55.62,59.79|Z|1438;Teldrassil|N|Hearth back to Dolanaar (or run if you're close enough).|
 
 T Crown of the Earth|QID|933|M|56.15,61.71|Z|1438;Teldrassil|N|To Corithras Moonrage.|
 A Crown of the Earth|QID|7383|PRE|933|M|56.15,61.71|Z|1438;Teldrassil|N|From Corithras Moonrage.|
 ; --- level 10 class quests start from here ---
-= Level 10 Training|AVAILABLE|5925|M|55.94,61.57|Z|1438;Teldrassil|N|Do your level 10 training with Kal.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Druid|LVL|10|IZ|Dolanaar|
-A Heeding the Call|QID|5925|M|55.94,61.57|Z|1438;Teldrassil|N|From Kal.|C|Druid|LVL|10|
-= Level 10 Training|AVAILABLE|1684|M|56.21,59.19|Z|1438;Teldrassil|N|Do your level 10 training with Kyra Windblade.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Warrior|LVL|10|IZ|Dolanaar|
-A Elanaria|QID|1684|M|56.21,59.19|Z|1438;Teldrassil|N|From Kyra Windblade.|C|Warrior|LVL|10|
-= Level 10 Training|AVAILABLE|2241|M|56.37,60.13|Z|1438;Teldrassil|N|Do your level 10 training with Jannok Breezesong.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Rogue|LVL|10|IZ|Dolanaar|
-A The Apple Falls|QID|2241|M|56.37,60.13|Z|1438;Teldrassil|N|From Jannok Breezesong.|C|Rogue|LVL|10|
-= Level 10 Training|AVAILABLE|5629|M|55.56,56.75|Z|1438;Teldrassil|N|Do your level 10 training with Laurna Morninglight.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Priest|LVL|10|IZ|Dolanaar|
-A Returning Home|QID|5629|M|55.56,56.75|Z|1438;Teldrassil|N|From Laurna Morninglight.|C|Priest|LVL|10|
+= Level 10 Training|AVAILABLE|5925|M|55.94,61.57|Z|1438;Teldrassil|N|Do your level 10 training with Kal.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Druid|IZ|Dolanaar|
+A Heeding the Call|QID|5925|M|55.94,61.57|Z|1438;Teldrassil|N|From Kal.|LVL|10|C|Druid|
+= Level 10 Training|AVAILABLE|1684|M|56.21,59.19|Z|1438;Teldrassil|N|Do your level 10 training with Kyra Windblade.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Warrior|IZ|Dolanaar|
+A Elanaria|QID|1684|M|56.21,59.19|Z|1438;Teldrassil|N|From Kyra Windblade.|LVL|10|C|Warrior|
+= Level 10 Training|AVAILABLE|2241|M|56.37,60.13|Z|1438;Teldrassil|N|Do your level 10 training with Jannok Breezesong.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Rogue|IZ|Dolanaar|
+A The Apple Falls|QID|2241|M|56.37,60.13|Z|1438;Teldrassil|N|From Jannok Breezesong.|LVL|10|C|Rogue|
+= Level 10 Training|AVAILABLE|5629|M|55.56,56.75|Z|1438;Teldrassil|N|Do your level 10 training with Laurna Morninglight.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Priest|IZ|Dolanaar|
+A Returning Home|QID|5629|M|55.56,56.75|Z|1438;Teldrassil|N|From Laurna Morninglight.|LVL|10|C|Priest|
 
 ; Race specific Hunter quest, other races have their own versions in their areas.
-= Level 10 Training|AVAILABLE|6063|M|56.68,59.50|Z|1438;Teldrassil|N|Do your level 10 training with Dazalar.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Hunter|LVL|10|IZ|Dolanaar|
-A Taming the Beast|QID|6063|M|56.68,59.50|Z|1438;Teldrassil|N|From Dazalar.|C|Hunter|R|NightElf|LVL|10|
-C Taming the Beast|QID|6063|M|58.85,59.87|Z|1438;Teldrassil|N|Tame a Webwood Lurker by using the rod.|T|Webwood Lurker|U|15921|C|Hunter|R|NightElf|NC|
-T Taming the Beast|QID|6063|M|56.68,59.50|Z|1438;Teldrassil|N|To Dazalar.|C|Hunter|R|NightElf|
-A Taming the Beast|QID|6101|PRE|6063|M|56.68,59.50|Z|1438;Teldrassil|N|From Dazalar.|C|Hunter|R|NightElf|
-C Taming the Beast|QID|6101|M|55.97,71.72|Z|1438;Teldrassil|N|Tame a Nightsaber Stalker.\n[color=FF0000]NOTE: [/color]You'll need to dismiss your current pet before you can tame your next one. Right-click on its portrait and choose Dismiss.|T|Nightsaber Stalker|U|15922|C|Hunter|R|NightElf|NC|
-T Taming the Beast|QID|6101|M|56.68,59.50|Z|1438;Teldrassil|N|To Dazalar.|C|Hunter|R|NightElf|
-A Taming the Beast|QID|6102|PRE|6101|M|56.68,59.50|Z|1438;Teldrassil|N|From Dazalar.|C|Hunter|R|NightElf|
-C Taming the Beast|QID|6102|M|44.01,51.12|Z|1438;Teldrassil|N|Tame a Strigid Screecher.|T|Strigid Screecher|U|15923|C|Hunter|R|NightElf|NC|
-T Taming the Beast|QID|6102|M|56.68,59.50|Z|1438;Teldrassil|N|To Dazalar.|C|Hunter|R|NightElf|
-A Training the Beast|QID|6103|PRE|6102|M|56.68,59.50|Z|1438;Teldrassil|N|From Dazalar.\n[color=FF0000]NOTE: [/color]You can tame your first pet now, but can't feed it yet; we have to go to Darnassus for that.|C|Hunter|R|NightElf|
+= Level 10 Training|AVAILABLE|6063|M|56.68,59.50|Z|1438;Teldrassil|N|Do your level 10 training with Dazalar.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Hunter|IZ|Dolanaar|
+A Taming the Beast|QID|6063|M|56.68,59.50|Z|1438;Teldrassil|N|From Dazalar.|LVL|10|R|NightElf|C|Hunter|
+C Taming the Beast|QID|6063|M|58.85,59.87|Z|1438;Teldrassil|N|Tame a Webwood Lurker by using the rod.|T|Webwood Lurker|U|15921|R|NightElf|C|Hunter|NC|
+T Taming the Beast|QID|6063|M|56.68,59.50|Z|1438;Teldrassil|N|To Dazalar.|R|NightElf|C|Hunter|
+A Taming the Beast|QID|6101|PRE|6063|M|56.68,59.50|Z|1438;Teldrassil|N|From Dazalar.|R|NightElf|C|Hunter|
+C Taming the Beast|QID|6101|M|55.97,71.72|Z|1438;Teldrassil|N|Tame a Nightsaber Stalker.\n[color=FF0000]NOTE: [/color]You'll need to dismiss your current pet before you can tame your next one. Right-click on its portrait and choose Dismiss.|T|Nightsaber Stalker|U|15922|R|NightElf|C|Hunter|NC|
+T Taming the Beast|QID|6101|M|56.68,59.50|Z|1438;Teldrassil|N|To Dazalar.|R|NightElf|C|Hunter|
+A Taming the Beast|QID|6102|PRE|6101|M|56.68,59.50|Z|1438;Teldrassil|N|From Dazalar.|R|NightElf|C|Hunter|
+C Taming the Beast|QID|6102|M|44.01,51.12|Z|1438;Teldrassil|N|Tame a Strigid Screecher.|T|Strigid Screecher|U|15923|R|NightElf|C|Hunter|NC|
+T Taming the Beast|QID|6102|M|56.68,59.50|Z|1438;Teldrassil|N|To Dazalar.|R|NightElf|C|Hunter|
+A Training the Beast|QID|6103|PRE|6102|M|56.68,59.50|Z|1438;Teldrassil|N|From Dazalar.\n[color=FF0000]NOTE: [/color]You can tame your first pet now, but can't feed it yet; we have to go to Darnassus for that.|R|NightElf|C|Hunter|
 
 T Escaping Ban'ethil|QID|99053|M|56.00,59.48|Z|1438; Teldrassil|N|To Sentinel Kyra Starsong.|
 T The Relics of Wakening|QID|483|M|55.96,57.28|Z|1438;Teldrassil|N|To Athridas Bearmantle.|
 A Ursal the Mauler|QID|486|PRE|483|M|55.96,57.28|Z|1438;Teldrassil|N|From Athridas Bearmantle.|
 R Wellspring Lake|ACTIVE|923|QO|1|M|44.36,49.96;43.80,45.97|CC|Z|1438;Teldrassil|N|Run west towards Darnassus and turn north down the hill when you reach the bridge/log.|
 C Tumors|QID|923|QO|1|M|43.58,27.27|Z|1438;Teldrassil|L|5170 5|ITEM|5170|N|Any type of Timberling found in the area around Wellspring River (from the lake to the last waterfall).|S|
-K Blackmoss the Fetid|AVAILABLE|927|ACTIVE|923|M|43.37,27.75|Z|1438;Teldrassil|L|5179|N|A Level 13 rare that spawns on the NE bank of the Wellspring River before the last waterfall. He drops a quest starter.\n[color=FF0000]NOTE: [/color]If he's not there, skip this because he has a 2hr+ respawn timer.|T|Blackmoss the Fetid|IZ|Wellspring River|
+K Blackmoss the Fetid|ACTIVE|923|AVAILABLE|927|M|43.37,27.75|Z|1438;Teldrassil|L|5179|N|A Level 13 rare that spawns on the NE bank of the Wellspring River before the last waterfall. He drops a quest starter.\n[color=FF0000]NOTE: [/color]If he's not there, skip this because he has a 2hr+ respawn timer.|T|Blackmoss the Fetid|IZ|Wellspring River|
 A The Moss-twined Heart|QID|927|M|PLAYER|CC|N|Click on the item to start the quest.|U|5179|O|
 C Tumors|QID|923|QO|1|M|43.58,27.27|Z|1438;Teldrassil|L|5170 5|ITEM|5170|N|Any type of Timberling found in the area around Wellspring River (from the lake to the last waterfall).|US|
 
@@ -369,10 +369,10 @@ H Darnassus|ACTIVE|5931|M|44.15,45.22|Z|1450;Moonglade|N|If your Hearth is on co
 T Back to Darnassus|QID|5931|M|35.36,08.39|Z|1457;Darnassus|N|To Mathrengyl Bearwalker.|C|Druid|
 A Body and Heart|QID|6001|PRE|5931|M|35.36,08.39|Z|1457;Darnassus|N|From Mathrengyl Bearwalker.|C|Druid|
 
-U Tame a Deer|ACTIVE|6103|N|Use the Deer Musk.\n[color=FF0000]NOTE: [/color]The buff lasts 10 minutes.|U|208607|BUFF|421311|C|Hunter|O|
+U Tame a Deer|ACTIVE|6103|N|Use the Deer Musk.\n[color=FF0000]NOTE: [/color]The buff lasts 10 minutes.|U|208607|C|Hunter|BUFF|421311|O|
 C Tame a Deer|QID|6103|N|Target a deer (critter) and use your Tame Beast ability on it.\n[color=FF0000]NOTE: [/color]If you have a pet already, you'll have to dismiss it first.|T|Deer|C|Hunter|BUFF|-421311|NC|
 T Training the Beast|QID|6103|M|40.36,08.59|Z|1457;Darnassus|N|To Jocaste.|C|Hunter|
-= Pet Skills|AVAILABLE|2498|PRE|6103|M|42.47,9.16|Z|1457;Darnassus|N|Walk up the tree, keeping to the left, and learn your pet spells from Silvaria.\n[color=FF0000]NOTE: [/color]Make sure to visit your Pet Trainer every time you visit your class trainer.\n\nManually check this step off to continue.|C|Hunter|
+= Pet Skills|PRE|6103|AVAILABLE|2498|M|42.47,9.16|Z|1457;Darnassus|N|Walk up the tree, keeping to the left, and learn your pet spells from Silvaria.\n[color=FF0000]NOTE: [/color]Make sure to visit your Pet Trainer every time you visit your class trainer.\n\nManually check this step off to continue.|C|Hunter|
 
 T Tumors|QID|923|M|38.24,21.61|Z|1457;Darnassus|N|To Rellian Greenspyre.|
 A Return to Denalan|QID|2498|PRE|923|M|38.24,21.61|Z|1457;Darnassus|N|From Rellian Greenspyre.|
@@ -402,7 +402,7 @@ U Crown of the Earth|ACTIVE|7383|QO|1|M|38.44,34.06|Z|1438;Teldrassil|N|Fill the
 A The Enchanted Glade|QID|937|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
 
 R Wellspring River|ACTIVE|937|M|42.25,28.60|Z|1438;Teldrassil|N|Head to Wellspring river.|
-K Blackmoss the Fetid|AVAILABLE|927|M|43.37,27.75|Z|1438;Teldrassil|N|Blackmoss the Fetid is a Level 13 rare beast that spawns on the NE bank of the Wellspring Lake. If he's not there, skip this quest as he has a 2hr+ respawn timer.|S|IZ|Wellspring River|RARE|
+K Blackmoss the Fetid|AVAILABLE|927|M|43.37,27.75|Z|1438;Teldrassil|RARE|N|Blackmoss the Fetid is a Level 13 rare beast that spawns on the NE bank of the Wellspring Lake. If he's not there, skip this quest as he has a 2hr+ respawn timer.|IZ|Wellspring River|S|
 A The Moss-twined Heart|QID|927|M|43.37,27.75|Z|1438;Teldrassil|N|Click on the Heart to accept the quest.|U|5179|O|
 R Temple of the Moon|ACTIVE|2519|M|38.53,49.50;39.01,77.50;40.50,91.48|CS|Z|1457;Darnassus|N|Enter Temple of the Moon.|
 T The Temple of the Moon|QID|2519|M|40.49,91.51;36.63,85.94|CC|Z|1457;Darnassus|N|To Priestess A'moora (take the ramp up to the second floor).|
@@ -410,7 +410,7 @@ A Tears of the Moon|QID|2518|M|36.63,85.94|Z|1457;Darnassus|N|From Priestess A'm
 C Tears of the Moon|QID|2518|M|48.01,25.11;41.81,25.24;39.15,25.27|CN|Z|1438;Teldrassil|L|8344|ITEM|8344|N|Loot the Silvery Spinnerets from the giant spider named Lady Sathrah\n[color=FF0000]NOTE: [/color]She spawns in multiple locations.|T|Lady Sathrah|
 C Destiny Calls|QID|2242|M|37,21|Z|1438;Teldrassil|N|Stealth up, sneak behind him and pickpocket Sethir's Journal.|C|Rogue|
 C The Enchanted Glade|QID|937|L|5204 6|ITEM|5204|N|Any Harpy around The Oracle Glade.|S|
-A The Shimmering Frond|QID|931|M|34.67,28.75|Z|1438;Teldrassil|N|From the Strange Fronded Plant.\n[color=FF0000]NOTE: [/color]Right-click the glowing tree.|
+A The Shimmering Frond|QID|931|PRE|918|M|34.67,28.75|Z|1438;Teldrassil|N|From the Strange Fronded Plant.\n[color=FF0000]NOTE: [/color]Right-click the glowing tree.|
 C The Enchanted Glade|QID|937|M|33.0,32.0|Z|1438;Teldrassil|L|5204 6|ITEM|5204|N|Any Harpy around The Oracle Glade.|US|
 N Clear the area|AVAILABLE|938|M|31.53,31.61|Z|1438;Teldrassil|N|Clear anything you see in the area. You want nothing alive to get in your way as you do the next quest.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|
 A Mist|QID|938|M|31.53,31.61|Z|1438;Teldrassil|ELITE|N|[color=80FF00]Escort Quest:[/color]\nFrom Mist.\n[color=FF0000]NOTE: [/color]Once accepted, this will start a 9 minute timer.\nIf Mist is not here, someone is already on the quest and you have to wait.|R|Human,NightElf,Dwarf|
@@ -418,10 +418,10 @@ A Mist|QID|938|M|31.53,31.61|Z|1438;Teldrassil|N|[color=CC00FF]QUEST FAILED [/co
 C Mist|QID|938|M|38.32,34.37|Z|1438;Teldrassil|N|Lead Mist to Sentinel Arynia Cloudsbreak.\n[color=FF0000]NOTE: [/color]Mist will follow you, but will not help you fight.|NC|
 T Mist|QID|938|M|38.32,34.37|Z|1438;Teldrassil|N|To Sentinel Arynia Cloudsbreak.|
 T The Enchanted Glade|QID|937|M|38.32,34.37|Z|1438;Teldrassil|N|To Sentinel Arynia Cloudsbreak.|
-A Darkness in the Glade|QID|98392|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
+A Darkness in the Glade|QID|98392|PRE|937|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
 C Darkness in the Glade|QID|98392|M|34.27,27.99;33.20,36.10;35.13,39.17|CS|Z|1438; Teldrassil|N|Kill and loot the quest items from each of 3 named harpies at the waypoints.|
 T Darkness in the Glade|QID|98392|M|38.32,34.37|Z|1438;Teldrassil|N|To Sentinel Arynia Cloudsbreak.|
-A The Oracle Tree|QID|98398|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
+A The Oracle Tree|QID|98398|PRE|98392|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
 T The Oracle Tree|QID|98398|M|36.99,34.10|Z|1438; Teldrassil|N|To Oracle Tree Bark.|
 A Teldrassil|QID|940|PRE|937|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
 L Level 11|ACTIVE|7383|N|Grind until you're within 2 bubbles of level 11.|LVL|10;-650|
@@ -432,7 +432,7 @@ K Vorlus Vilehoof|ACTIVE|1683|QO|1|M|47.22,63.52|Z|1438;Teldrassil|N|Follow the 
 R Dolanaar|ACTIVE|7383|M|47.23,49.56;53.94,58.13|CS|Z|1438;Teldrassil|N|Head back to Dolanaar.|C|-Warrior|
 R Dolanaar|ACTIVE|7383|M|53.94,58.13|CS|Z|1438;Teldrassil|N|Head back to Dolanaar.|C|Warrior|
 T Not Dead Yet|QID|99047|M|55.31,56.80|Z|1438; Teldrassil|N|To Byancie.|
-A The Great Tree Provides|QID|99050|M|55.31,56.80|Z|1438; Teldrassil|N|From Byancie.|
+A The Great Tree Provides|QID|99050|PRE|99047|M|55.31,56.80|Z|1438; Teldrassil|N|From Byancie.|
 r Sell/Repair|ACTIVE|7383|M|56.25,59.25|Z|1438;Teldrassil|N|Sell Junk and Repair.|
 C The Great Tree Provides|QID|99050|N|The Empty Vial and Refreshing Spring Water can be purchased from vendors in town.  Kill and loot Lasher Sproutlings for Dewy Lasher Fronds.|S|
 T Crown of the Earth|QID|7383|M|56.15,61.71|Z|1438;Teldrassil|N|To Corithras Moonrage.|
@@ -445,8 +445,8 @@ T The Moss-twined Heart|QID|927|M|60.90,68.50|Z|1438;Teldrassil|N|To Denalan.|
 A Planting the Heart|QID|941|PRE|927|Z|1438;Teldrassil|N|Plant the Tainted Heart in Denalan's Planter. This will complete the quest.|
 A The Sprouted Fronds|QID|2399|PRE|931|M|60.79,68.58|Z|1438;Teldrassil|N|Click one of the sprouted plants to show this quest.|
 C Gargantuan Tumor|QID|2499|M|53.05,74.49|Z|1438;Teldrassil|L|8136|ITEM|8136|N|Oakenscowl\nLocate him inside the cave at the southwest end of Lake Al'Ameth.\n[color=FF0000]NOTE: [/color]He's a Level 9 elite, but shouldn't be a problem at your level.\nIf you accidentally pull an add or two, just curse him with your Severed Voodoo Claw (if you have charges left) to reduce his damage.|
-R Strange Fruited Plant|AVAILABLE|930|ACTIVE|2499^486|M|51.27,75.74|CC|Z|1438;Teldrassil|N|Go up this path.|
-A The Glowing Fruit|QID|930|M|42.62,76.11|Z|1438;Teldrassil|N|Right-click the glowing plant.|
+R Strange Fruited Plant|ACTIVE|2499^486|AVAILABLE|930|M|51.27,75.74|CC|Z|1438;Teldrassil|N|Go up this path.|
+A The Glowing Fruit|QID|930|PRE|918|M|42.62,76.11|Z|1438;Teldrassil|N|Right-click the glowing plant.|
 K Ursal the Mauler|QID|486|QO|1|M|39.04,80.08|Z|1438;Teldrassil|N|He's level 12 and can be difficult for some classes. Try to single pull him: Watch his patrolling route and clear out a few of the other Furbolgs beforehand. Use your Severed Voodoo Claw to curse him (if you still have charges left) and the fight shouldn't be any problem.|T|Ursal the Mauler|
 L Level 12|ACTIVE|2499|N|Grind until you're within 7 bubbles of level 12.|LVL|11;-2970|
 T Oakenscowl|QID|2499|M|60.90,68.50|Z|1438;Teldrassil|N|To Denalan.\n[color=FF0000]NOTE: [/color]If your hearth is still set for Dolanaar, use it to shorten the distance.|
@@ -456,21 +456,21 @@ C The Great Tree Provides|QID|99050|N|The Empty Vial and Refreshing Spring Water
 r Sell/Repair|ACTIVE|486|M|55.89,59.21|Z|1438;Teldrassil|N|Sell/Repair at one of the vendors.|
 T Ursal the Mauler|QID|486|M|55.96,57.28|Z|1438;Teldrassil|N|To Athridas Bearmantle.|
 T The Great Tree Provides|QID|99050|M|55.31,56.80|Z|1438; Teldrassil|N|To Byancie.|
-A Easing Suffering|QID|99073|M|55.31,56.80|Z|1438; Teldrassil|N|From Byancie.|
+A Easing Suffering|QID|99073|PRE|99050|M|55.31,56.80|Z|1438; Teldrassil|N|From Byancie.|
 T Easing Suffering|QID|99073|M|37.56,36.83|Z|1438; Teldrassil|N|To Sentinel Eralya Leafshadow.|
 
 H Darnassus|ACTIVE|935|M|88.20,35.61|Z|1457;Darnassus|N|Say goodbye to Teldrassil and hearth to Darnassus.\n[color=FF0000]NOTE: [/color]If your hearth is on cooldown, you'll have to foot it all the way there.|
 = Level 12 Training|ACTIVE|935|M|PLAYER|CC|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|IZ|Darnassus|
 T Vorlus Vilehoof|QID|1683|M|57.34,34.66|Z|1457;Darnassus|N|To Elanaria.|C|Warrior|
-A The Shade of Elura|QID|1686|PRE|1683|M|57.34,34.66|Z|1457;Darnassus|N|From Elanaria.\n[color=FF0000]NOTE: [/color]This quest gives a 7.6 dps one hand weapon later.|C|Warrior|O|
+A The Shade of Elura|QID|1686|PRE|1639^1678^1683|M|57.34,34.66|Z|1457;Darnassus|N|From Elanaria.\n[color=FF0000]NOTE: [/color]This quest gives a 7.6 dps one hand weapon later.|C|Warrior|O|
 T Destiny Calls|QID|2242|M|36.99,21.92|Z|1457;Darnassus|N|To Syurna.|C|Rogue|
 R Crown of the Earth|ACTIVE|935|M|34.34,08.80|CC|Z|1457;Darnassus|N|Go to the top of this building.|
 T Crown of the Earth|QID|935|M|34.91,08.82|Z|1457;Darnassus|N|To Arch Druid Fandral Staghelm at the top.|
 T Teldrassil|QID|940|M|34.91,08.82|Z|1457;Darnassus|N|To Arch Druid Fandral Staghelm.|
 A Grove of the Ancients|QID|952|PRE|940|M|34.91,08.82|Z|1457;Darnassus|N|From Arch Druid Fandral Staghelm.\n[color=FF0000]NOTE: [/color]This quest is turned-in in the next guide, Darkshore.|
-A Crown of the Earth|QID|98046|M|34.91,08.82|Z|1457;Darnassus|N|From Arch Druid Fandral Staghelm.|
+A Crown of the Earth|QID|98046|PRE|935|M|34.91,08.82|Z|1457;Darnassus|N|From Arch Druid Fandral Staghelm.|
 T Crown of the Earth|QID|98046|M|40.42,88.50|Z|1457; Darnassus|N|To Lariia.|
-A Crown of the Earth|QID|98065|M|40.42,88.50|Z|1457; Darnassus|N|From Lariia.|
+A Crown of the Earth|QID|98065|PRE|98046|M|40.42,88.50|Z|1457; Darnassus|N|From Lariia.|
 T Tears of the Moon|QID|2518|M|36.63,85.94|Z|1457;Darnassus|N|To Priestess A'moora, upstairs in the Temple of Moon.|
 A Sathrah's Sacrifice|QID|2520|PRE|2518|M|36.63,85.94|Z|1457;Darnassus|N|From Priestess A'moora.|
 T Crown of the Earth|QID|98065|M|39.11,81.44|Z|1457; Darnassus|N|To Tyrande Whisperwind.|

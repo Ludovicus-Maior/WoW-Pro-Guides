@@ -36,9 +36,9 @@ A A Scribbled Letter|QID|92479|PRE|7|M|48.92,41.61|Z|1429; Elwynn Forest|N|From 
 
 A Investigate Echo Ridge|QID|15|PRE|7|M|48.92,41.61|Z|1429; Elwynn Forest|N|From Marshal McBride.|
 T Nibbled-On Book|QID|91741|M|49.51,40.46|Z|1429; Elwynn Forest|N|To Brother Paxton.|
-A Book Inventory|QID|92124|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
+A Book Inventory|QID|92124|PRE|91741|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
 T Book Inventory|QID|92124|M|49.48,40.62|Z|1429; Elwynn Forest|N|To Daniel.|
-A Rascally Rodents|QID|91743|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
+A Rascally Rodents|QID|91743|PRE|92124|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
 
 T Tainted Letter|QID|3105|M|49.87,42.65|Z|1429; Elwynn Forest|N|To Drusilla La Salle outside on the right side of the Abbey.|C|Warlock|
 = Level 2 Training|ACTIVE|15|M|49.86,42.69|Z|1429; Elwynn Forest|N|Do your level 2 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|2|C|Warlock|
@@ -58,7 +58,7 @@ T Consecrated Letter|QID|3101|M|50.43,42.12|Z|1429; Elwynn Forest|N|To Brother S
 A The Stolen Tome|QID|1598|M|49.87,42.65|Z|1429; Elwynn Forest|N|Pick up your class quest from Drusilla La Salle (your class trainer) on the south side of the Abbey before continuing.\n[color=FF0000]NOTE: [/color]This starts your Imp quest.|R|Human|C|Warlock|
 C Investigate Echo Ridge|QID|15|M|48.39,35.52|Z|1429; Elwynn Forest|N|Kill The Kobold Workers.\n[color=FF0000]NOTE: [/color]The Workers are much larger than the Vermin and have orange glows on their weapons.|T|Kobold Worker|
 C Brotherhood of Thieves|QID|18|M|54.60,41.90|Z|1429; Elwynn Forest|L|752 12|ITEM|752|N|Defias Thugs.|S|
-C The Stolen Tome|ACTIVE|1598|QO|1|M|56.68,43.96|Z|1429; Elwynn Forest|N|Locate the Tome on the ground by the tent at their camp.\n[color=FF0000]NOTE: [/color]After clearing an area around the tent, there are three Defias Thugs at the tent that you'll have to pull. When you pull one, the other two will follow shortly after. Focus on killing the one and run to break combat. Rinse and repeat until cleared. They will respawn soon, so do this quickly.\nAsk for help if you can't do it.|C|Warlock|
+C The Stolen Tome|QO|1|ACTIVE|1598|M|56.68,43.96|Z|1429; Elwynn Forest|N|Locate the Tome on the ground by the tent at their camp.\n[color=FF0000]NOTE: [/color]After clearing an area around the tent, there are three Defias Thugs at the tent that you'll have to pull. When you pull one, the other two will follow shortly after. Focus on killing the one and run to break combat. Rinse and repeat until cleared. They will respawn soon, so do this quickly.\nAsk for help if you can't do it.|C|Warlock|
 C Brotherhood of Thieves|QID|18|M|54.60,41.90|Z|1429; Elwynn Forest|L|752 12|ITEM|752|N|Defias Thugs.|US|
 H Northshire Valley|ACTIVE|18|M|PLAYER|Z|1429; Elwynn Forest|N|Hearth back to the Abby.|
 T Brotherhood of Thieves|QID|18|M|48.15,42.95|Z|1429; Elwynn Forest|N|To Deputy Willem.|
@@ -77,28 +77,28 @@ A Skirmish at Echo Ridge|QID|21|PRE|15|M|48.9,41.6|Z|1429; Elwynn Forest|N|From 
 
 T The Stolen Tome|QID|1598|M|49.87,42.65|Z|1429; Elwynn Forest|N|To Drusilla La Salle.|C|Warlock|
 = Demon trainer|ACTIVE|21|PRE|1598|M|50.05,42.69|Z|1429; Elwynn Forest|L|16321|N|Now that you have a demon (imp), you'll need to train it as well by purchasing Grimoires and reading them. Go see Dane Winslow, beside Drusilla, to get started.|C|Warlock|
-= Imp Blood Impact|ACTIVE|21|PRE|1598|M|PLAYER|CC|N|Read the Grimoire to learn the spell.\n[color=FF0000]NOTE: [/color]You must summon your demon in order to train it.|SPELL|Blood Pact;6307|U|16321|O|C|Warlock|
+= Imp Blood Impact|ACTIVE|21|PRE|1598|M|PLAYER|CC|N|Read the Grimoire to learn the spell.\n[color=FF0000]NOTE: [/color]You must summon your demon in order to train it.|U|16321|C|Warlock|SPELL|Blood Pact;6307|O|
 
 C Rascally Rodents|QID|91743|M|48.39,35.52|Z|1429; Elwynn Forest|N|Kill Worker, Laborers, and Vermin and loot the books.|
 T Milly Osworth|QID|3903|M|50.69,39.35|Z|1429; Elwynn Forest|N|To Milly Osworth at the back of the Abbey, near the stable.|
 A Milly's Harvest|QID|3904|PRE|3903|M|50.69,39.35|Z|1429; Elwynn Forest|N|From Milly Osworth.|
 T Rascally Rodents|QID|91743|M|49.51,40.46|Z|1429; Elwynn Forest|N|To Brother Paxton.|
-A Mining Consultant|QID|91745|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
+A Mining Consultant|QID|91745|PRE|91743|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
 r Sell Junk and Repair|ACTIVE|91745|M|47.69,41.42|Z|1429; Elwynn Forest|N|Take this opportunity to sell any junk you may have accumulated with Godric Rothgar.|
 T Mining Consultant|QID|91745|M|47.19,32.23|Z|1429; Elwynn Forest|N|To Kelsey Fargo.|
-A The Big Picture|QID|91752|M|47.19,32.23|Z|1429; Elwynn Forest|N|From Kelsey Fargo.|ELITE|RANK|3|
+A The Big Picture|QID|91752|PRE|91745|M|47.19,32.23|Z|1429; Elwynn Forest|ELITE|N|From Kelsey Fargo.|RANK|3|
 C Skirmish at Echo Ridge|QID|21|M|48.41,29.31|Z|1429; Elwynn Forest|N|Kill the Kobold Laborers found inside Echo Ridge Mine.|T|Kobold Laborer|S|
 K Shinyfinder Narf|ACTIVE|91752|QO|1|M|49.17,27.97|Z|1429; Elwynn Forest|N|Kill Shinyfinder Narf and then loot the Sack.|T|Shinyfinder Narf|
 C Skirmish at Echo Ridge|QID|21|M|48.41,29.31|Z|1429; Elwynn Forest|N|Kill the Kobold Laborers found inside Echo Ridge Mine.|T|Kobold Laborer|US|
 T The Big Picture|QID|91752|M|48.88,41.64|Z|1429; Elwynn Forest|N|To Marshal McBride.|
-A Follow That Kobold!|QID|91758|M|48.88,41.64|Z|1429; Elwynn Forest|N|From Marshal McBride.|
+A Follow That Kobold!|QID|91758|PRE|91752|M|48.88,41.64|Z|1429; Elwynn Forest|N|From Marshal McBride.|
 T Skirmish at Echo Ridge|QID|21|M|48.92,41.61|Z|1429; Elwynn Forest|N|To Marshal McBride.|
 A Report to Goldshire|QID|54|PRE|21|M|48.92,41.61|Z|1429; Elwynn Forest|N|From Marshal McBride.|
-A The Adventurer|QID|96627|M|48.88,41.64|Z|1429; Elwynn Forest|N|From Marshal McBride.|
-C Bounty on Garrick Padfoot|QID|6|M|57.52,48.25|Z|1429; Elwynn Forest|L|182|N|Kill Garrick Padfoot and loot his head.\n[color=FF0000]NOTE: [/color]Focus on killing him before his guard; you can always run away and come back to loot.|T|Garrick Padfoot|
+A The Adventurer|QID|96627|PRE|21|M|48.88,41.64|Z|1429; Elwynn Forest|N|From Marshal McBride.|
+K Garrick Padfoot|ACTIVE|6|M|57.52,48.25|Z|1429; Elwynn Forest|L|182|N|Kill Garrick Padfoot and loot his head.\n[color=FF0000]NOTE: [/color]Focus on killing him before his guard; you can always run away and come back to loot.|T|Garrick Padfoot|
 C Milly's Harvest|QID|3904|M|53.85,48.55|Z|1429; Elwynn Forest|N|Collect Milly's Harvest Buckets from the vineyards.|NC|
 T Follow That Kobold!|QID|91758|M|51.23,40.85|Z|1429; Elwynn Forest|N|To Tordrin Sternblade.|
-A Shhh! We're Hunting Kobolds|QID|91772|M|51.23,40.85|Z|1429; Elwynn Forest|N|From Tordrin Sternblade.|
+A Shhh! We're Hunting Kobolds|QID|91772|PRE|91758|M|51.23,40.85|Z|1429; Elwynn Forest|N|From Tordrin Sternblade.|
 T Milly's Harvest|QID|3904|M|50.69,39.35|Z|1429; Elwynn Forest|N|To Milly Osworth.|
 A Grape Manifest|QID|3905|PRE|3904|M|50.69,39.35|Z|1429; Elwynn Forest|N|From Milly Osworth.|
 T Bounty on Garrick Padfoot|QID|6|M|48.15,42.95|Z|1429; Elwynn Forest|N|To Deputy Willem.|
@@ -106,32 +106,32 @@ T Grape Manifest|QID|3905|M|49.53,41.75;49.47,41.59|CS|Z|1429; Elwynn Forest|N|T
 A Rest and Relaxation|QID|2158|M|45.57,47.75|Z|1429; Elwynn Forest|N|From Falkhaan Isenstrider, in front of the fountain at the entrance to Northshire Valley.|
 
 r Sell and Repair|ACTIVE|3905|M|47.69,41.42|Z|1429; Elwynn Forest|N|Sell and Repair at Godric Rothgar.|
-A In Favor of the Light|QID|5623|M|49.81,39.49|Z|1429; Elwynn Forest|N|Get your level 5 class quest from Priestess Anetta.|R|Human|C|Priest|LVL|5|
+A In Favor of the Light|QID|5623|M|49.81,39.49|Z|1429; Elwynn Forest|N|Get your level 5 class quest from Priestess Anetta.|LVL|5|R|Human|C|Priest|
 C Shhh! We're Hunting Kobolds|QID|91772|M|45.91,51.86|Z|1429; Elwynn Forest|N|Follow the kobold tracks.|U|247970|
 T The Adventurer|QID|96627|M|44.87,63.26|Z|1429; Elwynn Forest|N|To Sam Sarsaparilla.|
 A The Great Outdoors|QID|95998|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|
 C The Great Outdoors|QID|95998|M|44.87,63.26|Z|1429; Elwynn Forest|N|Sit next to the fire using /sit.|
 T The Great Outdoors|QID|95998|M|44.87,63.26|Z|1429; Elwynn Forest|N|To Sam Sarsaparilla.|
 
-A Camping 101: Blacksmithing|QID|97916|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Blacksmithing;164|SPELL|Blacksmithing; 2018; Flip|IZ|Goldshire|
-A Camping 101: Leatherworking|QID|97922|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Leatherworking;165|SPELL|Leatherworking; 2108; Flip|IZ|Goldshire|
-A Camping 101: Alchemy|QID|97915|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Alchemy;171|SPELL|Alchemy; 2259; Flip|IZ|Goldshire|
-A Camping 101: Herbalism|QID|97921|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Herbalism;182|SPELL|Herbalism; 2366; Flip|IZ|Goldshire|
-A Camping 101: Mining|QID|97923|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Mining;186|SPELL|Mining; 2575; Flip|IZ|Goldshire|
-A Camping 101: Tailoring|QID|97925|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Tailoring;197|SPELL|Tailoring; 3908; Flip|IZ|Goldshire|
-A Camping 101: Engineering|QID|97918|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Engineering;202|SPELL|Engineering; 4036; Flip|IZ|Goldshire|
-A Camping 101: Enchanting|QID|97917|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Enchanting;333|SPELL|Enchanting; 7411; Flip|IZ|Goldshire|
-A Camping 101: Skinning|QID|97924|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Skinning;393|SPELL|Skinning; 8613; Flip|IZ|Goldshire|
-A Camping 101: First Aid|QID|97919|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|First Aid;129|SPELL|First Aid; 3273; Flip|IZ|Goldshire|
-A Camping 101: Cooking|QID|96626|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|
-A Camping 101: Fishing|QID|97920|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Fishing;356|SPELL|Fishing; 7620; Flip|IZ|Goldshire|
+A Camping 101: Blacksmithing|QID|97916|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Blacksmithing;164|SPELL|Blacksmithing; 2018; Flip|IZ|Goldshire|
+A Camping 101: Leatherworking|QID|97922|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Leatherworking;165|SPELL|Leatherworking; 2108; Flip|IZ|Goldshire|
+A Camping 101: Alchemy|QID|97915|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Alchemy;171|SPELL|Alchemy; 2259; Flip|IZ|Goldshire|
+A Camping 101: Herbalism|QID|97921|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Herbalism;182|SPELL|Herbalism; 2366; Flip|IZ|Goldshire|
+A Camping 101: Mining|QID|97923|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Mining;186|SPELL|Mining; 2575; Flip|IZ|Goldshire|
+A Camping 101: Tailoring|QID|97925|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Tailoring;197|SPELL|Tailoring; 3908; Flip|IZ|Goldshire|
+A Camping 101: Engineering|QID|97918|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Engineering;202|SPELL|Engineering; 4036; Flip|IZ|Goldshire|
+A Camping 101: Enchanting|QID|97917|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Enchanting;333|SPELL|Enchanting; 7411; Flip|IZ|Goldshire|
+A Camping 101: Skinning|QID|97924|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Skinning;393|SPELL|Skinning; 8613; Flip|IZ|Goldshire|
+A Camping 101: First Aid|QID|97919|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|First Aid;129|SPELL|First Aid; 3273; Flip|IZ|Goldshire|
+A Camping 101: Cooking|QID|96626|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|
+A Camping 101: Fishing|QID|97920|PRE|95998^96101^96604^96605^96606^96607^96608|M|44.87,63.26|Z|1429; Elwynn Forest|N|From Sam Sarsaparilla.|P|Fishing;356|SPELL|Fishing; 7620; Flip|IZ|Goldshire|
 
 A Rough Wolf Pelts|QID|91751|M|46.29,62.18|Z|1429; Elwynn Forest|N|From Helene Peltskinner.|P|Skinning;393|SPELL|Skinning; 8613; Flip|
 C Rough Wolf Pelts|QID|91751|M|46.29,62.18|Z|1429; Elwynn Forest|N|Skin wolves throughout the zone till you finish this..|S!US|
 t Rough Wolf Pelts|QID|91751|M|46.29,62.18|Z|1429; Elwynn Forest|N|To Helene Peltskinner.|IZ|Goldshire|
 T Report to Goldshire|QID|54|M|42.11,65.94|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
 T Shhh! We're Hunting Kobolds|QID|91772|M|42.18,65.88|Z|1429; Elwynn Forest|N|To Marshal Dughan.|
-A Book Return|QID|91775|M|42.18,65.88|Z|1429; Elwynn Forest|N|From Marshal Dughan.|
+A Book Return|QID|91775|PRE|91772|M|42.18,65.88|Z|1429; Elwynn Forest|N|From Marshal Dughan.|
 A The Fargodeep Mine|QID|62|M|42.11,65.94|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 r Sell and Repair|QID|2158|M|41.71,65.79|Z|1429; Elwynn Forest|N|Sell and Repair at Andrew Krighton, inside the metalworks building.|
 A Kobold Candles|QID|60|M|43.32,65.70|Z|1429; Elwynn Forest|N|From William Pestle inside the Inn.|
@@ -181,7 +181,7 @@ T Young Lovers|QID|106|M|29.84,86.00|Z|1429; Elwynn Forest|N|To Tommy Joe Stonef
 A Speak with Gramma|QID|111|PRE|106|M|29.84,86.00|Z|1429; Elwynn Forest|N|From Tommy Joe Stonefield.|
 T Speak with Gramma|QID|111|M|34.94,83.86|Z|1429; Elwynn Forest|N|To Gramma Stonefield, inside the house.|
 A Note to William|QID|107|PRE|111|M|34.94,83.86|Z|1429; Elwynn Forest|N|From Gramma Stonefield.|
-H Goldshire|ACTIVE|107|M|43.77,65.80|Z|1429; Elwynn Forest|N|Use your hearth or run back to Goldshire (depending on how close you are).|TZ|Lion's Pride Inn|
+H Goldshire|ACTIVE|107|M|43.77,65.80|Z|1429; Elwynn Forest|TZ|Lion's Pride Inn|N|Use your hearth or run back to Goldshire (depending on how close you are).|
 T Note to William|QID|107|M|43.32,65.70|Z|1429; Elwynn Forest|N|To William Pestle.|
 A Collecting Kelp|QID|112|PRE|107|M|43.32,65.70|Z|1429; Elwynn Forest|N|From William Pestle.|
 T Kobold Candles|QID|60|M|43.32,65.70|Z|1429; Elwynn Forest|N|To William Pestle.|
@@ -189,7 +189,7 @@ A Shipment to Stormwind|QID|61|PRE|60|M|43.32,65.70|Z|1429; Elwynn Forest|N|From
 T The Fargodeep Mine|QID|62|M|42.11,65.94|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
 A The Jasperlode Mine|QID|76|PRE|62|M|42.11,65.94|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 T Book Return|QID|91775|M|42.16,65.93|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
-A Rare Books|QID|91777|M|42.16,65.93|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
+A Rare Books|QID|91777|PRE|91775|M|42.16,65.93|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 T Gold Dust Exchange|QID|47|M|42.14,67.25|Z|1429; Elwynn Forest|N|To Remy "Two Times".|
 A A Fishy Peril|QID|40|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|LVL|7|
 T A Fishy Peril|QID|40|M|42.11,65.94|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
@@ -214,63 +214,63 @@ C A Net Disaster|QID|99127|M|48.73,65.40|Z|1429; Elwynn Forest|N|Gather the boxs
 C Bottles and Baubles|QID|99143|M|54.32,66.72|Z|1429; Elwynn Forest|N|Collect the junk from this half of the murloc camp.|NC|
 T Bottles and Baubles|QID|99143|M|47.54,62.31|Z|1429; Elwynn Forest|N|To Lee Brown.|
 T A Net Disaster|QID|99127|M|47.54,62.31|Z|1429; Elwynn Forest|N|To Jason Mathers.|
-A Slimy Menace|QID|99128|M|47.54,62.31|Z|1429; Elwynn Forest|N|From Jason Mathers.|
+A Slimy Menace|QID|99128|PRE|99127|M|47.54,62.31|Z|1429; Elwynn Forest|N|From Jason Mathers.|
 C Slimy Menace|QID|99128|M|54.16,65.38|Z|1429; Elwynn Forest|N|Kill all da murlocs needed.|
 T Slimy Menace|QID|99128|M|47.54,62.31|Z|1429; Elwynn Forest|N|To Jason Mathers.|
-A A Man About a Murloc|QID|99129|M|47.54,62.31|Z|1429; Elwynn Forest|N|From Jason Mathers.|
+A A Man About a Murloc|QID|99129|PRE|99128|M|47.54,62.31|Z|1429; Elwynn Forest|N|From Jason Mathers.|
 C Collecting Kelp|QID|112|M|54.1,66.6|Z|1429; Elwynn Forest|L|1256 4|ITEM|1256|N|Any Murloc around Crystal Lake.|US|
 R The Jasperlode Mine|ACTIVE|76|QO|1|M|61.71,53.85;60.53,49.97|CC|Z|1429; Elwynn Forest|N|Enter the mine and go straight.\n[color=FF0000]NOTE: [/color]Do not turn down any side passages.|
-H Goldshire|ACTIVE|76|M|43.77,65.80|Z|1429; Elwynn Forest|N|Use your hearth or run back to Goldshire (depending on how close you are).|TZ|Lion's Pride Inn|
+H Goldshire|ACTIVE|76|M|43.77,65.80|Z|1429; Elwynn Forest|TZ|Lion's Pride Inn|N|Use your hearth or run back to Goldshire (depending on how close you are).|
 T The Jasperlode Mine|QID|76|M|42.1,65.9|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
-A Westbrook Garrison Needs Help!|QID|239|M|42.1,65.9|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
+A Westbrook Garrison Needs Help!|QID|239|PRE|76|M|42.1,65.9|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 T A Man About a Murloc|QID|99129|M|42.14,67.25|Z|1429; Elwynn Forest|N|To Remy "Two Times".|
-A An Enticing Offer|QID|99130|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|
+A An Enticing Offer|QID|99130|PRE|99129|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|
 C An Enticing Offer|QID|99130|M|33.14,85.32|Z|1429; Elwynn Forest|N|As you go collect the materials you need.|
 T An Enticing Offer|QID|99130|M|42.14,67.25|Z|1429; Elwynn Forest|N|To Remy "Two Times".|
-A Baited for Success|QID|99131|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|
+A Baited for Success|QID|99131|PRE|99130|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|
 T Collecting Kelp|QID|112|M|43.32,65.70|Z|1429; Elwynn Forest|N|To William Pestle.|
 A The Escape|QID|114|PRE|112|M|43.32,65.70|Z|1429; Elwynn Forest|N|From William Pestle.\n[color=FF0000]NOTE: [/color]It takes ~10 seconds from completing the previous quest for this one to become available.|
 T Baited for Success|QID|99131|M|47.54,62.31|Z|1429; Elwynn Forest|N|To Jason Mathers.|
 
 ; ---------- LEVEL 10 CLASS QUEST ------------
 ; ** Warrior
-A A Warrior's Training|QID|1638|M|41,65.8|Z|1429; Elwynn Forest|N|From Lyria Du Lac, in Goldshire smithing shop.|C|Warrior|LVL|10|
+A A Warrior's Training|QID|1638|M|41,65.8|Z|1429; Elwynn Forest|N|From Lyria Du Lac, in Goldshire smithing shop.|LVL|10|C|Warrior|
 T A Warrior's Training|QID|1638|M|77.13,53.26|Z|1453; Stormwind City|N|To Harry Burlguard, in the Pig and Whistle Tavern in Old Town.|C|Warrior|
 A Bartleby the Drunk|QID|1639|PRE|1638|M|77.13,53.26|Z|1453; Stormwind City|N|From Harry Burlguard.|C|Warrior|
 T Bartleby the Drunk|QID|1639|M|76.78,52.76|Z|1453; Stormwind City|N|To Bartleby.|C|Warrior|
-A Beat Bartleby|QID|1640|PRE|1639|M|76.78,52.76|Z|1453; Stormwind City|N|From Bartleby.|C|Warrior|
+A Beat Bartleby|QID|1640|PRE|1639^1678^1683|M|76.78,52.76|Z|1453; Stormwind City|N|From Bartleby.|C|Warrior|
 C Beat Bartleby|QID|1640|M|76.78,52.76|Z|1453; Stormwind City|N|Ask him for his mug and a fight ensues.|C|Warrior|
 T Beat Bartleby|QID|1640|M|76.78,52.76|Z|1453; Stormwind City|N|To Bartleby.|C|Warrior|
 A Bartleby's Mug|QID|1665|PRE|1640|M|76.78,52.76|Z|1453; Stormwind City|N|From Bartleby.|C|Warrior|
 T Bartleby's Mug|QID|1665|M|77.13,53.26|Z|1453; Stormwind City|N|To Harry Burlguard.|C|Warrior|
 A Marshal Haggard|QID|1666|PRE|1665|M|77.13,53.26|Z|1453; Stormwind City|N|From Harry Burlguard.|C|Warrior|
-T Marshal Haggard|QID|1666|M|84,69|ITEM|6985|Z|1429; Elwynn Forest|N|(one of 4 weapons to choose from) If this is an upgrade, its probably worth running out of your way to do this now. if not, right click and sticky it to remember for later, when you are headed to Redridge.|C|Warrior|
+T Marshal Haggard|QID|1666|M|84,69|Z|1429; Elwynn Forest|ITEM|6985|N|(one of 4 weapons to choose from) If this is an upgrade, its probably worth running out of your way to do this now. if not, right click and sticky it to remember for later, when you are headed to Redridge.|C|Warrior|
 A Dead-tooth Jack|QID|1667|PRE|1666|M|84,69|Z|1429; Elwynn Forest|N|From Marshal Haggard.|C|Warrior|
 C Dead-tooth Jack|QID|1667|M|89.3,78.8|Z|1429; Elwynn Forest|N|Clear the area, until you have just Jack and one guard. Charge the remaining guard, kill it quick, hamstring Jack and back off, Defensive if you have time and kill him. Loot key, open lockbox, get badge. (quickly due to respawn)|C|Warrior|
 T Dead-tooth Jack|QID|1667|M|84,69|Z|1429; Elwynn Forest|N|To Marshal Haggard.|C|Warrior|
 ; ** Warlock
-A Gakin's Summons|QID|1685|LEAD|1688|M|44.4,66.2|Z|1429; Elwynn Forest|N|From Remen Marcot, in the basement of the Inn.|C|Warlock|LVL|10|
+A Gakin's Summons|QID|1685|LEAD|1688|M|44.4,66.2|Z|1429; Elwynn Forest|N|From Remen Marcot, in the basement of the Inn.|LVL|10|C|Warlock|
 T Gakin's Summons|QID|1685|M|39.18,85.26|Z|1453; Stormwind City|N|To Gakin the Darkbinder, in the basement of an inn, in the Mage Quarter.|C|Warlock|
-A Surena Caledon|QID|1688|PRE|1685|M|39.18,85.26|Z|1453; Stormwind City|N|From Gakin the Darkbinder.|C|Warlock|LVL|10|
+A Surena Caledon|QID|1688|PRE|1685|M|39.18,85.26|Z|1453; Stormwind City|N|From Gakin the Darkbinder.|LVL|10|C|Warlock|
 C Surena Caledon|QID|1688|M|71,80|Z|1429; Elwynn Forest|N|Find, kill and loot Surena Caladon.|T|Surena Caladon|C|Warlock|
 T Surena Caledon|QID|1688|M|39.18,85.26|Z|1453; Stormwind City|N|To Gakin the Darkbinder.|C|Warlock|
-A The Binding|QID|1689|PRE|1688|M|39.18,85.26|Z|1453; Stormwind City|N|From Gakin the Darkbinder.|C|Warlock|LVL|10|
+A The Binding|QID|1689|PRE|1688|M|39.18,85.26|Z|1453; Stormwind City|N|From Gakin the Darkbinder.|LVL|10|C|Warlock|
 C The Binding|QID|1689|M|39.18,84.17|Z|1453; Stormwind City|N|Go down the stairs right behind Gakin.turn right at bottom, down more stairs. right again, down more stairs, left, down most of the way and left again, this last door is easy to miss. Stand on the purple runed summoning circle and use the provided choker to summon a voidwalker then kill it.|U|6928|C|Warlock|
 T The Binding|QID|1689|M|39.18,85.26|Z|1453; Stormwind City|N|To Gakin the Darkbinder.|C|Warlock|
 ; ** Mage
-A Speak with Jennea|QID|1860|M|43.2,66.2|ITEM|9513|Z|1429; Elwynn Forest|N|From Zaldimar Wefhellt.\n[color=FF0000]NOTE: [/color]Rewards a nice 2H staff, so you may want to do it despite it being a bit out of the direct path.|C|Mage|LVL|10|
+A Speak with Jennea|QID|1860|M|43.2,66.2|Z|1429; Elwynn Forest|ITEM|9513|N|From Zaldimar Wefhellt.\n[color=FF0000]NOTE: [/color]Rewards a nice 2H staff, so you may want to do it despite it being a bit out of the direct path.|LVL|10|C|Mage|
 T Speak with Jennea|QID|1860|M|49.54,85.88|Z|1453; Stormwind City|N|To Jennea Cannon, inside the Mage Tower.|C|Mage|
 A Mirror Lake|QID|1861|PRE|1860|M|49.54,85.88|Z|1453; Stormwind City|N|From Jennea Cannon.|C|Mage|
 C Mirror Lake|QID|1861|M|28.6,61.4|Z|1429; Elwynn Forest|N|Go to Mirror Lake, just outside Stormwind, stand under the waterfall and use Jennea's Flask.|U|7207|C|Mage|
 T Mirror Lake|QID|1861|M|49.54,85.88|Z|1453; Stormwind City|N|To Jennea Cannon.|C|Mage|
 ; ** Rogue
-A Seek out SI: 7|QID|2205|M|43.77,65.80|Z|1429; Elwynn Forest|N|From Keryn Sylvius, upstairs in the Goldshire inn.|C|Rogue|LVL|10|
+A Seek out SI: 7|QID|2205|M|43.77,65.80|Z|1429; Elwynn Forest|N|From Keryn Sylvius, upstairs in the Goldshire inn.|LVL|10|C|Rogue|
 T Seek out SI: 7|QID|2205|M|78.48,70.71|Z|1453; Stormwind City|N|To Master Mathias Shaw.|C|Rogue|
 A Snatch and Grab|QID|2206|PRE|2205|M|78.48,70.71|Z|1453; Stormwind City|N|From Master Mathias Shaw.|C|Rogue|
 C Snatch and Grab|QID|2206|M|47,87|Z|1429; Elwynn Forest|L|7298|N|Head south east of Goldshire. As you approach the docks, stealth, then pickpocket the dockmaster. If the weapon isn't an upgrade, you may want to skip or leave this quest until next time you are conveniently in Goldshire.|C|Rogue|
 T Snatch and Grab|QID|2206|M|78.48,70.71|Z|1453; Stormwind City|N|To Master Mathias Shaw.|C|Rogue|
 ; ** Priest
-A Desperate Prayer|QID|5635|M|43.28,65.72|Z|1429; Elwynn Forest|N|From Priestess Josetta.|C|Priest|LVL|10|
+A Desperate Prayer|QID|5635|M|43.28,65.72|Z|1429; Elwynn Forest|N|From Priestess Josetta.|LVL|10|C|Priest|
 T Desperate Prayer|QID|5635|M|49.52,44.60|Z|1453; Stormwind City|N|To High Priestess Laurena in the Cathedral of Light.|C|Priest|
 ; ** Hunter
 A Taming the Beast|QID|94792|M|41.13,66.26|Z|1429; Elwynn Forest|N|From Josephine Carson.|C|Hunter|
@@ -309,7 +309,7 @@ C Downstream|QID|91733|QO|3|M|77.23,86.87|Z|1429; Elwynn Forest|N|Grab the Water
 l Westfall Deed|AVAILABLE|184|M|69.56,77.20|Z|1429; Elwynn Forest|L|1972|ITEM|1972|N|Any Defias Mob in Elwynn Forest.\n[color=FF0000]NOTE: [/color]Don't worry if you don't get this one.|IZ|1429; Elwynn Forest|S!US|
 A Furlbrow's Deed|QID|184|M|PLAYER|CC|N|From the Westfall Deed you just looted.|U|1972|O|
 C Red Linen Goods|QID|83|M|69.56,77.20|Z|1429; Elwynn Forest|L|1019 6|ITEM|1019|N|Defias Bandits in the area.|S|
-C Princess Must Die!|QID|88|M|69.70,79.69|Z|1429; Elwynn Forest|L|1006|ITEM|1006|N|Princess.\n[color=FF0000]NOTE: [/color]She has two guards with her.\nFocus on killing her, break combat, and come back to loot.\n\nAsk for help if you have trouble, or skip this step to move on for now.|T|Princess|
+K Princess|ACTIVE|88|M|69.70,79.69|Z|1429; Elwynn Forest|L|1006|ITEM|1006|N|Princess.\n[color=FF0000]NOTE: [/color]She has two guards with her.\nFocus on killing her, break combat, and come back to loot.\n\nAsk for help if you have trouble, or skip this step to move on for now.|T|Princess|
 C Red Linen Goods|QID|83|M|69.56,77.20|Z|1429; Elwynn Forest|L|1019 6|ITEM|1019|N|Defias Bandits in the area.|US|
 T Downstream|QID|91733|M|76.54,72.01|Z|1429; Elwynn Forest|N|To Ormin Pelford.|
 T Red Linen Goods|QID|83|M|79.46,68.79|Z|1429; Elwynn Forest|N|To Sara Timberlain.|
@@ -327,7 +327,7 @@ C An Enchanting Lesson|QID|91753|M|62.52,55.54|Z|1429; Elwynn Forest|N|You get  
 K Geosculpter Yip|ACTIVE|91777|QO|1|M|60.51,49.86|Z|1429; Elwynn Forest|N|Kill Geosculpter amd loot his book.|US|
 K Mother Fang|ACTIVE|91777|QO|2|M|61.38,47.13|Z|1429; Elwynn Forest|N|Kill Mother Fang and look its book.|US|
 T Delicate Instruments|QID|91723|M|65.03,69.82|Z|1429; Elwynn Forest|N|To Hamish Bergwort.|
-A Delicate Instruments|QID|91724|M|65.03,69.82|Z|1429; Elwynn Forest|N|From Hamish Bergwort.|
+A Delicate Instruments|QID|91724|PRE|91723|M|65.03,69.82|Z|1429; Elwynn Forest|N|From Hamish Bergwort.|
 T An Enchanting Lesson|QID|91753|M|64.86,70.68|Z|1429; Elwynn Forest|N|To Kitta Firewind.|
 T Find the Lost Guards|QID|37|M|72.65,60.33|Z|1429; Elwynn Forest|N|To "A half-eaten body".\n[color=FF0000]NOTE: [/color]There is no '?' over the body.|
 A Discover Rolf's Fate|QID|45|PRE|37|M|72.65,60.33|Z|1429; Elwynn Forest|N|From A half-eaten body.|
@@ -344,9 +344,9 @@ A Deliver Thomas' Report|QID|39|PRE|71|M|73.97,72.18|Z|1429; Elwynn Forest|N|Fro
 T Protect the Frontier|QID|52|M|73.97,72.18|Z|1429; Elwynn Forest|N|To Guard Thomas.|
 A Report to Gryan Stoutmantle|QID|109|M|73.97,72.18|Z|1429; Elwynn Forest|N|From Guard Thomas.|
 T Rare Books|QID|91777|M|49.57,40.40|Z|1429; Elwynn Forest|N|Run back to Northshire Valley and turn in to Brother Paxton.|
-H Goldshire|QID|39|M|43.77,65.95|Z|1429; Elwynn Forest|N|Hearth back to Goldshire (or run if your hearthstone is on cooldown).|TZ|Lion's Pride Inn|
+H Goldshire|QID|39|M|43.77,65.95|Z|1429; Elwynn Forest|TZ|Lion's Pride Inn|N|Hearth back to Goldshire (or run if your hearthstone is on cooldown).|
 T Deliver Thomas' Report|QID|39|M|42.1,65.9|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
-A Cloth and Leather Armor|QID|59|M|42.1,65.9|PRE|39|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
+A Cloth and Leather Armor|QID|59|PRE|39|M|42.1,65.9|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 A Elmore's Task|QID|1097|M|41.71,65.55|Z|1429; Elwynn Forest|N|From Smith Argus.|
 R The Maclure Vineyards|ACTIVE|114|M|39.89,85.86|Z|1429; Elwynn Forest|N|Head south out of Goldshire to the Vineyards.|
 T The Escape|QID|114|M|43.16,89.63|Z|1429; Elwynn Forest|N|To Maybell Maclure.|
@@ -356,7 +356,7 @@ R Forest's Edge|AVAILABLE|176|M|28.79,77.94|Z|1429; Elwynn Forest|N|Follow the r
 T Westbrook Garrison Needs Help!|QID|239|M|24.24,74.45|Z|1429; Elwynn Forest|N|To Deputy Rainer.|
 A Riverpaw Gnoll Bounty|QID|11|PRE|239|M|24.24,74.45|Z|1429; Elwynn Forest|N|From Deputy Rainer.|
 A WANTED: "Hogger"|QID|176|M|24.55,74.67;24.52,74.65|CN|Z|1429; Elwynn Forest|ELITE|N|[color=FF8000]Elite: [/color]\nThis quest is available from either Wanted Posters in Westbrook Garrison; the one on the road to the tower or the one in front of the tower.|
-l Gold Pickup Schedule|AVAILABLE|123|M|26.00,89.60|Z|1429; Elwynn Forest|L|1307|ITEM|1307|N|Gruff Swiftbite (a rare mob the spawns around Forest's Edge).\n[color=FF0000]NOTE: [/color]There is a low 1% drop rate from Hogger and Riverpaws.\nSkip if you can't find him.|T|Gruff|S!US|IZ|Forest's Edge|
+l Gold Pickup Schedule|AVAILABLE|123|M|26.00,89.60|Z|1429; Elwynn Forest|L|1307|ITEM|1307|N|Gruff Swiftbite (a rare mob the spawns around Forest's Edge).\n[color=FF0000]NOTE: [/color]There is a low 1% drop rate from Hogger and Riverpaws.\nSkip if you can't find him.|T|Gruff|IZ|Forest's Edge|S!US|
 A The Collector|QID|123|M|PLAYER|CC|N|From the Gold Pickup Schedule you just looted.|U|1307|O|
 C WANTED: "Hogger"|QID|176|M|26.31,93.44|Z|1429; Elwynn Forest|L|1931|ITEM|1931|N|Hogger.\n[color=FF0000]NOTE: [/color]This Level 11 Elite has a multiple spawn points.\nGroup up with whomever is around, or skip this step to move on.|IZ|1429; Elwynn Forest|S!US|
 C Riverpaw Gnoll Bounty|QID|11|M|26.10,87.50|Z|1429; Elwynn Forest|L|782 8|ITEM|782|N|Any Riverpaw Gnoll in Forest's Edge.|
@@ -373,46 +373,46 @@ A Manhunt|QID|147|PRE|123|M|42.11,65.94|Z|1429; Elwynn Forest|N|From Marshall Du
 = Level 12 Training|ACTIVE|109|M|41.09,66.26|Z|1429; Elwynn Forest|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|C|Hunter|
 = Level 12 Training|ACTIVE|109|M|41.03,65.76|Z|1429; Elwynn Forest|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|C|Warrior|
 
-A Tome of Divinity|QID|2998|M|41.07,66.05|Z|1429; Elwynn Forest|N|To Duthorian Rall, inside Cathedral of Light.|C|Paladin|R|Human|
-= Level 12 Training|ACTIVE|2998|M|41.07,66.06|Z|1429; Elwynn Forest|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Paladin|
-T Tome of Divinity|QID|2998|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall, inside Cathedral of Light.|C|Paladin|R|Human|
-N Accept the blue ? quest from Duthorian. He gives you a book to start the next quest.|AVAILABLE|1642|C|Paladin|R|Human|
-A The Tome of Divinity|QID|1642|PRE|2998|M|50.47,47.48|Z|1453; Stormwind City|U|6775|N|From item given you by Duthorian Rall or randomly dropped.|C|Paladin|R|Human|
-T The Tome of Divinity|QID|1642|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall.|C|Paladin|R|Human|
-A The Tome of Divinity|QID|1643|M|50.47,47.48|Z|1453; Stormwind City|N|From Duthorian Rall.|PRE|1642|C|Paladin|R|Human|
-T The Tome of Divinity|QID|1643|M|63.84,72.20|Z|1453; Stormwind City|N|To Stephanie Turner in the Trade District.|C|Paladin|R|Human|
-A The Tome of Divinity|QID|1644|M|63.84,72.20|Z|1453; Stormwind City|N|From Stephanie Turner.|PRE|1643|C|Paladin|R|Human|
-C The Tome of Divinity|QID|1644|L|2589 10|N|Acquire 10 linen cloth if you don't have it.|C|Paladin|R|Human|
-T The Tome of Divinity|QID|1644|M|63.84,72.20|Z|1453; Stormwind City|N|To Stephanie Turner.|C|Paladin|R|Human|
-A The Tome of Divinity|QID|1780|M|63.84,72.20|Z|1453; Stormwind City|N|From Stephanie Turner.|PRE|1644|C|Paladin|R|Human|
-T The Tome of Divinity|QID|1780|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall.|C|Paladin|R|Human|
-A The Tome of Divinity|QID|1781|M|50.47,47.48|Z|1453; Stormwind City|N|From Duthorian Rall.|PRE|1780|C|Paladin|R|Human|
-T The Tome of Divinity|QID|1781|M|49.53,44.99|Z|1453; Stormwind City|N|To Gazin Tenorm, up at the altar.|C|Paladin|R|Human|
-A The Tome of Divinity|QID|1786|M|49.53,44.99|Z|1453; Stormwind City|N|From Gazin Tenorm.|PRE|1781|C|Paladin|R|Human|
-A Bounty on Murlocs|QID|46|M|73.97,72.18|Z|1429; Elwynn Forest|N|From Guard Thomas at the east Elwynn bridge.|PRE|39|C|Paladin|R|Human|
-T Cloth and Leather Armor|QID|59|M|79.46,68.79|Z|1429; Elwynn Forest|N|To Sara Timberlain in Eastvale Logging Camp.|C|Paladin|R|Human|
-R Stone Cairn Lake|ACTIVE|1786|M|74.45,56.74|Z|1429; Elwynn Forest|N|Head to hills on the west side of the island in the middle of Stone Cairn Lake.|C|Paladin|R|Human|
-C Bounty on Murlocs|QID|46|M|77.29,58.83|Z|1429; Elwynn Forest|L|780 8|N|Kill murlocs until you collect the torn fins needed.|S|C|Paladin|R|Human|
-C The Tome of Divinity|QID|1786|M|72.59,51.41|Z|1429; Elwynn Forest|U|6866|NC|T|Henze Faulk|N|Target Henze, who is on a mound of dirt, and use the holy symbol on him.|C|Paladin|R|Human|
-T The Tome of Divinity|QID|1786|M|72.59,51.41|Z|1429; Elwynn Forest|N|To Henze Faulk.|C|Paladin|R|Human|
-A The Tome of Divinity|QID|1787|M|72.59,51.41|Z|1429; Elwynn Forest|N|From Henze Faulk.|PRE|1786|C|Paladin|R|Human|
-C The Tome of Divinity|QID|1787|M|74.03,51.84|Z|1429; Elwynn Forest|N|Kill the wizards on the isle with you. The notes should drop pretty quickly.|C|Paladin|R|Human|
-R Stone Cairn Lake|ACTIVE|46|M|75.95,59.58|Z|1429; Elwynn Forest|N|Return to the southern shoreline of Stone Cairn Lake.|C|Paladin|R|Human|
-C Bounty on Murlocs|QID|46|M|77.29,58.83|Z|1429; Elwynn Forest|L|780 8|N|Kill murlocs until you collect the torn fins needed.|US|C|Paladin|R|Human|
-T Bounty on Murlocs|QID|46|M|73.97,72.18|Z|1429; Elwynn Forest|N|To Guard Thomas.|C|Paladin|R|Human|
-K Morgan the Collector|ACTIVE|147|M|70.97,80.49|Z|1429; Elwynn Forest|QO|1|T|Morgan the Collector|N|Kill and loot Morgan the Collector. You will find him inside the small house. He is accompanied by two other NPCs which aggro at the same time.|C|Paladin|R|Human|
-l Croaky's Head|AVAILABLE|91740|M|76.48,87.46|Z|1429; Elwynn Forest|L|247826|ITEM|247826|ELITE|T|Croaky|RANK|3|C|Paladin|R|Human|
-A Croaky's Head|QID|91740|M|PLAYER|CC|N|From Croaky's head you just looted.|U|247826|O|C|Paladin|R|Human|
-l Elmpaw's Head|AVAILABLE|91746|M|84.73,84.88|Z|1429; Elwynn Forest|L|247862|ITEM|247862|ELITE|T|Elmpaw|RANK|3|C|Paladin|R|Human|
-A Elmpaw's Head|QID|91746|M|PLAYER|CC|N|From Elmpaw's Head you just looted.|U|247862|O|C|Paladin|R|Human|
-T Croaky's Head|QID|91740|M|84.70,79.30|Z|1429; Elwynn Forest|N|To Merell Ross in the tower.|C|Paladin|R|Human|
-H Goldshire|ACTIVE|91746|M|PLAYER|Z|1429; Elwynn Forest|N|Hearth back to Goldshire.|C|Paladin|R|Human|
-T Manhunt|QID|147|M|42.1,65.9|Z|1429; Elwynn Forest|N|To Marshall Dughan in Goldshire.|C|Paladin|R|Human|
-T Elmpaw's Head|QID|91746|M|46.29,62.26|Z|1429; Elwynn Forest|N|To Helene Peltskinner.|C|Paladin|R|Human|
-T The Tome of Divinity|QID|1787|M|49.53,44.99|Z|1453; Stormwind City|N|To Gazin Tenorm, back in Stormwind.|C|Paladin|R|Human|
-A The Tome of Divinity|QID|1788|PRE|1787|M|49.53,44.99|Z|1453; Stormwind City|N|To Gazin Tenorm.|C|Paladin|R|Human|
-T The Tome of Divinity|QID|1788|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall.|C|Paladin|R|Human|
-R Elwynn Forest|ACTIVE|147|M|32.03,49.18|Z|1429; Elwynn Forest|N|Make your way to the front gate.|C|Paladin|R|Human|
+A Tome of Divinity|QID|2998|M|41.07,66.05|Z|1429; Elwynn Forest|N|To Duthorian Rall, inside Cathedral of Light.|R|Human|C|Paladin|
+= Level 12 Training|ACTIVE|2998|M|41.07,66.06|Z|1429; Elwynn Forest|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|R|Human|C|Paladin|
+T Tome of Divinity|QID|2998|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall, inside Cathedral of Light.|R|Human|C|Paladin|
+N Accept the blue ? quest from Duthorian. He gives you a book to start the next quest.|AVAILABLE|1642|R|Human|C|Paladin|
+A The Tome of Divinity|QID|1642|PRE|2998|M|50.47,47.48|Z|1453; Stormwind City|N|From item given you by Duthorian Rall or randomly dropped.|U|6775|R|Human|C|Paladin|
+T The Tome of Divinity|QID|1642|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall.|R|Human|C|Paladin|
+A The Tome of Divinity|QID|1643|PRE|1642|M|50.47,47.48|Z|1453; Stormwind City|N|From Duthorian Rall.|R|Human|C|Paladin|
+T The Tome of Divinity|QID|1643|M|63.84,72.20|Z|1453; Stormwind City|N|To Stephanie Turner in the Trade District.|R|Human|C|Paladin|
+A The Tome of Divinity|QID|1644|PRE|1643|M|63.84,72.20|Z|1453; Stormwind City|N|From Stephanie Turner.|R|Human|C|Paladin|
+C The Tome of Divinity|QID|1644|L|2589 10|N|Acquire 10 linen cloth if you don't have it.|R|Human|C|Paladin|
+T The Tome of Divinity|QID|1644|M|63.84,72.20|Z|1453; Stormwind City|N|To Stephanie Turner.|R|Human|C|Paladin|
+A The Tome of Divinity|QID|1780|PRE|1644|M|63.84,72.20|Z|1453; Stormwind City|N|From Stephanie Turner.|R|Human|C|Paladin|
+T The Tome of Divinity|QID|1780|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall.|R|Human|C|Paladin|
+A The Tome of Divinity|QID|1781|PRE|1780|M|50.47,47.48|Z|1453; Stormwind City|N|From Duthorian Rall.|R|Human|C|Paladin|
+T The Tome of Divinity|QID|1781|M|49.53,44.99|Z|1453; Stormwind City|N|To Gazin Tenorm, up at the altar.|R|Human|C|Paladin|
+A The Tome of Divinity|QID|1786|PRE|1781|M|49.53,44.99|Z|1453; Stormwind City|N|From Gazin Tenorm.|R|Human|C|Paladin|
+A Bounty on Murlocs|QID|46|PRE|39|M|73.97,72.18|Z|1429; Elwynn Forest|N|From Guard Thomas at the east Elwynn bridge.|R|Human|C|Paladin|
+T Cloth and Leather Armor|QID|59|M|79.46,68.79|Z|1429; Elwynn Forest|N|To Sara Timberlain in Eastvale Logging Camp.|R|Human|C|Paladin|
+R Stone Cairn Lake|ACTIVE|1786|M|74.45,56.74|Z|1429; Elwynn Forest|N|Head to hills on the west side of the island in the middle of Stone Cairn Lake.|R|Human|C|Paladin|
+C Bounty on Murlocs|QID|46|M|77.29,58.83|Z|1429; Elwynn Forest|L|780 8|N|Kill murlocs until you collect the torn fins needed.|R|Human|C|Paladin|S|
+C The Tome of Divinity|QID|1786|M|72.59,51.41|Z|1429; Elwynn Forest|N|Target Henze, who is on a mound of dirt, and use the holy symbol on him.|T|Henze Faulk|U|6866|R|Human|C|Paladin|NC|
+T The Tome of Divinity|QID|1786|M|72.59,51.41|Z|1429; Elwynn Forest|N|To Henze Faulk.|R|Human|C|Paladin|
+A The Tome of Divinity|QID|1787|PRE|1786|M|72.59,51.41|Z|1429; Elwynn Forest|N|From Henze Faulk.|R|Human|C|Paladin|
+C The Tome of Divinity|QID|1787|M|74.03,51.84|Z|1429; Elwynn Forest|N|Kill the wizards on the isle with you. The notes should drop pretty quickly.|R|Human|C|Paladin|
+R Stone Cairn Lake|ACTIVE|46|M|75.95,59.58|Z|1429; Elwynn Forest|N|Return to the southern shoreline of Stone Cairn Lake.|R|Human|C|Paladin|
+C Bounty on Murlocs|QID|46|M|77.29,58.83|Z|1429; Elwynn Forest|L|780 8|N|Kill murlocs until you collect the torn fins needed.|R|Human|C|Paladin|US|
+T Bounty on Murlocs|QID|46|M|73.97,72.18|Z|1429; Elwynn Forest|N|To Guard Thomas.|R|Human|C|Paladin|
+K Morgan the Collector|ACTIVE|147|QO|1|M|70.97,80.49|Z|1429; Elwynn Forest|N|Kill and loot Morgan the Collector. You will find him inside the small house. He is accompanied by two other NPCs which aggro at the same time.|T|Morgan the Collector|R|Human|C|Paladin|
+l Croaky's Head|AVAILABLE|91740|M|76.48,87.46|Z|1429; Elwynn Forest|L|247826|ITEM|247826|ELITE|T|Croaky|R|Human|C|Paladin|RANK|3|
+A Croaky's Head|QID|91740|M|PLAYER|CC|N|From Croaky's head you just looted.|U|247826|R|Human|C|Paladin|O|
+l Elmpaw's Head|AVAILABLE|91746|M|84.73,84.88|Z|1429; Elwynn Forest|L|247862|ITEM|247862|ELITE|T|Elmpaw|R|Human|C|Paladin|RANK|3|
+A Elmpaw's Head|QID|91746|M|PLAYER|CC|N|From Elmpaw's Head you just looted.|U|247862|R|Human|C|Paladin|O|
+T Croaky's Head|QID|91740|M|84.70,79.30|Z|1429; Elwynn Forest|N|To Merell Ross in the tower.|R|Human|C|Paladin|
+H Goldshire|ACTIVE|91746|M|PLAYER|Z|1429; Elwynn Forest|N|Hearth back to Goldshire.|R|Human|C|Paladin|
+T Manhunt|QID|147|M|42.1,65.9|Z|1429; Elwynn Forest|N|To Marshall Dughan in Goldshire.|R|Human|C|Paladin|
+T Elmpaw's Head|QID|91746|M|46.29,62.26|Z|1429; Elwynn Forest|N|To Helene Peltskinner.|R|Human|C|Paladin|
+T The Tome of Divinity|QID|1787|M|49.53,44.99|Z|1453; Stormwind City|N|To Gazin Tenorm, back in Stormwind.|R|Human|C|Paladin|
+A The Tome of Divinity|QID|1788|PRE|1787|M|49.53,44.99|Z|1453; Stormwind City|N|To Gazin Tenorm.|R|Human|C|Paladin|
+T The Tome of Divinity|QID|1788|M|50.47,47.48|Z|1453; Stormwind City|N|To Duthorian Rall.|R|Human|C|Paladin|
+R Elwynn Forest|ACTIVE|147|M|32.03,49.18|Z|1429; Elwynn Forest|N|Make your way to the front gate.|R|Human|C|Paladin|
 
 R Westfall|ACTIVE|109|M|61.95,17.80|Z|1436; Westfall|N|Follow the road west from Goldshire to Westfall.|
 t Furlbrow's Deed|QID|184|M|59.95,19.36|Z|1436; Westfall|N|To Farmer Furlbrow.|IZ|1436; Westfall|
@@ -422,7 +422,7 @@ A A Swift Message|QID|6181|M|57.00,47.17|Z|1436; Westfall|N|From Quartermaster L
 f Sentinel Hill|ACTIVE|1097|M|56.55,52.65|Z|1436; Westfall|N|Discover Sentinel Hill Flight Path with Thor.\n[color=FF0000]NOTE: [/color]Open the flight map to populate the FPs.|TAXI|-Sentinel Hill|
 T A Swift Message|QID|6181|M|56.55,52.65|Z|1436; Westfall|N|To Thor.|
 A Continue to Stormwind|QID|6281|PRE|6181|M|56.55,52.65|Z|1436; Westfall|N|From Thor.|R|Human|
-F Stormwind|ACTIVE|6281|M|56.55,52.65|Z|1436; Westfall|N|Fly to Stormwind City.|TZ|Stormwind City|
+F Stormwind|ACTIVE|6281|M|56.55,52.65|Z|1436; Westfall|TZ|Stormwind City|N|Fly to Stormwind City.|
 T Continue to Stormwind|QID|6281|M|77.09,61.20|Z|1453; Stormwind City|N|To Osric Strang, inside Limited Immunity Shop in Old Town.|R|Human|
 A Dungar Longdrink|QID|6261|PRE|6281|M|77.09,61.20|Z|1453; Stormwind City|N|From Osric Strang.|R|Human|
 T Elmore's Task|QID|1097|M|59.66,33.97|Z|1453; Stormwind City|N|To Grimand Elmore, in the Dwarven District.|

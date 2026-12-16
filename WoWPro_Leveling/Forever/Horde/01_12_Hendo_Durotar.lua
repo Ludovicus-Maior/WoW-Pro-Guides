@@ -218,7 +218,7 @@ C Threat from Below|QID|99049|QO|2|M|60.04,42.39|Z|1411; Durotar|L|286011|ITEM|2
 T Threat from Below|QID|99049|M|52.20,43.20|Z|1411; Durotar|N|To Orgnil Soulscar.|
 A Threat from Below|QID|99051|PRE|99049|M|52.20,43.20|Z|1411; Durotar|N|From Orgnil Soulscar.|
 r Repair/Restock|ACTIVE|786|M|51.90,41.14|Z|1411; Durotar|N|At Wuark.|
-l Ukor's Lost Pack|AVAILABLE|96876|M|49.63,56.24|Z|1411; Durotar|L|275722|N|Ukor's Bane is a level 8 elite. Get help if you need it.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|T|Ukor's Bane|RANK|3|
+l Ukor's Lost Pack|AVAILABLE|96876|M|49.63,56.24|Z|1411; Durotar|L|275722|N|Ukorsbane is a level 8 elite. Get help if you need it.\n[color=FF0000]NOTE: [/color]Skip this step if you wish.|T|Ukorsbane|RANK|3|
 A Ukor's Lost Pack|QID|96876|M|50.60,56.40|Z|1411; Durotar|N|Accept the quest from the item.|U|275722|O|
 T Ukor's Lost Pack|QID|96876|M|52.00,68.20|Z|1411; Durotar|N|To Ukor. This is the point where the centaur quest takes you past him, just before the destroy Kolkar plans step.|
 R Sen'jin Village|ACTIVE|786|M|55.70,74.19|Z|1411; Durotar|N|Head to Sen'jin Village.|C|Mage|
@@ -335,8 +335,8 @@ C Stormy Potential|QID|97282|M|39.18,32.29|Z|1411; Durotar|L|277665 5|N|Thunder 
 l Halikor's Hoof|AVAILABLE|96877|M|42.27,23.57|Z|1411; Durotar|L|275723|N|Kill Halikor and loot his hoof.|RANK|3|
 A Halikor's Hoof|QID|96877|M|PLAYER|N|Accept the quest from the hoof.|U|275723|O|
 R Exit Thunder Ridge|ACTIVE|806^1498|M|39.18,32.29|Z|1411; Durotar|N|Run back to the entrance of Thunder Ridge.|IZ|Thunder Ridge|
-T Stormy Potential|QID|97282|M|46.42,22.97|Z|1411; Durotar|N|To Rezlak.|
 T Lost But Not Forgotten|QID|816|M|43.11,30.22|Z|1411; Durotar|N|To Misha Tor'kren.|
+T Stormy Potential|QID|97282|M|46.42,22.97|Z|1411; Durotar|N|To Rezlak.|
 T Dark Storms|QID|806|M|52.25,43.16|Z|1411; Durotar|N|To Orgnil Soulscar.|
 A Margoz|QID|828|PRE|806|M|52.25,43.16|Z|1411; Durotar|N|From Orgnil Soulscar.|
 r Repair/Restock|QID|828|M|51.90,41.15|Z|1411; Durotar|N|At Flakk.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|

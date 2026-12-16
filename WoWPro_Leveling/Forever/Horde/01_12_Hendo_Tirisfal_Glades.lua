@@ -338,7 +338,7 @@ C The Lich's Identity|QID|357|M|67.97,42.10|Z|1420; Tirisfal Glades|L|2833|N|Loo
 T A Lesson in Divinity|QID|94435|M|22.09,44.73|Z|1420; Tirisfal Glades|N|To Danitha Morr.|R|Undead|C|Paladin|
 A A Lesson in Divinity|QID|94436|M|22.09,44.73|Z|1420; Tirisfal Glades|N|From Danitha Morr.|R|Undead|C|Paladin|
 T A Lesson in Divinity|QID|94436|M|21.94,44.50|Z|1420; Tirisfal Glades|N|To Deathguard Billmuth.|R|Undead|C|Paladin|
-A Lesson in Divinity|QID|94438|M|21.94,44.50|Z|1420; Tirisfal Glades|N|From Deathguard Billmuth.|R|Undead|C|Paladin|
+A A Lesson in Divinity|QID|94438|M|21.94,44.50|Z|1420; Tirisfal Glades|N|From Deathguard Billmuth.|R|Undead|C|Paladin|
 R Balnir Farmstead|ACTIVE|356|M|76.09,60.26|Z|1420; Tirisfal Glades|N|Follow the road east until you see it to the north of you.|
 C Tomb Weed|QID|99142|M|58.28,49.82|Z|1420; Tirisfal Glades|N|Loot the Tomb Weed from the fields.|R|Undead|S|
 C Balnir Farmstead|QID|1882|M|76.94,62.21|Z|1420; Tirisfal Glades|L|7227|N|Loot the Balnir Snapdragons from one of the planters.|S|
@@ -384,14 +384,14 @@ A At War With The Scarlet Crusade|QID|372|PRE|371|M|60.57,51.77|Z|1420; Tirisfal
 T A New Plague|QID|369|M|59.44,52.39|Z|1420; Tirisfal Glades|N|To Apothecary Johaan.|
 A A New Plague|QID|492|PRE|369|M|59.44,52.39|Z|1420; Tirisfal Glades|N|From Apothecary Johaan.|
 T A New Plague|QID|492|M|61.93,51.40|Z|1420; Tirisfal Glades|N|To the Captured Mountaineer in the basement of the Tavern.|
-T A Lesson in Divinity|QID|94440|M|21.94,44.50|Z|1420; Tirisfal Glades|N|To Deathguard Billmuth.|R|Undead|C|Paladin|
-A A Lesson in Divinity|QID|94441|M|21.94,44.50|Z|1420; Tirisfal Glades|N|From Deathguard Billmuth.|R|Undead|C|Paladin|
-T A Lesson in Divinity|QID|94441|M|22.07,44.72|Z|1420; Tirisfal Glades|N|To Danitha Morr.|R|Undead|C|Paladin|
 T Tomb Weed|QID|99142|M|58.28,49.82|Z|1420; Tirisfal Glades|N|To Junior Apothecary Holland.|R|Undead|
 R Scarlet Watch Post|ACTIVE|372|M|79.30,28.40|Z|1420; Tirisfal Glades|N|Go northeast to the Scarlet Crusade camp east of the lake.\n[color=FF0000]NOTE: [/color]You can either follow the road around or go cross country through the hills.|
 C At War With The Scarlet Crusade|QID|372|QO|1;2|M|79.50,25.91|Z|1420; Tirisfal Glades|N|Kill Captain Melrache and his bodyguards inside the tower.\n[color=FF0000]NOTE: [/color]As you approach the tower, it's best to pull the mobs singly.\n \nIf you wait, one of each pair will start to wander, allowing pull them singly. Make sure you clear ALL around the tower before proceeding further.\nCrowd control one of the bodyguards (Slumber Sand if you stll have some).\n \nBe quick as the mobs respawn rather quickly.|U|3434|
 R Brill|ACTIVE|372|M|61.71,52.05|Z|1420; Tirisfal Glades|TZ|Gallows' End Tavern|N|Run back to Brill.\n[color=FF0000]NOTE: [/color]You can use your Hearth, but you're going to need it again very shortly (Agamand Mills is a long distance to run round trip).|U|6948|
 T At War With The Scarlet Crusade|QID|372|M|60.57,51.77|Z|1420; Tirisfal Glades|N|To Executor Zygand.|
+T A Lesson in Divinity|QID|94440|M|21.94,44.50|Z|1420; Tirisfal Glades|N|To Deathguard Billmuth.|R|Undead|C|Paladin|
+A A Lesson in Divinity|QID|94441|M|21.94,44.50|Z|1420; Tirisfal Glades|N|From Deathguard Billmuth.|R|Undead|C|Paladin|
+T A Lesson in Divinity|QID|94441|M|22.07,44.72|Z|1420; Tirisfal Glades|N|To Danitha Morr.|R|Undead|C|Paladin|
 T Bandarion Keep|QID|96899|M|22.03,44.78|Z|1420; Tirisfal Glades|N|To Leonid Barthalemew the Revered.|
 A A Righteous Cause|QID|96896|M|22.03,44.78|Z|1420; Tirisfal Glades|N|From Leonid Barthalemew the Revered.|
 T A Righteous Cause|QID|96896|M|22.03,44.78|Z|1420; Tirisfal Glades|N|To Leonid Barthalemew the Revered.|
