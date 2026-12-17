@@ -19,7 +19,7 @@ C A New Ore Sample|QID|1153|Z|1441; Thousand Needles|L|5842|ITEM|5842|N|Gravelsn
 R Freewind Post|ACTIVE|4542|M|31.26,25.99;29.32,34.17;46.84,47.18|CC|Z|1441; Thousand Needles|N|At the bottom of the lift, follow the road to Freewind Post and a little further down the road, take the lift up.|
 T Message to Freewind Post|QID|4542|M|45.69,50.72|Z|1441; Thousand Needles|N|To Cliffwatcher Longhorn.|
 A Pacify the Centaur|QID|4841|PRE|4542|M|45.69,50.72|Z|1441; Thousand Needles|N|From Cliffwatcher Longhorn.|
-A Wanted - Arnak Grimtotem|QID|5147|M|46.01,50.86|Z|1441; Thousand Needles|N|From the wanted poster in front of the Inn.|
+A WANTED: Arnak Grimtotem|QID|5147|M|46.01,50.86|Z|1441; Thousand Needles|N|From the wanted poster in front of the Inn.|
 h Freewind Post|ACTIVE|1196|M|46.04,51.41|Z|1441; Thousand Needles|N|Talk to Innkeeper Abeqwa inside the Inn to set your hearth to Freewind Post.|
 T The Sacred Flame|QID|1196|M|46.14,51.71|Z|1441; Thousand Needles|N|To Rau Cliffrunner.|
 A The Sacred Flame|QID|1197|PRE|1196|M|46.14,51.71|Z|1441; Thousand Needles|N|From Rau Cliffrunner.|
@@ -51,7 +51,7 @@ R Sky path access|ACTIVE|5064|QO|1;2;3|M|31.22,36.91|CC|Z|1441; Thousand Needles
 C Grimtotem Spying|QID|5064|M|33.20,35.43;31.96,31.38;33.21,28.46;34.91,31.79;33.25,36.28;31.80,32.60|CS|Z|1441; Thousand Needles|L|12765|N|Make your way to the chest, open it and loot the Secret Note #1.|
 C Grimtotem Spying|QID|5064|M|33.26,36.25;33.78,39.97|CS|Z|1441; Thousand Needles|L|12766|N|Make your way to the chest inside the tent and loot Secret Note #2.|
 C Grimtotem Spying|QID|5064|M|35.63,39.35;39.34,41.53|CS|Z|1441; Thousand Needles|L|12768|N|Make your way to the chest inside the tent and loot Secret Note #3.|
-C Wanted - Arnak Grimtotem|QID|5147|QO|1|M|35.67,31.01;37.99,26.64;37.65,31.47|CS|Z|1441; Thousand Needles|L|12884|ITEM|12884|N|Arnak Grimtotem.\n[color=FF0000]NOTE: [/color]Slowly, pull one mob after another until you can pull Arnak.|
+C WANTED: Arnak Grimtotem|QID|5147|QO|1|M|35.67,31.01;37.99,26.64;37.65,31.47|CS|Z|1441; Thousand Needles|L|12884|ITEM|12884|N|Arnak Grimtotem.\n[color=FF0000]NOTE: [/color]Slowly, pull one mob after another until you can pull Arnak.|
 A Free at Last|QID|4904|M|37.94,26.44|Z|1441; Thousand Needles|ELITE|N|[color=80FF00]Escort Quest:[/color]\nFrom Lakota Windsong.\n[color=FF0000]NOTE: [/color]If she's not there, she's either dead or someone else is on the quest and you'll have to wait.|
 A Free at Last|QID|4904|M|37.94,26.44|Z|1441; Thousand Needles|ELITE|N|[color=80FF00]Escort Quest:[/color]\nFrom Lakota Windsong.\n[color=FF0000]NOTE: [/color]If she's not there, she's either dead or someone else is on the quest and you'll have to wait.|FAIL|
 C Free at Last|QID|4904|QO|1|M|30.99,37.05|Z|1441; Thousand Needles|N|Escort Lakota Windsong across the sky path and out of Darkcloud Pinnacle to the ground below.\nAs you reach each 'plateau', a group of two will spawn and attack you. They stop spawning when you reach the last plateau and begin the downward path.\n[color=FF0000]NOTE: [/color]Leaving all of the pulling of mobs to her. If you pull at the wrong time, you could end up fighting 5 or 6 at once.|
@@ -79,7 +79,7 @@ T Protect Kanati Greycloud|QID|4966|M|21.24,32.06|Z|1441; Thousand Needles|N|To 
 C Incendia Agave|ACTIVE|5062|M|33.69,34.09;33.36,32.88;34.96,33.20;36.05,33.51;34.87,34.82;35.61,36.17;36.63,36.23;36.06,37.40;36.59,38.77|CN|Z|1441; Thousand Needles|L|12732 10|N|Loot these from in and around the pond.|
 R Freewind Post|ACTIVE|4767^5147^5064^4904|M|46.84,47.18|Z|1441; Thousand Needles|N|Run back to Freewind and take the lift up.|
 T Wind Rider|QID|4767|M|44.83,48.96|Z|1441; Thousand Needles|N|To Elu.|
-T Wanted - Arnak Grimtotem|QID|5147|M|45.69,50.72|Z|1441; Thousand Needles|N|To Cliffwatcher Longhorn.|
+T WANTED: Arnak Grimtotem|QID|5147|M|45.69,50.72|Z|1441; Thousand Needles|N|To Cliffwatcher Longhorn.|
 T Grimtotem Spying|QID|5064|M|45.69,50.72|Z|1441; Thousand Needles|N|To Cliffwatcher Longhorn.|
 T Free at Last|QID|4904|M|45.98,51.58|Z|1441; Thousand Needles|N|To Thalia Amberhide.|
 
