@@ -115,16 +115,6 @@ function WoWPro:SafeIsShown(obj)
     return false
 end
 
-function WoWPro:SafeShow(obj)
-    if not obj then return end
-    if type(obj.Show) == "function" then obj:Show() end
-end
-
-function WoWPro:SafeHide(obj)
-    if not obj then return end
-    if type(obj.Hide) == "function" then obj:Hide() end
-end
-
 function WoWPro:SafeSetShown(obj, val)
     if not obj then return end
     if type(obj.SetShown) == "function" then obj:SetShown(val) elseif val and type(obj.Show) == "function" then obj:Show() elseif not val and type(obj.Hide) == "function" then obj:Hide() end
@@ -573,29 +563,6 @@ function WoWPro.GetMinMainFrameWidth()
         return WoWPro.NARROW_MIN_WIDTH
     end
     return Profile.hminresize or 0
-end
-
-function WoWPro:ContractGuideToRows()
-    if _G.InCombatLockdown() or WoWProDB.profile.autoresize then return end
-    if not WoWPro.MainFrame or not WoWPro.rows then return end
-
-    local pad = GetMainFrameContentPad()
-    local titleheight = (WoWPro.TitleBar and WoWPro:SafeIsShown(WoWPro.TitleBar)) and WoWPro:SafeGetHeight(WoWPro.TitleBar) or 0
-    local stickyHeight = (WoWPro.StickyHeader and WoWPro:SafeIsShown(WoWPro.StickyHeader)) and WoWPro:SafeGetHeight(WoWPro.StickyHeader) or 0
-
-    local rowsHeight = 0
-    for _, row in ipairs(WoWPro.rows) do
-        if row:IsShown() then
-            rowsHeight = rowsHeight + row:GetHeight()
-        end
-    end
-
-    local desiredHeight = math.max(rowsHeight + (pad * 2) + stickyHeight + titleheight, WoWPro.GetMinMainFrameHeight())
-    local currentHeight = WoWPro.MainFrame:GetHeight() or 0
-
-    if desiredHeight > 0 and desiredHeight < currentHeight then
-        WoWPro.SetMainFrameSize(WoWPro.MainFrame:GetWidth(), desiredHeight)
-    end
 end
 
 function WoWPro.SetMouseNotesPoints()
@@ -1120,34 +1087,6 @@ function WoWPro.GetResizeCorner(expansionAnchor)
         return "TOPLEFT"
     end
     return "BOTTOMRIGHT"
-end
-
--- Compute total height for MF
-function WoWPro.ComputeMFHeight()
-    local Profile = WoWProDB.profile
-    local pad = tonumber(Profile.userPad) or 0
-    local total = pad
-
-    local BB = WoWPro.ButtonBar
-    local TB = WoWPro.TitleBar
-    local SH = WoWPro.StickyHeader
-    local GF = WoWPro.GuideFrame
-
-    if BB and WoWPro:SafeIsShown(BB) then
-        total = total + WoWPro:SafeGetHeight(BB)
-    end
-
-    if TB and WoWPro:SafeIsShown(TB) then
-        total = total + WoWPro:SafeGetHeight(TB)
-    end
-
-    if SH and WoWPro:SafeIsShown(SH) then
-        total = total + WoWPro:SafeGetHeight(SH)
-    end
-
-    total = total + WoWPro:SafeGetHeight(GF)
-
-    return total
 end
 
 -- Option Button --
