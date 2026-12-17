@@ -983,36 +983,6 @@ end
 -- Color utilities for quest difficulty display
 -- http://en.wikipedia.org/wiki/HSL_color_space
 -- Inputs are [0..1], outputs in [0..1]
-function WoWPro:RGB2HSL(r,g,b)
-    local cmax, cmin = max(r, g, b), min(r, g, b)
-    local h, s, l
-
-    l = (cmax + cmin) / 2.0
-
-    if cmax == cmin then
-        h, s = 0, 0 -- A shade of white/black
-    else
-        local c = cmax - cmin
-        if l > 0.5 then
-            s = c / (2 - cmax - cmin)
-        else
-            s = c / (cmax + cmin)
-        end
-        if cmax == r then
-            h = (g - b) / c
-            if g < b then
-                h = h + 6
-            end
-        elseif cmax == g then
-            h = ((b - r) / c) + 2
-        elseif cmax == b then
-            h = ((r - g) / c) + 4
-        end
-        h = h / 6
-    end
-    return h, s, l
-end
-
 local function hue2rgb(p, q, t)
     if t < 0 then t = t + 1 end
     if t > 1 then t = t - 1 end
@@ -1045,22 +1015,11 @@ function WoWPro:HSL2RGB(h,s,l)
 end
 
 local Difficulty = {}
-Difficulty[0] = {-60/360,0.8,0.4}  -- Red/Blue
 Difficulty[1] = {0,0.9,0.5} -- Red
 Difficulty[2] = {30/360,0.9,0.5} -- Orange
 Difficulty[3] = {60/360,0.9,0.5} -- Yellow
 Difficulty[4] = {120/360,0.9,0.5} -- Green
 Difficulty[5] = {0, 0, 0.97} -- Off White
-
-function WoWPro:InterpolateHSL(l,h,r)
-    -- WoWPro:dbp("WoWPro:InterpolateHSL([%f, %f, %f], [%f, %f, %f], %f)", l[1], l[2], l[3], h[1], h[2], h[3], r)
-    if (r < 0) then r = 0 end
-    if (r > 1) then r = 1 end
-    local ir = 1 - r
-
-    return { l[1]*ir + h[1]*r , l[2]*ir + h[2]*r, l[3]*ir + h[3]*r }
-end
-
 
 function WoWPro:PlayerLevel()
     local UL = _G.UnitLevel("player")
