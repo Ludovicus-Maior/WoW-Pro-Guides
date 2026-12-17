@@ -168,7 +168,7 @@ T The Forgotten Heirloom|QID|64|M|59.92,19.41|Z|1436; Westfall|N|To Farmer Furlb
 C Testing the Wells|QID|92742|QO|1|M|56.7,18.8|Z|1436; Westfall|N|Use the Sample Kit at the farm.|U|254545|
 C Murloc Gills|QID|92744|M|54.51,11.10|Z|1436; Westfall|N|Kill Murlocs along the western coast for Murloc Gills.|S|
 C Westfall Stew|QID|38|QO|2|M|54.51,11.10|Z|1436; Westfall|N|Kill Murlocs along the western coast for Murloc Eyes.|
-A Captain Sander's Treasure Map|QID|136|M|54.51,11.10|Z|1436; Westfall|N|Accpet the quest from the treasure map.|U|1357|O|
+A Captain Sander's Treasure|QID|136|M|54.51,11.10|Z|1436; Westfall|N|Accept the quest from the treasure map.|U|1357|O|
 C Murloc Gills|QID|92744|M|54.51,11.10|Z|1436; Westfall|N|Kill Murlocs along the western coast for Murloc Gills.|US|
 C Testing the Wells|QID|92742|QO|2|M|46.2,38.5|Z|1436; Westfall|N|Use the Sample Kit at the farm.|U|254545|
 T Testing the Wells|QID|92742|M|52.51,53.05|Z|1436; Westfall|N|To Alba Fairmoon.|
