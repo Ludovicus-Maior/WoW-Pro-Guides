@@ -38,6 +38,7 @@ function WoWPro:LoadNilGuide()
             if row.note then row.note:SetText(nil) end
             if i == 1 and row.note then
                 row.note:SetText("To select a guide, click the horn icon in the top bar")
+                row:Show()
             end
             if row.track then row.track:SetText(nil) end
             if row.iconTexture then row.iconTexture:SetTexture(nil) end
