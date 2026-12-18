@@ -565,7 +565,8 @@ function WoWPro.GOSSIP_SHOW_PUNTED(event, ...)
         WoWPro.QuestCount = npcCount
         for index, questInfo in ipairs(npcQuests) do
             WoWPro:print("%s: considering turnin %d for [%s] .vs. [%s]", event, index, questInfo.title, tostring(WoWPro.step[qidx]))
-            if WoWPro.action[qidx] == "T" and questInfo.title == WoWPro.step[qidx] then
+            if WoWPro.action[qidx] == "T" and questInfo.isComplete and
+               WoWPro:QIDsInTable(WoWPro.QID[qidx], {[questInfo.questID] = true}) then
                 WoWPro.QuestStep = qidx
                 WoWPro.GossipInfo_SelectActiveQuest(index)
                 WoWPro:print("%s: selected turnin %d for [%s]", event, index, questInfo.title)
@@ -650,7 +651,8 @@ function WoWPro.QUEST_GREETING_PUNTED(event, ...)
     if WoWProCharDB.AutoTurnin  then
         -- Match from the top down
         for i=numActiveQuests,1,-1  do
-            if WoWPro.action[qidx] == "T" and _G.GetActiveTitle(i) == WoWPro.step[qidx] then
+            local title, isComplete = _G.GetActiveTitle(i)
+            if WoWPro.action[qidx] == "T" and isComplete and title == WoWPro.step[qidx] then
                 WoWPro.QuestStep = qidx
                 WoWPro:print("Turning in [%s]",WoWPro.step[qidx])
                 _G.SelectActiveQuest(i)
@@ -755,8 +757,10 @@ function WoWPro.QUEST_PROGRESS_PUNTED(event, ...)
     local qidx = WoWPro.ActiveStepIndex()
     if not qidx then return end
     local questtitle = _G.GetTitleText();
-    WoWPro:dbp("Quest is [%s], matching [%s]",tostring(questtitle),tostring(WoWPro.step[qidx]))
-    if WoWPro.action[qidx] == "T" and questtitle == WoWPro.step[qidx] then
+    local questID = _G.GetQuestID()
+    WoWPro:dbp("Quest is [%s] (QID %s), matching [%s] (QID %s)",tostring(questtitle),tostring(questID),tostring(WoWPro.step[qidx]),tostring(WoWPro.QID[qidx]))
+    if WoWPro.action[qidx] == "T" and _G.IsQuestCompletable() and
+       WoWPro:QIDsInTable(WoWPro.QID[qidx], {[questID] = true}) then
         _G.CompleteQuest()
     end
 end
@@ -764,14 +768,15 @@ end
 -- Noting that a quest is being completed for AutoTurnin --
 WoWPro.RegisterEventHandler("QUEST_COMPLETE", function(event, ...)
     WoWPro.CaptureQuestReportContext("T")
-    WoWPro.CheckQuestReport("T", _G.GetQuestID())
+    local questID = _G.GetQuestID()
+    WoWPro.CheckQuestReport("T", questID)
     local qidx = WoWPro.ActiveStepIndex()
     if not qidx then return end
     local questtitle = _G.GetTitleText();
-    WoWPro:dbp("Quest is [%s], matching %s[%s]",tostring(questtitle),tostring(WoWPro.action[qidx]), tostring(WoWPro.step[qidx]))
+    WoWPro:dbp("Quest is [%s] (QID %s), matching %s[%s] (QID %s)",tostring(questtitle),tostring(questID),tostring(WoWPro.action[qidx]), tostring(WoWPro.step[qidx]),tostring(WoWPro.QID[qidx]))
     if WoWProCharDB.AutoTurnin == true and
        WoWPro.action[qidx] == "T" and
-       questtitle == WoWPro.step[qidx] then
+       WoWPro:QIDsInTable(WoWPro.QID[qidx], {[questID] = true}) then
         if (_G.GetNumQuestChoices() <= 1) then
             _G.GetQuestReward(1)
         end
