@@ -541,7 +541,7 @@ else
         WoWPro:dbp("ScanTrade() checking environment.")
         -- read tradeskill information, if the window is open
         local baseInfo = _G.C_TradeSkillUI.GetBaseProfessionInfo();
-        if baseInfo.professsionID == 0 then
+        if baseInfo.professionID == 0 then
             WoWPro:dbp("ScanTrade() No window.")
             return
         end

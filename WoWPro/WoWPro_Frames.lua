@@ -1568,8 +1568,9 @@ function WoWPro:TitleBarLayout()
 
     local Profile = WoWProDB.profile
     local GBM = WoWPro:GetBorderMetrics()
-    local leftInset = Profile.border and GBM.titleInsets.left or 0
-    local rightInset = Profile.border and GBM.titleInsets.right or 0
+    local borderPadding = Profile.titlebarborder and 4 or 0
+    local leftInset = (Profile.border and GBM.titleInsets.left or 0) + borderPadding
+    local rightInset = (Profile.border and GBM.titleInsets.right or 0) + borderPadding
     local fontName = Profile.titlefont or "Fonts\\FRIZQT__.TTF"
     local fontSize = math.max(10, Profile.titlefontsize or 14)
     local availableWidth = TB:GetWidth() - leftInset - rightInset
