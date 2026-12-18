@@ -35,7 +35,7 @@ C Plagued Lands|QID|2118|QO|1|M|38.28,54.23|Z|1439; Darkshore|N|Capture a Rabid 
 
 R How Big a Threat?|ACTIVE|984|QO|1|M|38.78,53.44|Z|1439; Darkshore|N|Find the corrupt furbolg camp.|
 
-C Plagued Lands|QID|2118|M|38.28,54.23|Z|1439; Darkshore|QO|1|N|Capture a Rabid Thistle Bear by using the 'one-time use' Tharnariun's Hope.\n[color=FF0000]NOTE: [/color]Don't worry about the bear following you back as the the quest is now complete.|U|7586|US|
+C Plagued Lands|QID|2118|QO|1|M|38.28,54.23|Z|1439; Darkshore|N|Capture a Rabid Thistle Bear by using the 'one-time use' Tharnariun's Hope.\n[color=FF0000]NOTE: [/color]Don't worry about the bear following you back as the the quest is now complete.|U|7586|US|
 
 C Buzzbox 827|QID|983|M|36.00,50.00|Z|1439; Darkshore|L|5385 6|ITEM|5385|N|Pygmy Tide Crawlers found along the Long Wash shoreline.|US|
 T Buzzbox 827|QID|983|M|36.66,46.26|Z|1439; Darkshore|N|To Buzzbox 827.\n[color=FF0000]NOTE: [/color]Click on it.|
@@ -79,20 +79,20 @@ A Bashal'Aran|QID|957|PRE|956|M|44.17,36.29|Z|1439; Darkshore|N|From Asterion.|
 R The Red Crystal|QID|4811|QO|1|M|47.20,48.85|Z|1439; Darkshore|N|Just run towards it until the quest completes.\n[color=FF0000]NOTE: [/color]The Moonkin won't make this easy.|
 
 C Tools of the Highborne|QID|958|M|42.99,60.74|Z|1439; Darkshore|L|5360 7|ITEM|5360|N|any Highborne around Ameth'Aran.|S|
-A The Fall of Ameth'Aran|QID|953|M|40.30,59.73|Z|1439; Darkshore||N|From Sentinel Tysha Moonblade.|
+A The Fall of Ameth'Aran|QID|953|M|40.30,59.73|Z|1439; Darkshore|N|From Sentinel Tysha Moonblade.|
 C The Fall of Ameth'Aran|QID|953|QO|2|M|42.67,63.15|Z|1439; Darkshore|N|After clearing the area, click the tablet to read it.|NC|
 C Bashal'Aran|QID|957|M|42.37,61.83|Z|1439; Darkshore|N|After clearing the area, click on the flame to destroy the seal.|NC|
 C The Lay of Ameth'Aran|QID|953|QO|1|M|43.31,58.70|Z|1439; Darkshore|N|After clearing the area, click the tablet to read it.|NC|
 C For Love Eternal|QID|963|M|42.99,60.74|Z|1439; Darkshore|N|Kill Anaya Dawnrunner.\n[color=FF0000]NOTE: [/color]Neutral Ghost NE Female that roams around the area. She is level 16 but doesn't hit hard.|T|Anaya Dawnrunner|
 C Tools of the Highborne|QID|958|M|42.99,60.74|Z|1439; Darkshore|L|5360 7|ITEM|5360|N|any Highborne around Ameth'Aran.|US|
 
-K WANTED: Jai'vhanel|QID|98025|M|44.1,58.3|Z|1439; Darkshore|N|Kill Jai'vhanel for Feather of Jai'vhanel.|T|Jai'vhanel|QO|1|
+K WANTED: Jai'vhanel|QID|98025|QO|1|M|44.1,58.3|Z|1439; Darkshore|N|Kill Jai'vhanel for Feather of Jai'vhanel.|T|Jai'vhanel|
 
 T The Fall of Ameth'Aran|QID|953|M|40.30,59.73|Z|1439; Darkshore|N|To Sentinel Tysha Moonblade.|
 
-R How Big a Threat?|ACTIVE|985|M|40.95,53.35|Z|1439; Darkshore|N|Head back to the furbolg camps.|CC|
+R How Big a Threat?|ACTIVE|985|M|40.95,53.35|CC|Z|1439; Darkshore|N|Head back to the furbolg camps.|
 
-C How Big a Threat?|QID|985|M|39.8,54.4|Z|1439; Darkshore|N|Kill Blackwood Pathfinders & Blackwood Windtalkers.|QO|1;2|
+C How Big a Threat?|QID|985|QO|1;2|M|39.8,54.4|Z|1439; Darkshore|N|Kill Blackwood Pathfinders & Blackwood Windtalkers.|
 
 R Auberdine|ACTIVE|963|M|37.04,44.12|Z|1439; Darkshore|N|Head back to sell/repair and turn in quests.|LVL|13;-3240|S|
 L Level 14|ACTIVE|963|N|Grind until you're within 5.5 bubbles of level 14.|LVL|13;-3240|
@@ -136,18 +136,18 @@ A Making Do|QID|97926|PRE|97914|M|57.6,47.8|Z|1453;Stormwind City|N|To Baros Ale
 
 A Business in Auberdine|QID|97894|M|59.42,34.25|Z|1453; Stormwind City|N|From Borgus Steelhand.|
 
-R Deeprun Tram|ACTIVE|97894|M|66.64,33.84|Z|1453; Stormwind City|N|Head over and zone into the Deeprun Tram.|CC|
-R Ironforge|ACTIVE|97894|N|Take the tram ride and then run into Ironforge.|CC|
+R Deeprun Tram|ACTIVE|97894|M|66.64,33.84|CC|Z|1453; Stormwind City|N|Head over and zone into the Deeprun Tram.|
+R Ironforge|ACTIVE|97894|CC|N|Take the tram ride and then run into Ironforge.|
 f Ironforge|AVAILABLE|971|M|55.49,47.72|Z|1455;Ironforge|N|run back into Ironforge and grab the flightpath from Gryth Thurden.|TAXI|-Ironforge|
 
-H Auberdine|ACTIVE|730|N|Hearth back to Auberdine.|CC|
+H Auberdine|ACTIVE|730|CC|N|Hearth back to Auberdine.|
 
 T Trouble In Darkshore?|QID|730|M|37.44,41.84|Z|1439; Darkshore|N|To Archaeologist Hollee.|
 
 T Making Do|QID|97926|M|37.40,40.13|Z|1439; Darkshore|N|To Thundris Windweaver.|
 
 T Business in Auberdine|QID|97894|M|38.11,41.16|Z|1439; Darkshore|N|To Gorbold Steelhand.|
-A Deep Ocean, Vast Sea|LVL|13|QID|982|M|38.11,41.16|Z|1439; Darkshore|N|From Gorbold Steelhand.|
+A Deep Ocean, Vast Sea|QID|982|M|38.11,41.16|Z|1439; Darkshore|N|From Gorbold Steelhand.|LVL|13|
 
 T As Water Cascades|QID|4812|M|47.29,48.67|Z|1439; Darkshore|N|Click on the Mysterious Red Crystal to turn it in.|
 A The Fragments Within|QID|4813|PRE|4812|M|47.29,48.67|Z|1439; Darkshore|N|From the Mysterious Red Crystal.|
@@ -178,7 +178,7 @@ C Easy Strider Living|QID|2178|M|39.60,48.80|Z|1439; Darkshore|L|5469 5|ITEM|546
 
 A Beached Sea Creature|QID|4728|PRE|4681|M|36.08,70.92|Z|1439; Darkshore|N|Surrounded by level 15 Murlocs, stand at the base of the neck again to be able to interact|
 
-H Auberdine|ACTIVE|4728|N|Hearth back to Auberdine.|CC|
+H Auberdine|ACTIVE|4728|CC|N|Hearth back to Auberdine.|
 
 T Beached Sea Turtle|QID|4722|M|36.62,45.59|Z|1439; Darkshore|N|To Gwennyth Bly'Leggonde.|
 T Beached Sea Creature|QID|4723|M|36.62,45.59|Z|1439; Darkshore|N|To Gwennyth Bly'Leggonde.|
@@ -196,13 +196,13 @@ A The Blackwood Corrupted|QID|4763|PRE|4762|M|37.40,40.13|Z|1439; Darkshore|N|Fr
 U The Blackwood Corrupted|ACTIVE|4763|M|37.76,44.02|Z|1439; Darkshore|L|12347|N|Clean the bowl in the moonwell.|U|12346|
 
 A Gathering the Cure|QID|6123|PRE|6122|M|37.69,40.66|Z|1439; Darkshore|N|From Alanndarian Nightsong.|C|Druid|
-C Gathering the Cure|QID|6123|QO|1;2|M|43,45;46,45;45,50|Z|1439; Darkshore|CS|N|Found in the moonkin caves. Earthroot requires Herbalism or buy from AH or vendors.|C|Druid|NC|
+C Gathering the Cure|QID|6123|QO|1;2|M|43,45;46,45;45,50|CS|Z|1439; Darkshore|N|Found in the moonkin caves. Earthroot requires Herbalism or buy from AH or vendors.|C|Druid|NC|
 T Gathering the Cure|QID|6123|M|37.69,40.66|Z|1439; Darkshore|N|To Alanndarian Nightsong.|C|Druid|
 A Curing the Sick|QID|6124|PRE|6123|M|37.69,40.66|Z|1439; Darkshore|N|From Alanndarian Nightsong.|C|Druid|
 C Curing the Sick|QID|6124|N|The Sickly Deer are all over Darkshore.|T|Sickly Deer|U|15826|C|Druid|S|NC|
 
 N Tharnariun's Hope|QID|2139|QO|1|N|This quest is soloable, but you may want to bring a friend to help out.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|
-C Tharnariun's Hope|QID|2139|M|52.37,35.88;52.71,36.65;51.60,37.60|Z|1439; Darkshore|CS|N|Pulling the first Thistle Cub will aggro the next one (and possibly the Den Mother). No matter what comes at you, pick one Cub and kill it before running away to break combat. Rinse and repeat until all 4 cubs are dead and you can pull the Den Mother.|
+C Tharnariun's Hope|QID|2139|M|52.37,35.88;52.71,36.65;51.60,37.60|CS|Z|1439; Darkshore|N|Pulling the first Thistle Cub will aggro the next one (and possibly the Den Mother). No matter what comes at you, pick one Cub and kill it before running away to break combat. Rinse and repeat until all 4 cubs are dead and you can pull the Den Mother.|
 
 N Cave Mushrooms|ACTIVE|947|M|PLAYER|N|I highly recommend bringing someone with you. This cave is not a nice place to solo. The Death Cap you need for this quest is dangerously close to a couple mobs for a lv 20 quest.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|
 C Cave Mushrooms|QID|947|M|55.37,36.45|Z|1439; Darkshore|N|After entering Cliffspring Falls Cave, go down and to the left to find the Death Cap. It's not going to be easy to get to. When the Siren by the Twilight Thugs moves away from you, stand on the waypoint and loot it. If you fail, you're dead.\nThe Scaber Stalks can be found all over the cave.\n[color=FF0000]NOTE: [/color]Being a cave, bring a friend or try to make one while you're there.\nThe Sirens heal for 75% and the Wave Riders use Knockback.|NC|
@@ -213,8 +213,8 @@ A The Tower of Althalaxx|QID|967|PRE|966|M|54.94,24.85|Z|1439; Darkshore|N|From 
 T Buzzbox 323|QID|1002|M|51.28,24.58|Z|1439; Darkshore|N|Turn in to Buzzbox 323.|
 A Buzzbox 525|QID|1003|PRE|1002|M|51.28,24.58|Z|1439; Darkshore|N|From Buzzbox 323.|
 
-C Deep Ocean, Vast Sea|QID|982|M|39.65,27.49|Z|1439; Darkshore|QO|2|N|While keeping an eye on your breath bar, clear the murlocs until you enter the hole at the bottom of the ship and loot Mist Veils's Lockbox at the left end of the ship.\n[color=FF0000]NOTE: [/color]Avoid multiple pulls as the Seers will greatly heal themselves and others. They also flee when near death.|NC|
-C Deep Ocean, Vast Sea|QID|982|M|38.26,28.83|Z|1439; Darkshore|QO|1|N|Using the same process as you did with the other ship, enter the hole at the bottom of the ship and loot the Silver Dawning's Lockbox at the right end of the ship.|NC|
+C Deep Ocean, Vast Sea|QID|982|QO|2|M|39.65,27.49|Z|1439; Darkshore|N|While keeping an eye on your breath bar, clear the murlocs until you enter the hole at the bottom of the ship and loot Mist Veils's Lockbox at the left end of the ship.\n[color=FF0000]NOTE: [/color]Avoid multiple pulls as the Seers will greatly heal themselves and others. They also flee when near death.|NC|
+C Deep Ocean, Vast Sea|QID|982|QO|1|M|38.26,28.83|Z|1439; Darkshore|N|Using the same process as you did with the other ship, enter the hole at the bottom of the ship and loot the Silver Dawning's Lockbox at the right end of the ship.|NC|
 
 C Curing the Sick|QID|6124|N|Finish curing the deer.|T|Sickly Deer|U|15826|C|Druid|US|NC|
 L Level 16|ACTIVE|6124|N|Grind until you're within 6 bubbles of level 16.|LVL|15;-4320|C|Druid|
@@ -222,7 +222,7 @@ P Moonglade|ACTIVE|6124|M|PLAYER|N|Use your Teleport: Moonglade spell.|C|Druid|
 T Curing the Sick|QID|6124|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze.|C|Druid|
 A Power over Poison|QID|6125|PRE|6124|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|C|Druid|
 
-R Auberdine|ACTIVE|982|M|37.04,44.12|Z|1439; Darkshore|N|Head back to sell/repair and turn in quests.|S|LVL|15;-2600|
+R Auberdine|ACTIVE|982|M|37.04,44.12|Z|1439; Darkshore|N|Head back to sell/repair and turn in quests.|LVL|15;-2600|S|
 L Level 16|ACTIVE|982|N|Grind until you're within 5.5 bubbles of level 14.|LVL|15;-2600|
 H Auberdine|AVAILABLE|4722|M|37.04,44.12|Z|1439; Darkshore|N|Hearth back to Auberdine.|
 
@@ -240,7 +240,7 @@ T Power over Poison|QID|6125|M|35.36,08.39|Z|1457;Darnassus|N|To Mathrengyl Bear
 = Level 16 Training|AVAILABLE|1138|M|PLAYER|CC|N|Do your level 16 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|16|IZ|1457;Darnassus|
 
 ; -- Druid class quest line to gain swim form
-A A Lesson to Learn|QID|26|M|35.36,08.39|Z|1457;Darnassus|N|From Mathrengyl Bearwalker. This begins your class quest line to learn Aquatic form.|C|Druid|LVL|16|
+A A Lesson to Learn|QID|26|M|35.36,08.39|Z|1457;Darnassus|N|From Mathrengyl Bearwalker. This begins your class quest line to learn Aquatic form.|LVL|16|C|Druid|
 P Moonglade|ACTIVE|26|Z|1450;Moonglade|N|Use your Moonglade portal spell.|C|Druid|
 T A Lesson to Learn|QID|26|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze.|C|Druid|
 A Trial of the Lake|QID|29|PRE|27|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze. This a 30 minute timed quest.|C|Druid|
@@ -270,7 +270,7 @@ T The Twilight Camp|QID|949|M|38.55,86.05|Z|1439; Darkshore|N|To Twilight Tome.|
 A It's All Fun and Games Until...|QID|98042|PRE|949|M|38.55,86.05|Z|1439; Darkshore|N|From Twilight Tome.|
 A Return to Onu|QID|950|PRE|949|M|38.55,86.05|Z|1439; Darkshore|N|From Twilight Tome.|
 
-C It's All Fun and Games Until...|QID|98042|M|39.4,85.4|Z|1439; Darkshore|N|From Twilight Tome.|QO|1|
+C It's All Fun and Games Until...|QID|98042|QO|1|M|39.4,85.4|Z|1439; Darkshore|N|From Twilight Tome.|
 
 N Trash the Phial|PRE|949|N|As you no longer need it, you can safely destroy the Phial of Scrying to free up bag space.|
 
@@ -287,7 +287,7 @@ C A Lost Master|QID|986|M|43.50,76.30|N|Finish up with your Pelts.|US|
 C Buzzbox 525|QID|1003|M|41,80|N|Finish up with your scalps.|US|
 T Buzzbox 525|QID|1003|M|41.40,80.56|N|Finish up with your scalps.|US|
 A Mathystra Relics|QID|951|PRE|950|M|43.5,76.5|Z|1439; Darkshore|N|From Onu.|
-A Swelling Forces|QID|98013|M|43.74,76.49|Z|1439; Darkshore|N|From Arbal.|
+A Swelling Forces|QID|98013|PRE|950|M|43.74,76.49|Z|1439; Darkshore|N|From Arbal.|
 
 H Auberdine|ACTIVE|4740|N|Time to head back and turn stuff in.|
 T WANTED: Murkdeep!|QID|4740|M|37.70,43.40|Z|1439; Darkshore|N|To Sentinel Glynda Nal'Shea.|
@@ -328,7 +328,7 @@ T The Sleeper Has Awakened|QID|5321|M|27.26,35.59|Z|1440;Ashenvale|N|To Liladris
 T The Tower of Althalaxx|QID|967|M|26.2,38.7|Z|1440;Ashenvale|N|Do not get followup.|
 T Therylune's Escape|QID|945|M|22.65,51.92|Z|1440;Ashenvale|N|To Therysil at the Shrine of Aessina.|
 
-f Astranaar|AVAILABLE|741|M|25.53,38.73;26.17,46.43;34.41,47.99|Z|1440;Ashenvale|CC|N|Get the flight path while you're here.|
+f Astranaar|AVAILABLE|741|M|25.53,38.73;26.17,46.43;34.41,47.99|CC|Z|1440;Ashenvale|N|Get the flight path while you're here.|
 F Auberdine|AVAILABLE|741|N|Fly back to turn in quests, repair and sell.|
 
 T The Absent Minded Prospector|QID|731|M|37.44,41.85|Z|1439; Darkshore|N|To Archaeologist Hollee.|
@@ -349,7 +349,7 @@ U The Blackwood Corrupted|ACTIVE|4763|M|52.88,33.39|Z|1439; Darkshore|L|12341|N|
 
 C The Blackwood Corrupted|QID|4763|M|52.50,33.50|Z|1439; Darkshore|N|Clear the furbolgs at the center of the camp and use your Filled Cleansing Bowl on the bonfire, all the furbolgs near by will run to the bonfire but don't panic. \nA hostile Satyr named Xabraxxis will spawn who you need to kill and then loot his bag. \nDo note, if you die you have a short amount of time to run back before he despawns. Otherwise you will have to abandon and start the quest again in Auberdine or wait for someone else to spawn him. \nYou do not have be the one to kill him to get the bag. As long as you are there when he dies and get to it before it despawns.|U|12347|
 
-N Trash the bowl|QID|4763|N|Filled Cleansing Bowl, it is no longer needed and wastes bag space. Check off this step when done.|ITEM|12347|
+N Trash the bowl|QID|4763|ITEM|12347|N|Filled Cleansing Bowl, it is no longer needed and wastes bag space. Check off this step when done.|
 
 C Fruit of the Sea|QID|1138|M|50.00,22.00|Z|1439; Darkshore|N|Kill Reef Crawlers and Encrusted Tide Crawlers until you have 6 Fine Crab Chunks.|US|
 
@@ -360,12 +360,12 @@ A Gyromast's Retrieval|QID|2098|M|56.67,13.49|Z|1439; Darkshore|N|From Gelkak Gy
 C Gyromast's Retrieval|QID|2098|QO|2|M|55.41,12.52|Z|1439; Darkshore|N|Swim to the boat wreckage ahead of you and kill murlocs until you find the Middle of Gelkak's Key.|
 C Gyromast's Retrieval|QID|2098|QO|3|N|Kill Raging Reef Crawlers until you find the Bottom of Gelkak's Key.|
 C Mathystra Relics|QID|951|QO|1|M|59.55,15.66|Z|1439; Darkshore|N|Look for the relics on the ground in the area of the Ruins of Mathystra.|S|NC|
-C Swelling Forces|QID|98013|M|43.54,76.69|Z|1439; Darkshore|QO|1;2;3|N|Kill Stormscale Myrmidon, Sorceress, and Warriors.|S|
+C Swelling Forces|QID|98013|QO|1;2;3|M|43.54,76.69|Z|1439; Darkshore|N|Kill Stormscale Myrmidon, Sorceress, and Warriors.|S|
 
-l Baron Marinous|AVAILABLE|98028|N|Kill nagas and collect 20 Mathystral Amulet Fragment Mathystral Amulet Fragment.|L|279276 20|ITEM|279276|
-N Baron Marinous|AVAILABLE|98028|N|Combine the fragments into an amulet.|U|279276|L|279277|ITEM|279277|NC|
+l Baron Marinous|AVAILABLE|98028|L|279276 20|ITEM|279276|N|Kill nagas and collect 20 Mathystral Amulet Fragment Mathystral Amulet Fragment.|
+N Baron Marinous|AVAILABLE|98028|L|279277|ITEM|279277|N|Combine the fragments into an amulet.|U|279276|NC|
 N Baron Marinous|AVAILABLE|98028|M|59.09,22.93|Z|1439; Darkshore|N|Use amulet at Fathom Stone (bottom of the stairs, only shows when you have an amulet). This spawns an elite elemental named Baron Marinous. Note: The Amulet is a one-use item, if you don't kill him, you will need to loot fragments to make a new one.|U|279277|NC|
-K Baron Marinous|AVAILABLE|98028|M|59.09,22.93|Z|1439; Darkshore|N|Kill Baron Marious (21 Elite) and loot the Clouded Water Globe to start a new quest.|L|279275|ITEM|279275|
+K Baron Marinous|AVAILABLE|98028|M|59.09,22.93|Z|1439; Darkshore|L|279275|ITEM|279275|N|Kill Baron Marious (21 Elite) and loot the Clouded Water Globe to start a new quest.|
 A Baron Marinous|QID|98028|M|59.2,22.6|Z|1439; Darkshore|N|Get the quest from the Clouded Water Globe.|U|279275|
 
 C Gyromast's Retrieval|QID|2098|QO|1|M|58.45,13.34|Z|1439; Darkshore|N|Head east of Gelkak Gyromast and slay Giant Foreststrider until you get Top of Gelkak's Key.|
@@ -377,13 +377,13 @@ T Gyromast's Revenge|QID|2078|M|56.7,13.5|Z|1439; Darkshore|N|To Gelkak Gyromast
 N Trash the key|QID|2078|N|Destroy Gyromast's Key, it is useless and wastes precious bag space. Check off this step when done.|
 
 C Mathystra Relics|QID|951|QO|1|M|59.55,15.66|Z|1439; Darkshore|N|Look for the relics on the ground in the area of the Ruins of Mathystra.|US|NC|
-C Swelling Forces|QID|98013|M|43.54,76.69|Z|1439; Darkshore|QO|1;2;3|N|Kill Stormscale Myrmidon, Sorceress, and Warriors.|US|
-C Holy Diver|QID|87760|M|49.57,13.86|Z|1439; Darkshore|QO|1|N|Kill Stormscale Beastmistress and loot her Rod of Deep Dominion.|
+C Swelling Forces|QID|98013|QO|1;2;3|M|43.54,76.69|Z|1439; Darkshore|N|Kill Stormscale Myrmidon, Sorceress, and Warriors.|US|
+C Holy Diver|QID|87760|QO|1|M|49.57,13.86|Z|1439; Darkshore|N|Kill Stormscale Beastmistress and loot her Rod of Deep Dominion.|
 
 H Auberdine|ACTIVE|87760|N|Hearth or run back to Auberdine.|
 
 T The Blackwood Corrupted|QID|4763|M|37.40,40.13|Z|1439; Darkshore|N|To Thundris Windweaver|
-A Researching the Corruption|QID|1275|M|38.33,43.04|Z|1439; Darkshore|N|This is a dungeon quest for BFD. If you're not interested skip this step, this guide won't follow through with this quest.|DUNGEON|
+A Researching the Corruption|QID|1275|M|38.33,43.04|Z|1439; Darkshore|DUNGEON|N|This is a dungeon quest for BFD. If you're not interested skip this step, this guide won't follow through with this quest.|
 T Holy Diver|QID|87760|M|36.62,45.58|Z|1439; Darkshore|N|To Gwennyth Bly'Leggonde.|
 T Fruit of the Sea|QID|1138|M|36.10,44.93|Z|1439; Darkshore|N|To Gubber Blump.|
 
@@ -392,32 +392,32 @@ F Rut'theran Village|ACTIVE|951|M|36.34,45.58|Z|1439; Darkshore|N|Time to head b
 ; -- if 20, Druid Cat form quests
 
 A The Great Cat Spirit|QID|98393|M|35.36,08.39|Z|1457;Darnassus|N|From Mathrengyl Bearwalker on the second floor.|C|Druid|
-P Moonglade|ACTIVE|98393|M|PLAYER|CC|N|Teleport to Moonglade.|C|Druid|LVL|20|
+P Moonglade|ACTIVE|98393|M|PLAYER|CC|N|Teleport to Moonglade.|LVL|20|C|Druid|
 T The Great Cat Spirit|QID|98393|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze.|C|Druid|
 
-A The Great Windborne Cat Spirit|QID|98341|PRE|98393|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|C|Druid|R|Skyborne|
-T The Great Windborne Cat Spirit|QID|98341|M|44.0,73.6|Z|1450;Moonglade|N|To Avatar of Saeyleenan.|C|Druid|R|Skyborne|
-A The Great Windborne Cat Spirit|QID|98404|PRE|98341|M|44.0,73.6|Z|1450;Moonglade|N|From Avatar of Saeyleenan.|C|Druid|R|Skyborne|
-N Don't forget Stealth|ACTIVE|98404|M|72.11,62.03|Z|1450;Moonglade|N|Click the statue at the entrance to gain stealth. (Stay humanoid)|C|Druid|R|Skyborne|
-C The Great Windborne Cat Spirit|QID|98404|M|75.16,67.40|Z|1450;Moonglade|QO|2|N|Head straight over the bridge to collect the Relic of the Claw.|C|Druid|R|Skyborne|
-C The Great Windborne Cat Spirit|QID|98404|M|74.46,65.12|Z|1450;Moonglade|QO|3|N|Head one level downstairs to collect the Relic of the Silent Shadow.|C|Druid|R|Skyborne|
-C The Great Windborne Cat Spirit|QID|98404|M|72.43,65.61|Z|1450;Moonglade|QO|1|N|Finally, go further down to the end of the cave to collect the Relic of the Fang.|C|Druid|R|Skyborne|
-T The Great Windborne Cat Spirit|QID|98404|M|44.0,73.6|Z|1450;Moonglade|N|To Avatar of Saeyleenan.|C|Druid|R|Skyborne|
-A Blessings of the Great Windborne Cat Spirit|QID|98738|PRE|98404|M|44.0,73.6|Z|1450;Moonglade|N|From Avatar of Saeyleenan.|C|Druid|R|Skyborne|
+A The Great Windborne Cat Spirit|QID|98341|PRE|98340^98393|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|R|Skyborne|C|Druid|
+T The Great Windborne Cat Spirit|QID|98341|M|44.0,73.6|Z|1450;Moonglade|N|To Avatar of Saeyleenan.|R|Skyborne|C|Druid|
+A The Great Windborne Cat Spirit|QID|98404|PRE|98341|M|44.0,73.6|Z|1450;Moonglade|N|From Avatar of Saeyleenan.|R|Skyborne|C|Druid|
+N Don't forget Stealth|ACTIVE|98404|M|72.11,62.03|Z|1450;Moonglade|N|Click the statue at the entrance to gain stealth. (Stay humanoid)|R|Skyborne|C|Druid|
+C The Great Windborne Cat Spirit|QID|98404|QO|2|M|75.16,67.40|Z|1450;Moonglade|N|Head straight over the bridge to collect the Relic of the Claw.|R|Skyborne|C|Druid|
+C The Great Windborne Cat Spirit|QID|98404|QO|3|M|74.46,65.12|Z|1450;Moonglade|N|Head one level downstairs to collect the Relic of the Silent Shadow.|R|Skyborne|C|Druid|
+C The Great Windborne Cat Spirit|QID|98404|QO|1|M|72.43,65.61|Z|1450;Moonglade|N|Finally, go further down to the end of the cave to collect the Relic of the Fang.|R|Skyborne|C|Druid|
+T The Great Windborne Cat Spirit|QID|98404|M|44.0,73.6|Z|1450;Moonglade|N|To Avatar of Saeyleenan.|R|Skyborne|C|Druid|
+A Blessings of the Great Windborne Cat Spirit|QID|98738|PRE|98404|M|44.0,73.6|Z|1450;Moonglade|N|From Avatar of Saeyleenan.|R|Skyborne|C|Druid|
 T Blessings of the Great Windborne Cat Spirit|QID|98738|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze. (You can cheat and use your Moonglade portal to cross the zone faster.)|C|Druid|
 
-A The Great Cat Spirit|QID|98394|PRE|98393|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|C|Druid|R|Night Elf|
-T The Great Cat Spirit|QID|98394|M|54.6,75.0|Z|1450;Moonglade|N|To Great Cat Spirit.|C|Druid|R|Night Elf|
-A The Great Cat Spirit|QID|98396|PRE|98394|M|44.0,73.6|Z|1450;Moonglade|N|From Great Cat Spirit.|C|Druid|R|Night Elf|
-N Don't forget Stealth|ACTIVE|98396|M|72.5,66.0|Z|1450;Moonglade|N|Click the statue at the entrance to gain stealth. (Stay humanoid)|C|Druid|R|Night Elf|
-C The Great Cat Spirit|QID|98396|M|75.16,67.40|Z|1450;Moonglade|QO|2|N|Head straight over the bridge to collect the Relic of the Claw.|C|Druid|R|Night Elf|
-C The Great Cat Spirit|QID|98396|M|74.46,65.12|Z|1450;Moonglade|QO|3|N|Head one level downstairs to collect the Relic of the Silent Shadow.|C|Druid|R|Night Elf|
-C The Great Cat Spirit|QID|98396|M|72.43,65.61|Z|1450;Moonglade|QO|1|N|Finally, go further down to the end of the cave to collect the Relic of the Fang.|C|Druid|R|Night Elf|
-T The Great Cat Spirit|QID|98396|M|44.0,73.6|Z|1450;Moonglade|N|To Great Cat Spirit.|C|Druid|R|Night Elf|
-A Blessings of the Great Cat Spirit|QID|98731|PRE|98396|M|44.0,73.6|Z|1450;Moonglade|N|From Great Cat Spirit.|C|Druid|R|Night Elf|
-T Blessings of the Great Cat Spirit|QID|98731|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze. (You can cheat and use your Moonglade portal to cross the zone faster.)|C|Druid|R|Night Elf|
+A The Great Cat Spirit|QID|98394|PRE|98340^98393|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|R|Night Elf|C|Druid|
+T The Great Cat Spirit|QID|98394|M|54.6,75.0|Z|1450;Moonglade|N|To Great Cat Spirit.|R|Night Elf|C|Druid|
+A The Great Cat Spirit|QID|98396|PRE|98394|M|44.0,73.6|Z|1450;Moonglade|N|From Great Cat Spirit.|R|Night Elf|C|Druid|
+N Don't forget Stealth|ACTIVE|98396|M|72.5,66.0|Z|1450;Moonglade|N|Click the statue at the entrance to gain stealth. (Stay humanoid)|R|Night Elf|C|Druid|
+C The Great Cat Spirit|QID|98396|QO|2|M|75.16,67.40|Z|1450;Moonglade|N|Head straight over the bridge to collect the Relic of the Claw.|R|Night Elf|C|Druid|
+C The Great Cat Spirit|QID|98396|QO|3|M|74.46,65.12|Z|1450;Moonglade|N|Head one level downstairs to collect the Relic of the Silent Shadow.|R|Night Elf|C|Druid|
+C The Great Cat Spirit|QID|98396|QO|1|M|72.43,65.61|Z|1450;Moonglade|N|Finally, go further down to the end of the cave to collect the Relic of the Fang.|R|Night Elf|C|Druid|
+T The Great Cat Spirit|QID|98396|M|44.0,73.6|Z|1450;Moonglade|N|To Great Cat Spirit.|R|Night Elf|C|Druid|
+A Blessings of the Great Cat Spirit|QID|98731|PRE|98396|M|44.0,73.6|Z|1450;Moonglade|N|From Great Cat Spirit.|R|Night Elf|C|Druid|
+T Blessings of the Great Cat Spirit|QID|98731|M|56.21,30.62|Z|1450;Moonglade|N|To Dendrite Starblaze. (You can cheat and use your Moonglade portal to cross the zone faster.)|R|Night Elf|C|Druid|
 
-A To Darnassus|QID|98397|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|C|Druid|
+A To Darnassus|QID|98397|PRE|98731^98738^98739|M|56.21,30.62|Z|1450;Moonglade|N|From Dendrite Starblaze.|C|Druid|
 T To Darnassus|QID|98397|M|35.36,08.39|Z|1457;Darnassus|N|To Mathrengyl Bearwalker on the second floor.|C|Druid|
 
 F Rut'theran Village|ACTIVE|942|M|36.34,45.58|Z|1439; Darkshore|N|Head back to Rut'theran Village, then to Auberdine.|C|Druid|

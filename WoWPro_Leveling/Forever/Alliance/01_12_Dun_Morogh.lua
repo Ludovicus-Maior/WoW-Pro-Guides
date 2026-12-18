@@ -9,31 +9,31 @@ C Dwarven Outfitters|QID|179|M|29.80,74.30|Z|1426; Dun Morogh|L|750 8|ITEM|750|N
 T Dwarven Outfitters|QID|179|M|29.92,71.21|Z|1426; Dun Morogh|N|To Sten Stoutarm.|
 
 ; Quest name changes depending upon your class
-A Simple Rune|QID|3106|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Warrior|R|Dwarf|
-A Consecrated Rune|QID|3107|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Paladin|R|Dwarf|
-A Etched Rune|QID|3108|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Hunter|R|Dwarf|
-A Encrypted Rune|QID|3109|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Rogue|R|Dwarf|
-A Hallowed Rune|QID|3110|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Priest|R|Dwarf|
-A Simple Memorandum|QID|3112|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Warrior|R|Gnome|
-A Encrypted Memorandum|QID|3113|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Rogue|R|Gnome|
-A Glyphic Memorandum|QID|3114|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Mage|R|Gnome|
-A Tainted Memorandum|QID|3115|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Warlock|R|Gnome|
-A Hallowed Memorandum|QID|98574|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|C|Priest|R|Gnome|
-A Archaic Rune|QID|98581|PRE|179|M|29.94,71.30|Z|1426; Dun Morogh|N|From Sten Stoutarm.|C|Shaman|R|Dwarf|
+A Simple Rune|QID|3106|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Dwarf|C|Warrior|
+A Consecrated Rune|QID|3107|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Dwarf|C|Paladin|
+A Etched Rune|QID|3108|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Dwarf|C|Hunter|
+A Encrypted Rune|QID|3109|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Dwarf|C|Rogue|
+A Hallowed Rune|QID|3110|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Dwarf|C|Priest|
+A Simple Memorandum|QID|3112|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Gnome|C|Warrior|
+A Encrypted Memorandum|QID|3113|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Gnome|C|Rogue|
+A Glyphic Memorandum|QID|3114|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Gnome|C|Mage|
+A Tainted Memorandum|QID|3115|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Gnome|C|Warlock|
+A Hallowed Memorandum|QID|98574|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|R|Gnome|C|Priest|
+A Archaic Rune|QID|98581|PRE|179|M|29.94,71.30|Z|1426; Dun Morogh|N|From Sten Stoutarm.|R|Dwarf|C|Shaman|
 A Coldridge Valley Mail Delivery|QID|233|PRE|179|M|29.92,71.21|Z|1426; Dun Morogh|N|From Sten Stoutarm|
 r Sell Junk|AVAILABLE|170|M|30.09,71.56|Z|1426; Dun Morogh|N|Sell your junk to Adlin Pridedrift.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|
 A A New Threat|QID|170|PRE|179|M|29.71,71.25|Z|1426; Dun Morogh|N|From Balir Frosthammer|
-T Simple Rune|QID|3106|M|28.83,67.24|Z|1426; Dun Morogh|N|To Thran Khorman in Anvilmar.|C|Warrior|R|Dwarf|
-T Consecrated Rune|QID|3107|M|28.83,68.33|Z|1426; Dun Morogh|N|To Bromos Grummner in Anvilmar.|C|Paladin|R|Dwarf|
-T Etched Rune|QID|3108|M|29.17,67.45|Z|1426; Dun Morogh|N|To Thorgas Grimson in Anvilmar.|C|Hunter|R|Dwarf|
-T Encrypted Rune|QID|3109|M|28.37,67.51|Z|1426; Dun Morogh|N|To Solm Hargrin in Anvilmar.|C|Rogue|R|Dwarf|
-T Hallowed Rune|QID|3110|M|28.60,66.38|Z|1426; Dun Morogh|N|To Branstock Khalder in Anvilmar.|C|Priest|R|Dwarf|
-T Simple Memorandum|QID|3112|M|28.83,67.24|Z|1426; Dun Morogh|N|To Thran Khorman in Anvilmar.|C|Warrior|R|Gnome|
-T Encrypted Memorandum|QID|3113|M|28.37,67.51|Z|1426; Dun Morogh|N|To Solm Hargrin in Anvilmar.|C|Rogue|R|Gnome|
-T Glyphic Memorandum|QID|3114|M|28.71,66.37|Z|1426; Dun Morogh|N|To Marryk Nurribit in Anvilmar.|C|Mage|R|Gnome|
-T Tainted Memorandum|QID|3115|M|28.65,66.14|Z|1426; Dun Morogh|N|To Alamar Grimm in Anvilmar.|C|Warlock|R|Gnome|
-T Hallowed Memorandum|QID|98574|M|28.60,66.38|Z|1426; Dun Morogh|N|To Branstock Khalder in Anvilmar.|C|Priest|R|Gnome|
-T Archaic Rune|QID|98581|M|28.86,66.23|Z|1426; Dun Morogh|N|To Teo Hammerstorm in Anvilmar.|C|Shaman|R|Dwarf|
+T Simple Rune|QID|3106|M|28.83,67.24|Z|1426; Dun Morogh|N|To Thran Khorman in Anvilmar.|R|Dwarf|C|Warrior|
+T Consecrated Rune|QID|3107|M|28.83,68.33|Z|1426; Dun Morogh|N|To Bromos Grummner in Anvilmar.|R|Dwarf|C|Paladin|
+T Etched Rune|QID|3108|M|29.17,67.45|Z|1426; Dun Morogh|N|To Thorgas Grimson in Anvilmar.|R|Dwarf|C|Hunter|
+T Encrypted Rune|QID|3109|M|28.37,67.51|Z|1426; Dun Morogh|N|To Solm Hargrin in Anvilmar.|R|Dwarf|C|Rogue|
+T Hallowed Rune|QID|3110|M|28.60,66.38|Z|1426; Dun Morogh|N|To Branstock Khalder in Anvilmar.|R|Dwarf|C|Priest|
+T Simple Memorandum|QID|3112|M|28.83,67.24|Z|1426; Dun Morogh|N|To Thran Khorman in Anvilmar.|R|Gnome|C|Warrior|
+T Encrypted Memorandum|QID|3113|M|28.37,67.51|Z|1426; Dun Morogh|N|To Solm Hargrin in Anvilmar.|R|Gnome|C|Rogue|
+T Glyphic Memorandum|QID|3114|M|28.71,66.37|Z|1426; Dun Morogh|N|To Marryk Nurribit in Anvilmar.|R|Gnome|C|Mage|
+T Tainted Memorandum|QID|3115|M|28.65,66.14|Z|1426; Dun Morogh|N|To Alamar Grimm in Anvilmar.|R|Gnome|C|Warlock|
+T Hallowed Memorandum|QID|98574|M|28.60,66.38|Z|1426; Dun Morogh|N|To Branstock Khalder in Anvilmar.|R|Gnome|C|Priest|
+T Archaic Rune|QID|98581|M|28.86,66.23|Z|1426; Dun Morogh|N|To Teo Hammerstorm in Anvilmar.|R|Dwarf|C|Shaman|
 = Level 2 Training|ACTIVE|170|M|PLAYER|CC|N|Do your level 2 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|2|IZ|Anvilmar|
 
 ; -- Warlock Imp quest
@@ -70,7 +70,7 @@ r Sell and Repair|ACTIVE|3361|M|28.77,66.37|Z|1426; Dun Morogh|N|Repair and sell
 
 T Beginnings|QID|1599|M|28.65,66.14|Z|1426; Dun Morogh|N|To Alamar Grimm in Anvilmar.|C|Warlock|
 ; -- Shaman Call of Earth quest line start
-A Call of Earth|QID|94373|M|28.85,66.20|Z|1426; Dun Morogh|N|To Teo Hammerstorm.|C|Shaman|LVL|4|
+A Call of Earth|QID|94373|M|28.85,66.20|Z|1426; Dun Morogh|N|To Teo Hammerstorm.|LVL|4|C|Shaman|
 C Call of Earth|QID|94373|M|27.59,81.10|Z|1426; Dun Morogh|L|264356 2|ITEM|264356|N|Frostmane Novices and Troll Whelps.|C|Shaman|S|
 = Level 4 Training|AVAILABLE|97277|M|PLAYER|CC|N|Do your level 4 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|4|IZ|Anvilmar|
 T A Refugee's Quandary|QID|3361|M|28.49,67.63|Z|1426; Dun Morogh|N|To Felix Whindlebolt.|
@@ -90,11 +90,11 @@ C The Boar Hunter|QID|183|QO|1|M|22.00,72.00|Z|1426; Dun Morogh|N|Kill Small Cra
 T The Boar Hunter|QID|183|M|22.60,71.43|CS|Z|1426; Dun Morogh|N|To Talin Keeneye.|
 ; -- Shaman Call of Earth quest line completion
 T Call of Earth|QID|94373|M|28.87,66.23|Z|1426; Dun Morogh|N|To Teo Hammerstorm back in Anvilmar.|C|Shaman|
-A Call of Earth|QID|94374|PRE|94373|M|28.85,66.20|Z|1426; Dun Morogh|N|From Teo Hammerstorm.|C|Shaman|
-T Call of Earth|QID|94374|M|24.85,61.85|Z|1426; Dun Morogh|N|To Minor Manifestation of Earth.\n[color=FF0000]NOTE: [/color]Climb the hill behind Anvilmar as you did before; except this time continue west past the camp to the Spirit Stone.\nDrink (use) the Earth Sapta near the Spirit Stone to summon it.|C|Shaman|U|6635|
-A Call of Earth|QID|94375|PRE|94374|M|24.89,61.82|Z|1426; Dun Morogh|N|From Minor Manifestation of Earth.|C|Shaman|
+A Call of Earth|QID|94374|PRE|1516^1519^92466^94373|M|28.85,66.20|Z|1426; Dun Morogh|N|From Teo Hammerstorm.|C|Shaman|
+T Call of Earth|QID|94374|M|24.85,61.85|Z|1426; Dun Morogh|N|To Minor Manifestation of Earth.\n[color=FF0000]NOTE: [/color]Climb the hill behind Anvilmar as you did before; except this time continue west past the camp to the Spirit Stone.\nDrink (use) the Earth Sapta near the Spirit Stone to summon it.|U|6635|C|Shaman|
+A Call of Earth|QID|94375|PRE|1517^1520^92467^94374|M|24.89,61.82|Z|1426; Dun Morogh|N|From Minor Manifestation of Earth.|C|Shaman|
 ; -- Priest quest line start
-A In Favor of the Light|QID|5626|M|28.60,66.38|Z|1426; Dun Morogh|N|From Branstock Khalder in Anvilmar.|C|Priest|R|Dwarf,Gnome|
+A In Favor of the Light|QID|5626|M|28.60,66.38|Z|1426; Dun Morogh|N|From Branstock Khalder in Anvilmar.|R|Dwarf,Gnome|C|Priest|
 ;
 R Coldridge Pass|ACTIVE|282|M|31.23,72.39|N|Follow the road east to Coldridge Pass.\n[color=FF0000]NOTE: [/color]If your bags are getting full, stop and sell as you pass Anvilmar.|C|-Priest,-Shaman|
 R Coldridge Pass|ACTIVE|282|M|31.23,72.39|N|Exit Anvilmar and follow the road east to Coldridge Pass.\n[color=FF0000]NOTE: [/color]If your bags are getting full, sell before you leave Anvilmar.|C|Priest,Shaman|
@@ -104,7 +104,7 @@ A The Adventurer|QID|96628|PRE|97277&3365&282|LEAD|96608|M|33.45,71.92|Z|1426; D
 A Supplies to Tannok|QID|2160|M|33.85,72.23|N|From Hands Springsprocket.|
 ; ** End of Coldridge Valley
 
-C Beer Basted Boar Ribs|AVAILABLE|384|M|47.37,63.40|Z|1426; Dun Morogh|L|2886 6|ITEM|2886|N|Kill Crag Boars for Ribs.|T|Crag Boar|S!US|IZ|-Kharanos|
+C Beer Basted Boar Ribs|AVAILABLE|384|M|47.37,63.40|Z|1426; Dun Morogh|L|2886 6|ITEM|2886|N|Kill Crag Boars for Ribs.|T|Crag Boar|IZ|-Kharanos|S!US|
 R Kharanos|ACTIVE|96628|M|46.42,54.71|N|Go through the tunnel to Dun Morogh and follow the road to Kharanos.\n[color=FF0000]NOTE: [/color]As of now, you will start to come across aggressive mobs (red) that will attack you.|LVL|5;-1020|S|
 L Level 6|ACTIVE|96628|N|Grind until you're within 7 bubbles of level 6.|LVL|5;-1020|
 R Kharanos|ACTIVE|96628|M|46.42,54.71|N|Go through the tunnel to Dun Morogh and follow the road to Kharanos.\n[color=FF0000]NOTE: [/color]As of now, you will start to come across aggressive mobs (red) that will attack you.|US|
@@ -114,17 +114,17 @@ C The Great Outdoors|QID|96608|QO|1;2|M|46.61,53.95|Z|1426; Dun Morogh|N|Sit and
 T The Great Outdoors|QID|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|To Eric Brighthammer.| ;410 exp
 
 N Camping 101|AVAILABLE|384|N|Completing a Camping 101 quest teaches you the recipe for a campsite item, which can provide useful buffs or services around your campfire.\n\n[color=FF0000]NOTE: [/color]Check with Eric Brighthammer for a quest matching each profession you've learned. If you haven't learned a profession yet, go learn it first and return to Eric for its quest.\n\nManually check this step off to continue.|
-A Camping 101: Leatherworking|QID|96031|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Leatherworking;165|SPELL|Leatherworking; 2108; Flip|IZ|Dun Morogh|
-A Camping 101: Blacksmithing|QID|96044|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Blacksmithing;164|SPELL|Blacksmithing; 2018; Flip|IZ|Dun Morogh|
-A Camping 101: Alchemy|QID|96045|PRE|96608|M|66.33,55.69|Z|1455; Ironforge|N|From Vosur Brakthel.|P|Alchemy;171|SPELL|Alchemy; 2259; Flip|IZ|Ironforge|
-A Camping 101: Mining|QID|96046|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Mining;186|SPELL|Mining; 2575; Flip|IZ|Dun Morogh|
-A Camping 101: First Aid|QID|96047|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|First Aid;129|SPELL|First Aid; 3273; Flip|IZ|Dun Morogh|
-A Camping 101: Herbalism|QID|96055|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Herbalism;182|SPELL|Herbalism; 2366; Flip|IZ|Dun Morogh|
-A Camping 101: Skinning|QID|96056|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Skinning;393|SPELL|Skinning; 8613; Flip|IZ|Dun Morogh|
-A Camping 101: Tailoring|QID|96057|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Tailoring;197|SPELL|Tailoring; 3908; Flip|IZ|Dun Morogh|
-A Camping 101: Engineering|QID|96058|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Engineering;202|SPELL|Engineering; 4036; Flip|IZ|Dun Morogh|
-A Camping 101: Enchanting|QID|96059|PRE|96608|M|60.27,45.37|Z|1455; Ironforge|N|From Thonys Pillarstone.|P|Enchanting;333|SPELL|Enchanting; 7411; Flip|IZ|Ironforge|
-A Camping 101: Cooking|QID|96629|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|IZ|Dun Morogh| ;270 exp
+A Camping 101: Leatherworking|QID|96031|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Leatherworking;165|SPELL|Leatherworking; 2108; Flip|IZ|Dun Morogh|
+A Camping 101: Blacksmithing|QID|96044|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Blacksmithing;164|SPELL|Blacksmithing; 2018; Flip|IZ|Dun Morogh|
+A Camping 101: Alchemy|QID|96045|PRE|95998^96101^96604^96605^96606^96607^96608|M|66.33,55.69|Z|1455; Ironforge|N|From Vosur Brakthel.|P|Alchemy;171|SPELL|Alchemy; 2259; Flip|IZ|Ironforge|
+A Camping 101: Mining|QID|96046|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Mining;186|SPELL|Mining; 2575; Flip|IZ|Dun Morogh|
+A Camping 101: First Aid|QID|96047|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|First Aid;129|SPELL|First Aid; 3273; Flip|IZ|Dun Morogh|
+A Camping 101: Herbalism|QID|96055|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Herbalism;182|SPELL|Herbalism; 2366; Flip|IZ|Dun Morogh|
+A Camping 101: Skinning|QID|96056|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Skinning;393|SPELL|Skinning; 8613; Flip|IZ|Dun Morogh|
+A Camping 101: Tailoring|QID|96057|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Tailoring;197|SPELL|Tailoring; 3908; Flip|IZ|Dun Morogh|
+A Camping 101: Engineering|QID|96058|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Engineering;202|SPELL|Engineering; 4036; Flip|IZ|Dun Morogh|
+A Camping 101: Enchanting|QID|96059|PRE|95998^96101^96604^96605^96606^96607^96608|M|60.27,45.37|Z|1455; Ironforge|N|From Thonys Pillarstone.|P|Enchanting;333|SPELL|Enchanting; 7411; Flip|IZ|Ironforge|
+A Camping 101: Cooking|QID|96629|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|IZ|Dun Morogh| ;270 exp
 
 t Camping 101: Leatherworking|QID|96031|M|39.60,34.00|Z|1455; Ironforge|N|To Gretta Finespindle.|IZ|Ironforge|
 t Camping 101: Blacksmithing|QID|96044|M|45.34,51.94|Z|1426; Dun Morogh|N|To Tognus Flintfire.|IZ|Kharanos|
@@ -142,7 +142,7 @@ A Beer Basted Boar Ribs|QID|384|PRE|420|M|46.83,52.36|Z|1426; Dun Morogh|N|From 
 C Beer Basted Boar Ribs|QID|384|M|47.37,63.40|Z|1426; Dun Morogh|L|2886 6|ITEM|2886|N|Crag Boars.|S|
 = Level 6 Training|QID|400|M|PLAYER|CC|N|Do your level 6 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|6|IZ|Kharanos^Thunderbrew Distillery|
 T In Favor of the Light|QID|5626|M|47.34,52.18|Z|1426; Dun Morogh|N|To Maxan Anvol.|
-A Garments of the Light|QID|5625|PRE|5626|M|47.34,52.18|Z|1426; Dun Morogh|N|From Maxan Anvol.|C|Priest|R|Dwarf,Gnome|
+A Garments of the Light|QID|5625|PRE|5626|M|47.34,52.18|Z|1426; Dun Morogh|N|From Maxan Anvol.|R|Dwarf,Gnome|C|Priest|
 A Dawn in the Mountains|QID|99158|PRE|96608|LEAD|99159|M|47.34,52.18|Z|1426; Dun Morogh|N|From Maxan Anvol, the Priest trainer.|
 T Supplies to Tannok|QID|2160|M|47.22,52.19|Z|1426; Dun Morogh|N|To Tannok Frosthammer.|
 h Thunderbrew Distillery|ACTIVE|98322|M|47.38,52.52|Z|1426; Dun Morogh|N|Set your hearthstone with Innkeeper Belm.|
@@ -164,8 +164,8 @@ T Secure the Mountain|QID|98322|M|44.10,57.06|Z|1426; Dun Morogh|N|To Mountainee
 A Secure the Mountain|QID|98319|PRE|98322|M|44.10,57.06|Z|1426; Dun Morogh|N|From Mountaineer Gretchen.|
 C Ammo for Rumbleshot|QID|5541|M|44.13,56.95|Z|1426; Dun Morogh|L|13850|N|Loot Rumbleshot's Ammo from the Ammo Crate at Mountaineer Gretchen's camp.|
 T Ammo for Rumbleshot|QID|5541|M|40.69,65.13|Z|1426; Dun Morogh|N|To Hegnar Rumbleshot.\n[color=FF0000]NOTE: [/color]You can walk up the hill directly behind the camp to reach the road.|
-C The Grizzled Den|QID|313|M|42.13,51.58|Z|1426; Dun Morogh|L|2671 8|ITEM|2671|N|any Wendigo around Grizzled Den.|S|IZ|The Grizzled Den|
-C Flintfire's Shipment|QID|98321|M|43.51,49.49|Z|1426; Dun Morogh|L|280413 8|N|Collect Flintfire's Shipment from inside the cave.|S|IZ|The Grizzled Den|
+C The Grizzled Den|QID|313|M|42.13,51.58|Z|1426; Dun Morogh|L|2671 8|ITEM|2671|N|any Wendigo around Grizzled Den.|IZ|The Grizzled Den|S|
+C Flintfire's Shipment|QID|98321|M|43.51,49.49|Z|1426; Dun Morogh|L|280413 8|N|Collect Flintfire's Shipment from inside the cave.|IZ|The Grizzled Den|S|
 R The Grizzled Den|ACTIVE|313|M|42.30,55.14|Z|1426; Dun Morogh|N|Make your way north to The Grizzled Den.|
 R Secure the Mountain|ACTIVE|98319|QO|1|M|43.03,49.60|Z|1426; Dun Morogh|N|Locate Mountaineer Cornelius' body at the back of the cave.|
 C Flintfire's Shipment|QID|98321|M|41.99,49.40|Z|1426; Dun Morogh|L|280413 8|N|Collect Flintfire's Shipment from inside the cave.\n[color=FF0000]NOTE: [/color]They have static spawnpoints.|US|
@@ -211,7 +211,7 @@ T Your Package Has Arrived|QID|97263|M|47.16,13.86|Z|1455; Ironforge|N|To Eldrun
 = Fishing|AVAILABLE|98326|M|48.06,6.91|Z|1455; Ironforge|N|Learn fishing from Grimnur Stonebrand on the top floor of the building behind you.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|SPELL|Apprentice Fishing;7620|IZ|Ironforge|
 B Fishing Pole|AVAILABLE|98326|M|48.16,6.52|Z|1455; Ironforge|L|6256|N|Buy a Fishing Pole from Tansy Puddlefizz on your way out.\n[color=FF0000]NOTE: [/color]Skip this if you can't afford the 25 copper.|IZ|Ironforge|
 r Housekeeping|AVAILABLE|98326|N|Before leaving Ironforge, take a minute to visit the bank to pick up or drop off items, the Auction House, or any of the profession trainers.\n[color=FF0000]NOTE: [/color]Manually check this step off when you are done.|IZ|Ironforge|
-A Camping 101: Fishing|QID|96050|PRE|96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Fishing;356|SPELL|Fishing; 7620; Flip|IZ|Dun Morogh|
+A Camping 101: Fishing|QID|96050|PRE|95998^96101^96604^96605^96606^96607^96608|M|46.71,53.95|Z|1426; Dun Morogh|N|From Eric Brighthammer.|P|Fishing;356|SPELL|Fishing; 7620; Flip|IZ|Dun Morogh|
 R Chill Breeze Valley|AVAILABLE|98326|M|41.65,47.17|Z|1426; Dun Morogh|N|Cut through here to get to the western areas by the lake.|
 R Iceflow Lake|AVAILABLE|98326|M|34.70,44.93|Z|1426; Dun Morogh|N|Continue west through Chill Breeze Valley.|
 A Frosthowl|QID|98326|M|31.53,44.65|Z|1426; Dun Morogh|N|From Gretta Ganter standing on the dock on the southern shore.|
@@ -238,9 +238,9 @@ T A Favor for Evershine|QID|319|M|30.19,45.72|Z|1426; Dun Morogh|N|To Rejold Bar
 A Return to Bellowfiz|QID|320|PRE|319|M|30.19,45.72|Z|1426; Dun Morogh|N|From Rejold Barleybrew.|
 T The Perfect Stout|QID|315|M|30.19,45.72|Z|1426; Dun Morogh|N|To Rejold Barleybrew.\n[color=FF0000]NOTE: [/color]Hold off accepting the follow-up quest for now.|NA| ;780
 ;A Shimmer Stout|QID|413|PRE|315|M|30.19,45.72|Z|1426; Dun Morogh|N|From Rejold Barleybrew.| ** Let's delay this until we return with the breadcrumb. - Hendo72
-A The Hunter's Path|QID|6075|M|30.6,45.4|Z|1426; Dun Morogh|N|From Tristane Shadowstone.\n[color=FF0000]NOTE: [/color]This starts your class quest chain to tame your pet.|C|Hunter|R|Dwarf|LVL|10|
+A The Hunter's Path|QID|6075|M|30.6,45.4|Z|1426; Dun Morogh|N|From Tristane Shadowstone.\n[color=FF0000]NOTE: [/color]This starts your class quest chain to tame your pet.|LVL|10|R|Dwarf|C|Hunter|
 
-H Thunderbrew Distillery|ACTIVE|310|M|47.37,52.51|Z|1426; Dun Morogh|N|Hearth back to Kharanos, or run if your Hearth is on cooldown.|TZ|Kharanos|
+H Thunderbrew Distillery|ACTIVE|310|M|47.37,52.51|Z|1426; Dun Morogh|TZ|Kharanos|N|Hearth back to Kharanos, or run if your Hearth is on cooldown.|
 T Bitter Rivals|QID|310|M|47.72,52.70|Z|1426; Dun Morogh|N|To the Unguarded Thunder Ale Barrel (through the kitchen and down the stairs).\n[color=FF0000]NOTE: [/color]If Jarven Thunderbrew is in the way, you'll have to get him to leave the area.\nManually check this step off to do that (DO NOT SKIP IT).|
 B Thunder Ale|ACTIVE|310|M|47.38,52.52|Z|1426; Dun Morogh|L|2686|ITEM|2686|N|from Innkeeper Belm.|
 t Distracting Jarven|ACTIVE|310|M|47.65,52.66|Z|1426; Dun Morogh|L|2686|N|You need a Thunder Ale before you can distract Jarven.|S!US|
@@ -259,70 +259,70 @@ A A Visitor to Dun Morogh|QID|96408|M|50.45,49.09|Z|1426; Dun Morogh|N|From Beld
 
 ; ---------- LEVEL 10 CLASS QUEST ------------
 ; -- No Paladin class quest
-= Level 10 Training|ACTIVE|95041^291|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Paladin|LVL|10|IZ|Ironforge|
+= Level 10 Training|ACTIVE|95041^291|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Paladin|IZ|Ironforge|
 ; -- Hunter
 T The Hunter's Path|QID|6075|M|45.81,53.04|Z|1426; Dun Morogh|N|To Grif Wildheart|
-A Taming the Beast|QID|6064|M|45.81,53.04|Z|1426; Dun Morogh|N|From Grif Wildheart|C|Hunter|R|Dwarf|
+A Taming the Beast|QID|6064|M|45.81,53.04|Z|1426; Dun Morogh|N|From Grif Wildheart|R|Dwarf|C|Hunter|
 C Taming the Beast|QID|6064|M|48.17,56.07|Z|1426; Dun Morogh|N|Tame a Large Crag Boar using the taming rod.\n[color=FF0000]NOTE: [/color]During the 20 second cast, you'll see heart shapes and a casting bar.|T|Large Crag Boar|U|15911|
 T Taming the Beast|QID|6064|M|45.81,53.04|Z|1426; Dun Morogh|N|To Grif Wildheart.|
-A Taming the Beast|QID|6084|PRE|6064|M|45.81,53.04|Z|1426; Dun Morogh|N|From Grif Wildheart.|C|Hunter|R|Dwarf|
+A Taming the Beast|QID|6084|PRE|6064|M|45.81,53.04|Z|1426; Dun Morogh|N|From Grif Wildheart.|R|Dwarf|C|Hunter|
 C Taming the Beast|QID|6084|M|48.17,56.07|Z|1426; Dun Morogh|N|Tame a Snow Leopard.\n[color=FF0000]NOTE: [/color]You'll need to dismiss your pet Large Crag Boar first. Do this by right-clicking on your pet's portrait and selecting 'Dismiss' from the drop-down.|T|Snow Leopard|U|15913|
 T Taming the Beast|QID|6084|M|45.81,53.04|Z|1426; Dun Morogh|N|To Grif Wildheart.|
-A Taming the Beast|QID|6085|PRE|6084|M|45.81,53.04|Z|1426; Dun Morogh|N|From Grif Wildheart.|C|Hunter|R|Dwarf|
+A Taming the Beast|QID|6085|PRE|6084|M|45.81,53.04|Z|1426; Dun Morogh|N|From Grif Wildheart.|R|Dwarf|C|Hunter|
 C Taming the Beast|QID|6085|M|51.5,44.5|Z|1426; Dun Morogh|N|Tame an Ice Claw Bear.\n[color=FF0000]NOTE: [/color]You'll need to dismiss your pet Snow Leopard first.|T|Ice Claw Bear|U|15908|
 T Taming the Beast|QID|6085|M|45.81,53.04|Z|1426; Dun Morogh|N|To Grif Wildheart.|
-A Training the Beast|QID|6086|PRE|6085|M|45.81,53.04|Z|1426; Dun Morogh|N|From Grif Wildheart|C|Hunter|R|Dwarf|
-R Ironforge|ACTIVE|6086|M|15.59,85.32|Z|1455;Ironforge|N|Run to Ironforge.|TZ|City of Ironforge|
+A Training the Beast|QID|6086|PRE|6085|M|45.81,53.04|Z|1426; Dun Morogh|N|From Grif Wildheart|R|Dwarf|C|Hunter|
+R Ironforge|ACTIVE|6086|M|15.59,85.32|Z|1455;Ironforge|TZ|City of Ironforge|N|Run to Ironforge.|
 T Training the Beast|QID|6086|M|70.86,85.81|Z|1455;Ironforge|N|To Belia Thundergranite, inside the Hall of Arms in the Military Ward.|
 N Feeding|AVAILABLE|-6086&6661|N|Once you have tamed your pet, you'll need to use your 'Feed Pet' ability to feed it something to make it happier, or it will eventually run away and you'll have to tame another one.|C|Hunter|
 ; -- Mage
-A Speak with Bink|QID|1879|M|47.50,52.08|Z|1426; Dun Morogh|N|From Magis Sparkmantle.|C|Mage|R|Gnome|LVL|10|
-R Ironforge|ACTIVE|1879|M|15.59,85.32|Z|1455;Ironforge|N|Run to Ironforge.|TZ|City of Ironforge|
+A Speak with Bink|QID|1879|M|47.50,52.08|Z|1426; Dun Morogh|N|From Magis Sparkmantle.|LVL|10|R|Gnome|C|Mage|
+R Ironforge|ACTIVE|1879|M|15.59,85.32|Z|1455;Ironforge|TZ|City of Ironforge|N|Run to Ironforge.|
 T Speak with Bink|QID|1879|N|To Bink in Ironforge.|
-A Mage-tastic Gizmonitor|QID|1880|PRE|1879|C|Mage|R|Gnome|
+A Mage-tastic Gizmonitor|QID|1880|PRE|1879|R|Gnome|C|Mage|
 C Mage-tastic Gizmonitor|QID|1880|M|27.7,36.5|Z|1426; Dun Morogh|N|The Gizmonitor is in a toolbox at the waypoint.|
 T Mage-tastic Gizmonitor|QID|1880|
 ; -- Priest
-A Confounding Flash|QID|94824|M|47.34,52.18|Z|1426; Dun Morogh|N|From Maxan Anvol.|C|Priest|R|Gnome|LVL|10|
-A Desperate Prayer|QID|5637|M|47.34,52.18|Z|1426; Dun Morogh|N|From Maxan Anvol.|C|Priest|R|Dwarf|LVL|10|
+A Confounding Flash|QID|94824|M|47.34,52.18|Z|1426; Dun Morogh|N|From Maxan Anvol.|LVL|10|R|Gnome|C|Priest|
+A Desperate Prayer|QID|5637|M|47.34,52.18|Z|1426; Dun Morogh|N|From Maxan Anvol.|LVL|10|R|Dwarf|C|Priest|
 R Ironforge|ACTIVE|94824^5637|M|15.59,85.32|Z|1455;Ironforge|N|Run to Ironforge to turn in your Priest quest.|
 T Confounding Flash|QID|94824|M|24.62,10.04|Z|1455;Ironforge|N|To High Priestess Mims in the Hall of Mysteries.|
 T Desperate Prayer|QID|5637|M|26.99,7.24|Z|1455;Ironforge|N|To High Priest Rohan in the Hall of Mysteries.|
 ; -- Rogue
-A Road to Salvation|QID|2218|M|47.56,52.61|Z|1426; Dun Morogh|N|From Hogral Bakkan.|C|Rogue|R|Dwarf,Gnome|LVL|10|
+A Road to Salvation|QID|2218|M|47.56,52.61|Z|1426; Dun Morogh|N|From Hogral Bakkan.|LVL|10|R|Dwarf,Gnome|C|Rogue|
 T Road to Salvation|QID|2218|M|51.90,14.89|Z|1455;Ironforge|N|To Hulfdan Blackbeard in Ironforge.|
-A Simple Subterfugin'|QID|2238|PRE|2218|M|51.90,14.89|Z|1455;Ironforge|N|From Hulfdan Blackbeard.|C|Rogue|R|Dwarf,Gnome|
+A Simple Subterfugin'|QID|2238|PRE|2218|M|51.90,14.89|Z|1455;Ironforge|N|From Hulfdan Blackbeard.|R|Dwarf,Gnome|C|Rogue|
 T Simple Subterfugin'|QID|2238|M|25.16,44.46|Z|1426; Dun Morogh|N|To Onin MacHammar.\n[color=FF0000]NOTE: [/color]He's stealthed on top of the wooden tower. You'll need to get very close to him to see the turn-in.|
 A Onin's Report|QID|2239|PRE|2238|M|25.16,44.46|Z|1426; Dun Morogh|N|From Onin MacHammar.|
 T Onin's Report|QID|2239|M|51.90,14.89|Z|1455;Ironforge|N|To Hulfdan Blackbeard.|
 ; -- Warlock
 R Ironforge|AVAILABLE|1715|M|15.59,85.32|Z|1455;Ironforge|N|Make your way up the road to Ironforge.|C|Warlock|
 R The Forlorn Cavern|AVAILABLE|1715|M|40.86,11.81|Z|1455;Ironforge|N|Make your way clockwise around the outer ring.|C|Warlock|
-= Level 10 Training|AVAILABLE|1715|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|C|Warlock|LVL|10|IZ|City of Ironforge|
-A The Slaughtered Lamb|QID|1715|M|47.63,9.29|Z|1455;Ironforge|N|From Lago Blackwrench.|C|Warlock|LVL|10|
+= Level 10 Training|AVAILABLE|1715|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|Warlock|IZ|City of Ironforge|
+A The Slaughtered Lamb|QID|1715|M|47.63,9.29|Z|1455;Ironforge|N|From Lago Blackwrench.|LVL|10|C|Warlock|
 ; -- Warrior
-A Muren Stormpike|QID|1679|M|47.36,52.65|Z|1426; Dun Morogh|N|From Granis Swiftaxe.|C|Warrior|R|Dwarf,Gnome|
+A Muren Stormpike|QID|1679|M|47.36,52.65|Z|1426; Dun Morogh|N|From Granis Swiftaxe.|R|Dwarf,Gnome|C|Warrior|
 T Muren Stormpike|QID|1679|M|70.77,90.28|Z|1455;Ironforge|N|To Muren Stormpike near the Warrior/Hunter trainers in Ironforge.|
-A Vejrek|QID|1678|PRE|1679|M|70.77,90.28|Z|1455;Ironforge|N|From Muren Stormpike.|C|Warrior|R|Dwarf,Gnome|
+A Vejrek|QID|1678|PRE|1679|M|70.77,90.28|Z|1455;Ironforge|N|From Muren Stormpike.|R|Dwarf,Gnome|C|Warrior|
 C Vejrek|QID|1678|M|27.70,57.70|Z|1426; Dun Morogh|N|Vejrek can be found up a path leading into the mountains inside a hut.|
 T Vejrek|QID|1678|M|70.77,90.28|Z|1455;Ironforge|N|To Muren Stormpike.|
-A Tormus Deepforge|QID|1680|PRE|1678|M|70.77,90.28|Z|1455;Ironforge|N|From Muren Stormpike.|C|Warrior|R|Dwarf,Gnome|
+A Tormus Deepforge|QID|1680|PRE|1639^1678^1683|M|70.77,90.28|Z|1455;Ironforge|N|From Muren Stormpike.|R|Dwarf,Gnome|C|Warrior|
 T Tormus Deepforge|QID|1680|M|48.65,42.49|Z|1455;Ironforge|N|To Tormus Deepforge.|
-A Ironband's Compound|QID|1681|PRE|1680|M|48.65,42.49|Z|1455;Ironforge|N|From Tormus Deepforge.|C|Warrior|R|Dwarf,Gnome|
+A Ironband's Compound|QID|1681|PRE|1680|M|48.65,42.49|Z|1455;Ironforge|N|From Tormus Deepforge.|R|Dwarf,Gnome|C|Warrior|
 C Ironband's Compound|QID|1681|M|77.90,62.20|Z|1426; Dun Morogh|N|The ore is located in a guarded lockbox in the basement of a building.|
 T Ironband's Compound|QID|1681|M|48.65,42.49|Z|1455;Ironforge|N|To Tormus Deepforge.|
-A Grey Iron Weapons|QID|1682|PRE|1681|M|48.65,42.49|Z|1455;Ironforge|N|From Tormus Deepforge.|C|Warrior|R|Dwarf,Gnome|
+A Grey Iron Weapons|QID|1682|PRE|1681|M|48.65,42.49|Z|1455;Ironforge|N|From Tormus Deepforge.|R|Dwarf,Gnome|C|Warrior|
 T Grey Iron Weapons|QID|1682|M|48.65,42.49|Z|1455;Ironforge|N|To Tormus Deepforge.|
 ; -- Shaman
-A Call of Fire|QID|94449|M|47.51,51.94|Z|1426; Dun Morogh|N|From Ingrid Dunwald.|C|Shaman|LVL|10|
+A Call of Fire|QID|94449|M|47.51,51.94|Z|1426; Dun Morogh|N|From Ingrid Dunwald.|LVL|10|C|Shaman|
 ;
-R Ironforge|ACTIVE|95041^291|M|15.59,85.32|Z|1455;Ironforge|N|Run to Ironforge.|TZ|City of Ironforge|
+R Ironforge|ACTIVE|95041^291|M|15.59,85.32|Z|1455;Ironforge|TZ|City of Ironforge|N|Run to Ironforge.|
 T Data Hoarders|QID|95041|M|67.64,44.20|Z|1455; Ironforge|N|To Jemma Quikswitch in Tinker Town.|
 T The Reports|QID|291|M|39.56,57.47|Z|1455; Ironforge|N|To Senator Barin Redstone inside The High Seat.|
 r Housekeeping|ACTIVE|98326|PRE|95041&291|N|Before leaving Ironforge, take a minute to visit the bank to pick up or drop off items, the Auction House, or any of the profession trainers.\n[color=FF0000]NOTE: [/color]Manually check this step off when you are done.|IZ|Ironforge|
 R The Grizzled Den|ACTIVE|98326|M|41.25,58.35|Z|1426; Dun Morogh|N|Make your way to the Grizzled Den to find Frosthowl.|
 K Frosthowl|ACTIVE|98326|M|40.13,48.06|Z|1426; Dun Morogh|L|280426|ITEM|280426|N|Frosthowl on the frozen pond at the back of the Grizzled Den.\n[color=FF0000]NOTE: [/color]Stay to the left at the first fork after entering the cave, and when the path splits, go down the left path.|
-A Tundra MacGrann's Stolen Stash|QID|312|PRE|320|M|34.57,51.65|Z|1426; Dun Morogh|N|From Tundra MacGrann.\n[color=FF0000]NOTE: [/color]Exit the cave and as you make your way around the mountain (you can go either direction), you'll find a path leading north/south (depending on which direction you're coming from) into the hills. Follow this path until you see the cave on the one side; MacGrann's camp is up the hill directly across from it.|ELITE|
+A Tundra MacGrann's Stolen Stash|QID|312|PRE|320|M|34.57,51.65|Z|1426; Dun Morogh|ELITE|N|From Tundra MacGrann.\n[color=FF0000]NOTE: [/color]Exit the cave and as you make your way around the mountain (you can go either direction), you'll find a path leading north/south (depending on which direction you're coming from) into the hills. Follow this path until you see the cave on the one side; MacGrann's camp is up the hill directly across from it.|
 C Tundra MacGrann's Stolen Stash|QID|312|M|38.52,53.93|Z|1426; Dun Morogh|N|Loot MacGrann's Dried Meats from the stolen meat locker inside Old Icebeard's cave.\n[color=FF0000]NOTE: [/color]When he eventually leaves the cave (4-5 minutes, be patient), run inside and grab it quick. He'll rush back to the cave to give chase, but only for a short distance.\n\nDon't be silly and go in with full bags.|
 T Tundra MacGrann's Stolen Stash|QID|312|M|34.57,51.65|Z|1426; Dun Morogh|N|To Tundra MacGrann.|
 T Rejold's New Brew|QID|415|M|30.19,45.72|Z|1426; Dun Morogh|N|To Rejold Barleybrew in Brewnall Village.\n[color=FF0000]NOTE: [/color]Short drop down the other side of the mountain for a shortcut there.|
@@ -330,7 +330,7 @@ A Shimmer Stout|QID|413|PRE|315|M|30.19,45.72|Z|1426; Dun Morogh|N|From Rejold B
 T Return to Marleth|QID|311|M|30.19,45.53|Z|1426; Dun Morogh|N|To Marleth Barleybrew.|
 T Frosthowl|QID|98326|M|31.53,44.65|Z|1426; Dun Morogh|N|To Gretta Ganter.|
 A Never Saddle on Quality|QID|95212|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill at the Amberstill Ranch.\n[color=FF0000]NOTE: [/color]If it's available, use your hearthstone to shorten the distance.|
-A Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill.|U|6948|ELITE|
+A Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|ELITE|N|From Rudra Amberstill.|U|6948|
 C Protecting the Herd|QID|314|M|64.17,50.30|Z|1426; Dun Morogh|L|3627|ITEM|3627|N|Vagash on top of the hill behind the house.\n[color=FF0000]NOTE: [/color]Some fancy footwork up the hill saves a trip around to the path.\nIf he's not there, go look in the cave further down.|
 T Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|N|To Rudra Amberstill.|
 T A Visitor to Dun Morogh|QID|96408|M|64.88,58.47|Z|1426; Dun Morogh|N|To Earthseer Farsen on top of the hill overlooking Gol'Bolar Quarry.|
@@ -364,39 +364,39 @@ T Stolen Blasting Powder|QID|95214|M|69.16,54.80|Z|1426; Dun Morogh|N|To Quarrym
 T The Public Servant|QID|433|M|68.67,55.97|Z|1426; Dun Morogh|N|To Senator Mehr Stonehallow.|
 T Nip 'Em in the Bud|QID|96390|M|64.88,58.47|Z|1426; Dun Morogh|N|To Earthseer Farsen.\n[color=FF0000]NOTE: [/color]The southwest corner of the mountain is the only way up.|
 T Underground Map|QID|96391|M|64.88,58.47|Z|1426; Dun Morogh|N|To Earthseer Farsen.|
-A Old Ironforge Incursion|QID|96393|PRE|96391|M|64.88,58.47|Z|1426; Dun Morogh|ELITE|N|[color=E6CC80]Dungeon: 'The Hall of Thanes'[/color]\nFrom Earthseer Farsen.|DUNGEON|
+A Old Ironforge Incursion|QID|96393|PRE|96391|M|64.88,58.47|Z|1426; Dun Morogh|DUNGEON|ELITE|N|[color=E6CC80]Dungeon: 'The Hall of Thanes'[/color]\nFrom Earthseer Farsen.|
 T Never Saddle on Quality|QID|95212|M|63.08,49.85|Z|1426; Dun Morogh|N|To Rudra Amberstill.|
-R Ironforge|AVAILABLE|419|PRE|95212|M|33.67,48.37|Z|1455; Ironforge|N|Return to Ironforge to do your lv 12 training.|
-= Level 12 Training|AVAILABLE|419|PRE|95212|M|PLAYER|CC|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|IZ|Ironforge^City of Ironforge|
+R Ironforge|PRE|95212|AVAILABLE|419|M|33.67,48.37|Z|1455; Ironforge|N|Return to Ironforge to do your lv 12 training.|
+= Level 12 Training|PRE|95212|AVAILABLE|419|M|PLAYER|CC|N|Do your level 12 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|12|IZ|Ironforge^City of Ironforge|
 ; -- Paladin Lv 12 Class quest cont.
-l Linen Cloth|AVAILABLE|1648|M|PLAYER|CC|L|2589 10|N|You're going to need these for your level 12 class quest.|LVL|12|C|Paladin|R|Dwarf|S!US|IZ|Ironforge|
-A Tome of Divinity|QID|2999|AVAILABLE|2997&3000|LEAD|1646|M|27.64,12.17|Z|1455;Ironforge|N|From Brandur Ironhammer inside the Hall of Mysteriesin the Mystic Ward.\n[color=FF0000]NOTE: [/color]This breadcrumb can be picked up from 3 different locations, Ironforge, Kharanos, or Stormwind.|C|Paladin|R|Dwarf|
+l Linen Cloth|AVAILABLE|1648|M|PLAYER|CC|L|2589 10|N|You're going to need these for your level 12 class quest.|LVL|12|R|Dwarf|C|Paladin|IZ|Ironforge|S!US|
+A Tome of Divinity|QID|2999|LEAD|1646|AVAILABLE|2997&3000|M|27.64,12.17|Z|1455;Ironforge|N|From Brandur Ironhammer inside the Hall of Mysteriesin the Mystic Ward.\n[color=FF0000]NOTE: [/color]This breadcrumb can be picked up from 3 different locations, Ironforge, Kharanos, or Stormwind.|R|Dwarf|C|Paladin|
 T Tome of Divinity|QID|29997^2999^3000|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge on the upper floor of the Hall of Mysteries.\n[color=FF0000]NOTE: [/color]There's a ramp along the back wall to get up there.|
-T The Tome of Divinity|AVAILABLE|1646|M|27.64,12.17|Z|1455;Ironforge|L|6916|N|To Tiza Battleforge.|LVL|12|C|Paladin|R|Dwarf|IZ|Ironforge| ;** This will allow for the T step to activate without it in the log. - Hendo72
+T The Tome of Divinity|AVAILABLE|1646|M|27.64,12.17|Z|1455;Ironforge|L|6916|N|To Tiza Battleforge.|LVL|12|R|Dwarf|C|Paladin|IZ|Ironforge| ;** This will allow for the T step to activate without it in the log. - Hendo72
 A The Tome of Divinity|QID|1646|M|PLAYER|CC|N|From the Tome of Divinity.|U|6916|O|
 T The Tome of Divinity|QID|1646|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge.|
-A The Tome of Divinity|QID|1647|PRE|1646|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge.|C|Paladin|R|Dwarf|
+A The Tome of Divinity|QID|1647|PRE|1646|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge.|R|Dwarf|C|Paladin|
 T The Tome of Divinity|QID|1647|M|42.60,84.20;21.40,53.40|CC|Z|1455;Ironforge|N|To John Turner pathing between the two waypoints.|T|John Turner|
-A The Tome of Divinity|QID|1648|PRE|1647|M|PLAYER|CC|Z|1455;Ironforge|N|From John Turner.|C|Paladin|R|Dwarf|
-l Linen Cloth|ACTIVE|1648|M|PLAYER|CC|Z|1455;Ironforge|L|2589 10|N|[color=FF0000]NOTE: [/color]I warned you earlier.|C|Paladin|R|Dwarf|
+A The Tome of Divinity|QID|1648|PRE|1647|M|PLAYER|CC|Z|1455;Ironforge|N|From John Turner.|R|Dwarf|C|Paladin|
+l Linen Cloth|ACTIVE|1648|M|PLAYER|CC|Z|1455;Ironforge|L|2589 10|N|[color=FF0000]NOTE: [/color]I warned you earlier.|R|Dwarf|C|Paladin|
 T The Tome of Divinity|QID|1648|M|42.60,84.20;21.40,53.40|CC|Z|1455;Ironforge|N|To John Turner.|T|John Turner|
-A The Tome of Divinity|QID|1778|PRE|1648|M|PLAYER|CC|Z|1455;Ironforge|N|From John Turner.|C|Paladin|R|Dwarf|
+A The Tome of Divinity|QID|1778|PRE|1648|M|PLAYER|CC|Z|1455;Ironforge|N|From John Turner.|R|Dwarf|C|Paladin|
 T The Tome of Divinity|QID|1778|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge in the Mystic Ward.|
-A The Tome of Divinity|QID|1779|PRE|1778|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge.|C|Paladin|R|Dwarf|
+A The Tome of Divinity|QID|1779|PRE|1778|M|27.64,12.17|Z|1455;Ironforge|N|From Tiza Battleforge.|R|Dwarf|C|Paladin|
 T The Tome of Divinity|QID|1779|M|23.54,8.31|Z|1455;Ironforge|N|To Muiredon Battleforge just behind you.|
-A The Tome of Divinity|QID|1783|PRE|1779|M|23.54,8.31|Z|1455;Ironforge|N|From Muiredon Battleforge.|C|Paladin|R|Dwarf|
+A The Tome of Divinity|QID|1783|PRE|1779|M|23.54,8.31|Z|1455;Ironforge|N|From Muiredon Battleforge.|R|Dwarf|C|Paladin|
 T The Tome of Divinity|QID|1783|M|78.32,58.09|Z|1426; Dun Morogh|N|To Narm Faulk after you resurrect him using the Symbol of Life.\n[color=FF0000]NOTE: [/color]He's on top of a rock on the southeast corner of the lake.|T|Narm Faulk|U|6866|
-A The Tome of Divinity|QID|1784|PRE|1783|M|78.32,58.09|Z|1426; Dun Morogh|N|From Narm Faulk.|C|Paladin|R|Dwarf|
+A The Tome of Divinity|QID|1784|PRE|1783|M|78.32,58.09|Z|1426; Dun Morogh|N|From Narm Faulk.|R|Dwarf|C|Paladin|
 C The Tome of Divinity|QID|1784|M|77.15,61.62|Z|1426; Dun Morogh|L|6847|ITEM|6847|N|Dark Iron Spies.|T|Dark Iron Spy|
 T The Tome of Divinity|QID|1784|M|23.54,8.31|Z|1455;Ironforge|N|To Muiredon Battleforge in Mystic Ward.|
-A The Tome of Divinity|QID|1785|PRE|1784|M|23.54,8.31|Z|1455;Ironforge|N|From Muiredon Battleforge.|C|Paladin|R|Dwarf|
+A The Tome of Divinity|QID|1785|PRE|1784|M|23.54,8.31|Z|1455;Ironforge|N|From Muiredon Battleforge.|R|Dwarf|C|Paladin|
 T The Tome of Divinity|QID|1785|M|27.64,12.17|Z|1455;Ironforge|N|To Tiza Battleforge.|
 ; --
-r Housekeeping|AVAILABLE|419|PRE|95212|N|Before leaving Ironforge, take a minute to visit the bank to pick up or drop off items, the Auction House, or any of the profession trainers.\n[color=FF0000]NOTE: [/color]Manually check this step off when you are done.|IZ|Ironforge|
+r Housekeeping|PRE|95212|AVAILABLE|419|N|Before leaving Ironforge, take a minute to visit the bank to pick up or drop off items, the Auction House, or any of the profession trainers.\n[color=FF0000]NOTE: [/color]Manually check this step off when you are done.|IZ|Ironforge|
 C The Quarry's Smith|QID|95217|QO|1|PRE|95212|M|PLAYER|CC|L|2840 12|N|Prepare your 12 Copper Bars.|
 R Gol'Bolar Quarry|ACTIVE|95217|PRE|95212|M|67.59,54.60|Z|1426; Dun Morogh|N|Follow the road east to Gol'Bolar Quarry.|
 T The Quarry's Smith|QID|95217|PRE|95212|M|68.87,55.95|Z|1426; Dun Morogh|N|To Frost Dokner.|
-R North Gate Pass|AVAILABLE|419|PRE|95212|M|81.16,42.72|Z|1426; Dun Morogh|N|Follow the the road east until you reach the tunnel.|
+R North Gate Pass|PRE|95212|AVAILABLE|419|M|81.16,42.72|Z|1426; Dun Morogh|N|Follow the the road east until you reach the tunnel.|
 A The Lost Pilot|QID|419|PRE|95212|M|83.89,39.19|Z|1426; Dun Morogh|N|From Pilot Hammerfoot in North Gate Outpost, on the other side of the tunnel.|
 T The Lost Pilot|QID|419|M|79.67,36.17|Z|1426; Dun Morogh|N|To a Dwarven Corpse.|
 A A Pilot's Revenge|QID|417|PRE|419|M|79.67,36.17|Z|1426; Dun Morogh|N|From a Dwarven Corpse.|
