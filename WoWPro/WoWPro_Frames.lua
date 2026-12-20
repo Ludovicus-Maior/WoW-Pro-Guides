@@ -708,8 +708,8 @@ end
 
 function WoWPro.AnchorSync()
     WoWPro:Trace("AnchorSync")
-    if WoWPro.InhibitAnchorSync or _G.InCombatLockdown() then
-        return
+    if WoWPro.InhibitAnchorSync or _G.InCombatLockdown() or not WoWPro.MainFrame then
+        return false
     end
 
     local wasInhibited = WoWPro.InhibitAnchorStore  -- Remember the state
@@ -718,7 +718,7 @@ function WoWPro.AnchorSync()
     local pos = WoWProDB.profile.position
     if not pos then
         WoWPro.InhibitAnchorStore = wasInhibited
-        return
+        return false
     end
 
     WoWPro.MainFrame:ClearAllPoints()
@@ -804,6 +804,7 @@ function WoWPro.AnchorSync()
     WoWPro.SetMouseNotesPoints()
 
     WoWPro.InhibitAnchorStore = wasInhibited  -- Restore the previous state
+    return true
 end
 
 -- Compute vertical offsets for all MainFrame children based on visibility and growth direction
@@ -873,8 +874,7 @@ function WoWPro.CustomizeFrames()
 
     -- Restore on initial UI load and after profile settings change.
     if not WoWPro.HasRestoredThisSession then
-        WoWPro.AnchorSync() -- Restore saved position after initial module setup
-        WoWPro.HasRestoredThisSession = true
+        WoWPro.HasRestoredThisSession = WoWPro.AnchorSync() -- Restore saved position after initial module setup
     end
 
     WoWPro.InhibitAnchorStore = false  -- Re-enable AnchorStore after customization
