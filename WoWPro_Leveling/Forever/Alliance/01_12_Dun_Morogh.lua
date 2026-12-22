@@ -254,7 +254,7 @@ T Return to Bellowfiz|QID|320|M|49.42,48.41|Z|1426; Dun Morogh|N|To Pilot Bellow
 A Rejold's New Brew|QID|415|PRE|315|LEAD|413|M|49.42,48.41|Z|1426; Dun Morogh|N|From Pilot Bellowfiz.|
 A A Visitor to Dun Morogh|QID|96408|M|50.45,49.09|Z|1426; Dun Morogh|N|From Beldin Steelgrill in Steelgrill's Depot.|
 
-= Level 10 Training|ACTIVE|95041^291|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]If you wish, you can manually check this step off and wait until you get to Ironforge shortly.|LVL|10|C|Warlock,Paladin|IZ|Kharanos^Thunderbrew Distillery^Steelgrill's Depot|
+= Level 10 Training|ACTIVE|95041^291|AVAILABLE|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]If you wish, you can manually check this step off and wait until you get to Ironforge shortly.|LVL|10|C|Warlock,Paladin|IZ|Kharanos^Thunderbrew Distillery^Steelgrill's Depot|
 = Level 10 Training|ACTIVE|95041^291|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|-Warlock,-Paladin|IZ|Kharanos^Thunderbrew Distillery^Steelgrill's Depot|
 
 ; ---------- LEVEL 10 CLASS QUEST ------------
@@ -314,7 +314,7 @@ T Ironband's Compound|QID|1681|M|48.65,42.49|Z|1455;Ironforge|N|To Tormus Deepfo
 A Grey Iron Weapons|QID|1682|PRE|1681|M|48.65,42.49|Z|1455;Ironforge|N|From Tormus Deepforge.|C|Warrior|R|Dwarf,Gnome|
 T Grey Iron Weapons|QID|1682|M|48.65,42.49|Z|1455;Ironforge|N|To Tormus Deepforge.|
 ; -- Shaman
-A Call of Fire|QID|94449|M|47.51,51.94|Z|1426; Dun Morogh|N|From Ingrid Dunwald.|C|Shaman|LVL|10|
+A Call of Fire|QID|94449|M|47.51,51.94|Z|1426; Dun Morogh|N|From Ingrid Dunwald.\n[color=FF0000]NOTE: [/color]Unless you bring friends to help with the lv 14+ mobs, you won't being doing this right away.|C|Shaman|LVL|10|NA|
 ;
 R Ironforge|ACTIVE|95041^291|M|15.59,85.32|Z|1455;Ironforge|N|Run to Ironforge.|TZ|City of Ironforge|
 T Data Hoarders|QID|95041|M|67.64,44.20|Z|1455; Ironforge|N|To Jemma Quikswitch in Tinker Town.|
@@ -329,9 +329,9 @@ T Rejold's New Brew|QID|415|M|30.19,45.72|Z|1426; Dun Morogh|N|To Rejold Barleyb
 A Shimmer Stout|QID|413|PRE|315|M|30.19,45.72|Z|1426; Dun Morogh|N|From Rejold Barleybrew.|
 T Return to Marleth|QID|311|M|30.19,45.53|Z|1426; Dun Morogh|N|To Marleth Barleybrew.|
 T Frosthowl|QID|98326|M|31.53,44.65|Z|1426; Dun Morogh|N|To Gretta Ganter.|
-A Never Saddle on Quality|QID|95212|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill at the Amberstill Ranch.\n[color=FF0000]NOTE: [/color]If it's available, use your hearthstone to shorten the distance.|
-A Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill.|U|6948|ELITE|
-C Protecting the Herd|QID|314|M|64.17,50.30|Z|1426; Dun Morogh|L|3627|ITEM|3627|N|Vagash on top of the hill behind the house.\n[color=FF0000]NOTE: [/color]Some fancy footwork up the hill saves a trip around to the path.\nIf he's not there, go look in the cave further down.|
+A Never Saddle on Quality|QID|95212|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill at the Amberstill Ranch.\n[color=FF0000]NOTE: [/color]If it's available, use your hearthstone to shorten the distance.|U|6948|
+A Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|N|From Rudra Amberstill.|ELITE|
+C Protecting the Herd|QID|314|M|62.14,47.00|Z|1426; Dun Morogh|L|3627|ITEM|3627|N|Vagash on top of the hill behind the house.\n[color=FF0000]NOTE: [/color]Some fancy footwork up the hill saves a trip around to the path.\nIf he's not there, go look in the cave further down.|
 T Protecting the Herd|QID|314|M|63.08,49.85|Z|1426; Dun Morogh|N|To Rudra Amberstill.|
 T A Visitor to Dun Morogh|QID|96408|M|64.88,58.47|Z|1426; Dun Morogh|N|To Earthseer Farsen on top of the hill overlooking Gol'Bolar Quarry.|
 A Farsen's Watch|QID|96392|PRE|96408|M|64.88,58.47|Z|1426; Dun Morogh|N|From Earthseer Farsen.|
@@ -406,10 +406,7 @@ R South Gate Pass|ACTIVE|413|PRE|417|M|79.30,51.91|Z|1426; Dun Morogh|N|Return b
 T Shimmer Stout|QID|413|M|86.27,48.81|Z|1426; Dun Morogh|N|To Mountaineer Barleybrew in South Gate Outpost on the other side of the tunnel.|
 A Stout to Kadrell|QID|414|PRE|417&413|M|86.27,48.94|Z|1426; Dun Morogh|N|From Mountaineer Barleybrew.|
 ; -- Shaman lv 10 Class quest cont.
-T Call of Fire|QID|94449|M|87.60,43.75|Z|1426; Dun Morogh|N|To Bruegs Kindleborn.\n[color=FF0000]NOTE: [/color]We're finally in the right area to do this.|
-A Call of Fire|QID|94465|PRE|94449|M|87.60,43.75|Z|1426; Dun Morogh|N|From Bruegs Kindleborn.|C|Shaman|
-T Call of Fire|QID|94465|M|32.06,66.12|Z|1432; Loch Modan|N|To Braldir Ashmantle.|
-A Call of Fire|QID|94466|PRE|94465|M|32.06,66.12|Z|1432; Loch Modan|N|From Braldir Ashmantle.|C|Shaman|
+T Call of Fire|QID|94449|M|87.56,43.65|Z|1426; Dun Morogh|N|To Bruegs Kindleborn in the cave at the top of the mountain.\n[color=FF0000]NOTE: [/color]Look for the path leading up to it.|
+A Call of Fire|QID|94465|PRE|94449|M|87.56,43.65|Z|1426; Dun Morogh|N|From Bruegs Kindleborn.|C|Shaman|
 ]]
-
 end)
