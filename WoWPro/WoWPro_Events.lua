@@ -863,20 +863,27 @@ function WoWPro.PLAYER_CONTROL_LOST_PUNTED(event, ...)
 end
 
 WoWPro.RegisterEventHandler("PLAYER_CONTROL_GAINED", function(event, ...)
-    if WoWPro.TaxiPendingStep then
-        if not _G.UnitOnTaxi("player") then
-            local pendingStep = WoWPro.TaxiPendingStep
-            local completed = WoWPro.AutoCompleteZone(pendingStep)
-            if completed then
-                WoWPro:dbp("PLAYER_CONTROL_GAINED: completed pending taxi step %d", pendingStep)
-                WoWPro.TaxiPendingStep = nil
-            else
-                WoWPro:dbp("PLAYER_CONTROL_GAINED: pending taxi step %d ended but destination not reached", pendingStep)
-            end
-        else
-            WoWPro:dbp("PLAYER_CONTROL_GAINED: still on taxi, waiting for disembark")
-        end
+    local pendingStep = WoWPro.TaxiPendingStep
+    if not pendingStep or _G.UnitOnTaxi("player") then
+        return
     end
+
+    if WoWPro.TaxiLandingCheckPending == pendingStep then return end
+    WoWPro.TaxiLandingCheckPending = pendingStep
+    _G.C_Timer.After(WoWProDB.global.QuestEngineDelay, function()
+        if WoWPro.TaxiLandingCheckPending ~= pendingStep then return end
+        WoWPro.TaxiLandingCheckPending = nil
+        if WoWPro.TaxiPendingStep ~= pendingStep or _G.UnitOnTaxi("player") then
+            return
+        end
+
+        WoWPro.TaxiPendingStep = nil
+        if WoWPro.AutoCompleteZone(pendingStep) then
+            WoWPro:dbp("PLAYER_CONTROL_GAINED: completed pending taxi step %d", pendingStep)
+        else
+            WoWPro:dbp("PLAYER_CONTROL_GAINED: pending taxi step %d ended but destination not reached", pendingStep)
+        end
+    end)
 end)
 
 WoWPro.RegisterEventHandler("HEARTHSTONE_BOUND", function(event, ...)
