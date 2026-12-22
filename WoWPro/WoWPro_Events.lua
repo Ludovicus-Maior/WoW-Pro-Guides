@@ -26,6 +26,10 @@ function WoWPro:OnEnableEvents()
 end
 
 function WoWPro:HandleAnchorStoreRequest(_, reason, expansionAnchorOverride)
+    if _G.InCombatLockdown() or not WoWPro.HasRestoredThisSession then
+        WoWPro.PendingAnchorStore = { reason or "Unknown", expansionAnchorOverride }
+        return
+    end
     WoWPro.AnchorStore(reason, expansionAnchorOverride)
 end
 
@@ -413,6 +417,14 @@ end)
 WoWPro.RegisterEventHandler("PLAYER_REGEN_ENABLED", function(event, ...)
     -- Combat lockdown ends before this event fires
     WoWPro.AutoHideFrame("|cff33ff33Combat Enter, AutoHideInCombat|r: " .. event, "COMBAT")
+    if not WoWPro.HasRestoredThisSession and WoWPro.AnchorSync() then
+        WoWPro.HasRestoredThisSession = true
+    end
+    if WoWPro.HasRestoredThisSession and WoWPro.PendingAnchorStore then
+        local pending = WoWPro.PendingAnchorStore
+        WoWPro.PendingAnchorStore = nil
+        WoWPro.AnchorStore(pending[1], pending[2])
+    end
     WoWPro:UpdateGuide(event)
 end)
 
