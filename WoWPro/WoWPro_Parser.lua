@@ -313,6 +313,7 @@ end
 -- Skip a step --
 
 local function SkippedPrerequisitesBlock(pre, skippedQIDs)
+    -- Consider using WoWPro.QuestCompleted() instead of doing custom parsing ...
     pre = tostring(pre)
     if not WoWPro.IntListVerify(pre, false, "^", "&") then
         WoWPro:Warning("Guide %s has a bad PRE tag! [%s]", tostring(WoWProDB.char.currentguide), pre)
