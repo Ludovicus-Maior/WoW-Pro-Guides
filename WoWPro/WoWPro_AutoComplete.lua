@@ -458,33 +458,6 @@ function WoWPro:AutoCompleteSetHearth(event, loc, noUpdate)
 end
 
 -- Auto-Complete: Zone based --
-function WoWPro.ScheduleTaxiCompletion(index)
-    WoWPro.TaxiPendingStep = index
-    if WoWPro.TaxiCompletionTimer then return end
-
-    WoWPro.TaxiCompletionTimer = true
-    WoWPro.TaxiCompletionAttempts = 0
-    local function retry()
-        if WoWPro.TaxiPendingStep ~= index then
-            WoWPro.TaxiCompletionTimer = nil
-            return
-        end
-
-        WoWPro.TaxiCompletionAttempts = WoWPro.TaxiCompletionAttempts + 1
-        if not _G.UnitOnTaxi("player") then
-            if WoWPro.AutoCompleteZone(index) or WoWPro.TaxiCompletionAttempts >= 10 then
-                WoWPro.TaxiPendingStep = nil
-                WoWPro.TaxiCompletionTimer = nil
-                return
-            end
-        end
-
-        _G.C_Timer.After(0.5, retry)
-    end
-
-    _G.C_Timer.After(0.5, retry)
-end
-
 function WoWPro.AutoCompleteZone(index)
     local currentindex = index
     if not currentindex then
@@ -505,9 +478,6 @@ function WoWPro.AutoCompleteZone(index)
     local _, _, mapId = WoWPro:GetPlayerZonePosition()
     WoWPro:dbp("AutoCompleteZone: [%s] or [%s] .vs. %s [%s]/[%s]", zonetext, subzonetext, action, step, targetzone)
     if action == "F" and _G.UnitOnTaxi("player") then
-        if currentindex == WoWPro.ActiveStep or currentindex == WoWPro.TaxiPendingStep then
-            WoWPro.ScheduleTaxiCompletion(currentindex)
-        end
         return false
     end
     if action == "F" or action == "H" or action == "b" or action == "P" or action == "R" then
