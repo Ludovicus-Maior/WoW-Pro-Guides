@@ -36,9 +36,9 @@ A A Scribbled Letter|QID|92479|PRE|7|M|48.92,41.61|Z|1429; Elwynn Forest|N|From 
 
 A Investigate Echo Ridge|QID|15|PRE|7|M|48.92,41.61|Z|1429; Elwynn Forest|N|From Marshal McBride.|
 T Nibbled-On Book|QID|91741|M|49.51,40.46|Z|1429; Elwynn Forest|N|To Brother Paxton.|
-A Book Inventory|QID|92124|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
+A Book Inventory|QID|92124|PRE|91741|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
 T Book Inventory|QID|92124|M|49.48,40.62|Z|1429; Elwynn Forest|N|To Daniel.|
-A Rascally Rodents|QID|91743|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
+A Rascally Rodents|QID|91743|PRE|92124|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
 
 T Tainted Letter|QID|3105|M|49.87,42.65|Z|1429; Elwynn Forest|N|To Drusilla La Salle outside on the right side of the Abbey.|C|Warlock|
 = Level 2 Training|ACTIVE|15|M|49.86,42.69|Z|1429; Elwynn Forest|N|Do your level 2 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|2|C|Warlock|
@@ -83,22 +83,22 @@ C Rascally Rodents|QID|91743|M|48.39,35.52|Z|1429; Elwynn Forest|N|Kill Worker, 
 T Milly Osworth|QID|3903|M|50.69,39.35|Z|1429; Elwynn Forest|N|To Milly Osworth at the back of the Abbey, near the stable.|
 A Milly's Harvest|QID|3904|PRE|3903|M|50.69,39.35|Z|1429; Elwynn Forest|N|From Milly Osworth.|
 T Rascally Rodents|QID|91743|M|49.51,40.46|Z|1429; Elwynn Forest|N|To Brother Paxton.|
-A Mining Consultant|QID|91745|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
+A Mining Consultant|QID|91745|PRE|91743|M|49.51,40.46|Z|1429; Elwynn Forest|N|From Brother Paxton.|
 r Sell Junk and Repair|ACTIVE|91745|M|47.69,41.42|Z|1429; Elwynn Forest|N|Take this opportunity to sell any junk you may have accumulated with Godric Rothgar.|
 T Mining Consultant|QID|91745|M|47.19,32.23|Z|1429; Elwynn Forest|N|To Kelsey Fargo.|
-A The Big Picture|QID|91752|M|47.19,32.23|Z|1429; Elwynn Forest|N|From Kelsey Fargo.|ELITE|RANK|3|
+A The Big Picture|QID|91752|PRE|91745|M|47.19,32.23|Z|1429; Elwynn Forest|N|From Kelsey Fargo.|ELITE|RANK|3|
 C Skirmish at Echo Ridge|QID|21|M|48.41,29.31|Z|1429; Elwynn Forest|N|Kill the Kobold Laborers found inside Echo Ridge Mine.|T|Kobold Laborer|S|
 K Shinyfinder Narf|ACTIVE|91752|QO|1|M|49.17,27.97|Z|1429; Elwynn Forest|N|Kill Shinyfinder Narf and then loot the Sack.|T|Shinyfinder Narf|
 C Skirmish at Echo Ridge|QID|21|M|48.41,29.31|Z|1429; Elwynn Forest|N|Kill the Kobold Laborers found inside Echo Ridge Mine.|T|Kobold Laborer|US|
 T The Big Picture|QID|91752|M|48.88,41.64|Z|1429; Elwynn Forest|N|To Marshal McBride.|
-A Follow That Kobold!|QID|91758|M|48.88,41.64|Z|1429; Elwynn Forest|N|From Marshal McBride.|
+A Follow That Kobold!|QID|91758|PRE|91752|M|48.88,41.64|Z|1429; Elwynn Forest|N|From Marshal McBride.|
 T Skirmish at Echo Ridge|QID|21|M|48.92,41.61|Z|1429; Elwynn Forest|N|To Marshal McBride.|
 A Report to Goldshire|QID|54|PRE|21|M|48.92,41.61|Z|1429; Elwynn Forest|N|From Marshal McBride.|
-A The Adventurer|QID|96627|M|48.88,41.64|Z|1429; Elwynn Forest|N|From Marshal McBride.|
-C Bounty on Garrick Padfoot|QID|6|M|57.52,48.25|Z|1429; Elwynn Forest|L|182|N|Kill Garrick Padfoot and loot his head.\n[color=FF0000]NOTE: [/color]Focus on killing him before his guard; you can always run away and come back to loot.|T|Garrick Padfoot|
+A The Adventurer|QID|96627|PRE|21|M|48.88,41.64|Z|1429; Elwynn Forest|N|From Marshal McBride.|
+K Garrick Padfoot|ACTIVE|6|M|57.52,48.25|Z|1429; Elwynn Forest|L|182|N|Kill Garrick Padfoot and loot his head.\n[color=FF0000]NOTE: [/color]Focus on killing him before his guard; you can always run away and come back to loot.|T|Garrick Padfoot|
 C Milly's Harvest|QID|3904|M|53.85,48.55|Z|1429; Elwynn Forest|N|Collect Milly's Harvest Buckets from the vineyards.|NC|
 T Follow That Kobold!|QID|91758|M|51.23,40.85|Z|1429; Elwynn Forest|N|To Tordrin Sternblade.|
-A Shhh! We're Hunting Kobolds|QID|91772|M|51.23,40.85|Z|1429; Elwynn Forest|N|From Tordrin Sternblade.|
+A Shhh! We're Hunting Kobolds|QID|91772|PRE|91758|M|51.23,40.85|Z|1429; Elwynn Forest|N|From Tordrin Sternblade.|
 T Milly's Harvest|QID|3904|M|50.69,39.35|Z|1429; Elwynn Forest|N|To Milly Osworth.|
 A Grape Manifest|QID|3905|PRE|3904|M|50.69,39.35|Z|1429; Elwynn Forest|N|From Milly Osworth.|
 T Bounty on Garrick Padfoot|QID|6|M|48.15,42.95|Z|1429; Elwynn Forest|N|To Deputy Willem.|
@@ -131,7 +131,7 @@ C Rough Wolf Pelts|QID|91751|M|46.29,62.18|Z|1429; Elwynn Forest|N|Skin wolves t
 t Rough Wolf Pelts|QID|91751|M|46.29,62.18|Z|1429; Elwynn Forest|N|To Helene Peltskinner.|IZ|Goldshire|
 T Report to Goldshire|QID|54|M|42.11,65.94|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
 T Shhh! We're Hunting Kobolds|QID|91772|M|42.18,65.88|Z|1429; Elwynn Forest|N|To Marshal Dughan.|
-A Book Return|QID|91775|M|42.18,65.88|Z|1429; Elwynn Forest|N|From Marshal Dughan.|
+A Book Return|QID|91775|PRE|91772|M|42.18,65.88|Z|1429; Elwynn Forest|N|From Marshal Dughan.|
 A The Fargodeep Mine|QID|62|M|42.11,65.94|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 r Sell and Repair|QID|2158|M|41.71,65.79|Z|1429; Elwynn Forest|N|Sell and Repair at Andrew Krighton, inside the metalworks building.|
 A Kobold Candles|QID|60|M|43.32,65.70|Z|1429; Elwynn Forest|N|From William Pestle inside the Inn.|
@@ -189,7 +189,7 @@ A Shipment to Stormwind|QID|61|PRE|60|M|43.32,65.70|Z|1429; Elwynn Forest|N|From
 T The Fargodeep Mine|QID|62|M|42.11,65.94|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
 A The Jasperlode Mine|QID|76|PRE|62|M|42.11,65.94|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 T Book Return|QID|91775|M|42.16,65.93|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
-A Rare Books|QID|91777|M|42.16,65.93|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
+A Rare Books|QID|91777|PRE|91775|M|42.16,65.93|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 T Gold Dust Exchange|QID|47|M|42.14,67.25|Z|1429; Elwynn Forest|N|To Remy "Two Times".|
 A A Fishy Peril|QID|40|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|LVL|7|
 T A Fishy Peril|QID|40|M|42.11,65.94|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
@@ -214,20 +214,20 @@ C A Net Disaster|QID|99127|M|48.73,65.40|Z|1429; Elwynn Forest|N|Gather the boxs
 C Bottles and Baubles|QID|99143|M|54.32,66.72|Z|1429; Elwynn Forest|N|Collect the junk from this half of the murloc camp.|NC|
 T Bottles and Baubles|QID|99143|M|47.54,62.31|Z|1429; Elwynn Forest|N|To Lee Brown.|
 T A Net Disaster|QID|99127|M|47.54,62.31|Z|1429; Elwynn Forest|N|To Jason Mathers.|
-A Slimy Menace|QID|99128|M|47.54,62.31|Z|1429; Elwynn Forest|N|From Jason Mathers.|
+A Slimy Menace|QID|99128|PRE|99127|M|47.54,62.31|Z|1429; Elwynn Forest|N|From Jason Mathers.|
 C Slimy Menace|QID|99128|M|54.16,65.38|Z|1429; Elwynn Forest|N|Kill all da murlocs needed.|
 T Slimy Menace|QID|99128|M|47.54,62.31|Z|1429; Elwynn Forest|N|To Jason Mathers.|
-A A Man About a Murloc|QID|99129|M|47.54,62.31|Z|1429; Elwynn Forest|N|From Jason Mathers.|
+A A Man About a Murloc|QID|99129|PRE|99128|M|47.54,62.31|Z|1429; Elwynn Forest|N|From Jason Mathers.|
 C Collecting Kelp|QID|112|M|54.1,66.6|Z|1429; Elwynn Forest|L|1256 4|ITEM|1256|N|Any Murloc around Crystal Lake.|US|
 R The Jasperlode Mine|ACTIVE|76|QO|1|M|61.71,53.85;60.53,49.97|CC|Z|1429; Elwynn Forest|N|Enter the mine and go straight.\n[color=FF0000]NOTE: [/color]Do not turn down any side passages.|
 H Goldshire|ACTIVE|76|M|43.77,65.80|Z|1429; Elwynn Forest|N|Use your hearth or run back to Goldshire (depending on how close you are).|TZ|Lion's Pride Inn|
 T The Jasperlode Mine|QID|76|M|42.1,65.9|Z|1429; Elwynn Forest|N|To Marshall Dughan.|
-A Westbrook Garrison Needs Help!|QID|239|M|42.1,65.9|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
+A Westbrook Garrison Needs Help!|QID|239|PRE|76|M|42.1,65.9|Z|1429; Elwynn Forest|N|From Marshall Dughan.|
 T A Man About a Murloc|QID|99129|M|42.14,67.25|Z|1429; Elwynn Forest|N|To Remy "Two Times".|
-A An Enticing Offer|QID|99130|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|
+A An Enticing Offer|QID|99130|PRE|99129|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|
 C An Enticing Offer|QID|99130|M|33.14,85.32|Z|1429; Elwynn Forest|N|As you go collect the materials you need.|
 T An Enticing Offer|QID|99130|M|42.14,67.25|Z|1429; Elwynn Forest|N|To Remy "Two Times".|
-A Baited for Success|QID|99131|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|
+A Baited for Success|QID|99131|PRE|99130|M|42.14,67.25|Z|1429; Elwynn Forest|N|From Remy "Two Times".|
 T Collecting Kelp|QID|112|M|43.32,65.70|Z|1429; Elwynn Forest|N|To William Pestle.|
 A The Escape|QID|114|PRE|112|M|43.32,65.70|Z|1429; Elwynn Forest|N|From William Pestle.\n[color=FF0000]NOTE: [/color]It takes ~10 seconds from completing the previous quest for this one to become available.|
 T Baited for Success|QID|99131|M|47.54,62.31|Z|1429; Elwynn Forest|N|To Jason Mathers.|
@@ -309,7 +309,7 @@ C Downstream|QID|91733|QO|3|M|77.23,86.87|Z|1429; Elwynn Forest|N|Grab the Water
 l Westfall Deed|AVAILABLE|184|M|69.56,77.20|Z|1429; Elwynn Forest|L|1972|ITEM|1972|N|Any Defias Mob in Elwynn Forest.\n[color=FF0000]NOTE: [/color]Don't worry if you don't get this one.|IZ|1429; Elwynn Forest|S!US|
 A Furlbrow's Deed|QID|184|M|PLAYER|CC|N|From the Westfall Deed you just looted.|U|1972|O|
 C Red Linen Goods|QID|83|M|69.56,77.20|Z|1429; Elwynn Forest|L|1019 6|ITEM|1019|N|Defias Bandits in the area.|S|
-C Princess Must Die!|QID|88|M|69.70,79.69|Z|1429; Elwynn Forest|L|1006|ITEM|1006|N|Princess.\n[color=FF0000]NOTE: [/color]She has two guards with her.\nFocus on killing her, break combat, and come back to loot.\n\nAsk for help if you have trouble, or skip this step to move on for now.|T|Princess|
+K Princess|ACTIVE|88|M|69.70,79.69|Z|1429; Elwynn Forest|L|1006|ITEM|1006|N|Princess.\n[color=FF0000]NOTE: [/color]She has two guards with her.\nFocus on killing her, break combat, and come back to loot.\n\nAsk for help if you have trouble, or skip this step to move on for now.|T|Princess|
 C Red Linen Goods|QID|83|M|69.56,77.20|Z|1429; Elwynn Forest|L|1019 6|ITEM|1019|N|Defias Bandits in the area.|US|
 T Downstream|QID|91733|M|76.54,72.01|Z|1429; Elwynn Forest|N|To Ormin Pelford.|
 T Red Linen Goods|QID|83|M|79.46,68.79|Z|1429; Elwynn Forest|N|To Sara Timberlain.|
@@ -327,7 +327,7 @@ C An Enchanting Lesson|QID|91753|M|62.52,55.54|Z|1429; Elwynn Forest|N|You get  
 K Geosculpter Yip|ACTIVE|91777|QO|1|M|60.51,49.86|Z|1429; Elwynn Forest|N|Kill Geosculpter amd loot his book.|US|
 K Mother Fang|ACTIVE|91777|QO|2|M|61.38,47.13|Z|1429; Elwynn Forest|N|Kill Mother Fang and look its book.|US|
 T Delicate Instruments|QID|91723|M|65.03,69.82|Z|1429; Elwynn Forest|N|To Hamish Bergwort.|
-A Delicate Instruments|QID|91724|M|65.03,69.82|Z|1429; Elwynn Forest|N|From Hamish Bergwort.|
+A Delicate Instruments|QID|91724|PRE|91723|M|65.03,69.82|Z|1429; Elwynn Forest|N|From Hamish Bergwort.|
 T An Enchanting Lesson|QID|91753|M|64.86,70.68|Z|1429; Elwynn Forest|N|To Kitta Firewind.|
 T Find the Lost Guards|QID|37|M|72.65,60.33|Z|1429; Elwynn Forest|N|To "A half-eaten body".\n[color=FF0000]NOTE: [/color]There is no '?' over the body.|
 A Discover Rolf's Fate|QID|45|PRE|37|M|72.65,60.33|Z|1429; Elwynn Forest|N|From A half-eaten body.|
