@@ -20,8 +20,11 @@ end
 
 function GuideListMixin:SelectListItem(itemIndex)
     local guide = self.guides[itemIndex]
+    if not guide or not guide.GID or not WoWPro.Guides[guide.GID] then return end
+    if WoWPro.GuideList then WoWPro.GuideList:Hide() end
     if _G.IsShiftKeyDown() then
         WoWProCharDB.Guide[guide.GID] = nil
+        WoWPro.GuideLoaded = false
         WoWPro:LoadGuide(guide.GID)
     else
         WoWPro:LoadGuide(guide.GID)
@@ -444,8 +447,11 @@ end
 
 WoWPro:Export("GuideTabFrame_RowOnClick")
 function WoWPro:GuideTabFrame_RowOnClick()
+    if not self.GID or not WoWPro.Guides[self.GID] then return end
+    if WoWPro.GuideList then WoWPro.GuideList:Hide() end
     if _G.IsShiftKeyDown() then
         WoWProCharDB.Guide[self.GID] = nil
+        WoWPro.GuideLoaded = false
         WoWPro:LoadGuide(self.GID)
     else
         WoWPro:LoadGuide(self.GID)
