@@ -313,6 +313,7 @@ end
 -- Skip a step --
 
 local function SkippedPrerequisitesBlock(pre, skippedQIDs)
+    -- Consider using WoWPro.QuestCompleted() instead of doing custom parsing ...
     pre = tostring(pre)
     if not WoWPro.IntListVerify(pre, false, "^", "&") then
         WoWPro:Warning("Guide %s has a bad PRE tag! [%s]", tostring(WoWProDB.char.currentguide), pre)
@@ -322,7 +323,7 @@ local function SkippedPrerequisitesBlock(pre, skippedQIDs)
     local separator = any and "^" or "&"
     local count = select("#", separator:split(pre))
     for k = 1, count do
-        local qid = tonumber(select(k, separator:split(pre)))
+        local qid = tonumber((select(k, separator:split(pre))))
         local blocked = qid > 0 and skippedQIDs[qid] and not WoWPro:IsQuestFlaggedCompleted(qid, true)
         if any and not blocked then return false end
         if not any and blocked then return true end
