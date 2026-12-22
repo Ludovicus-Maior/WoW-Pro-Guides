@@ -76,7 +76,7 @@ T The People's Militia|QID|13|M|56.33,47.52|Z|1436; Westfall|N|To Gryan Stoutman
 A The People's Militia|QID|14|M|56.33,47.52|Z|1436; Westfall|N|From Gryan Stoutmantle.|PRE|13|
 T The State of the Mines|QID|92745|M|52.51,53.05|Z|1436; Westfall|N|To Alba Fairmoon.|
 
-A Moonbrook Espionage|QID|92747|M|52.51,53.05|Z|1436; Westfall|N|From Alba Fairmoon.|
+A Moonbrook Espionage|QID|92747|PRE|92745|M|52.51,53.05|Z|1436; Westfall|N|From Alba Fairmoon.|
 R Moonbrook|ACTIVE|14|M|45.63,64.86|Z|1436; Westfall|N|Run to Moonbrook.|CC|
 C Moonbrook Espionage|QID|92747|M|44.39,68.09|Z|1436; Westfall|N|Grab the yellow chests from inside all the buildings.|
 C The People's Militia|QID|14|QO|1;2;3|Z|1436; Westfall|N|Kill Defias Highwaymen, Pathstalkers and Knuckledusters.|S|
@@ -112,7 +112,7 @@ C The Defias Brotherhood|QID|142|M|44.48,69.70|Z|1436; Westfall|N|Find and kill 
 
 H Sentinel Hill|ACTIVE|14|M|52.90,53.63|Z|1436; Westfall|N|Hearth or run back to Sentinel Hill|
 T Moonbrook Espionage|QID|92747|M|52.51,53.05|Z|1436; Westfall|N|To Alba Fairmoon.|
-A Explosive Consultation|QID|92748|M|52.51,53.05|Z|1436; Westfall|N|From Alba Fairmoon.|
+A Explosive Consultation|QID|92748|PRE|92747|M|52.51,53.05|Z|1436; Westfall|N|From Alba Fairmoon.|
 
 T Red Leather Bandanas|QID|153|M|53.99,52.98|Z|1436; Westfall|N|To Scout Gillian.|
 T The People's Militia|QID|14|M|56.33,47.52|Z|1436; Westfall|N|To Gryan Stoutmantle.|
@@ -132,14 +132,14 @@ A Detonation at a Distance|QID|92750|M|61.86,30.79|Z|1453; Stormwind City|N|From
 A Oh Brother...|QID|167|M|70.31,40.82|Z|1453; Stormwind City|N|From Wilder Thistlenettle, who can be found inside a tavern in the Dwarven District. Dungeon quest for Deadmines, skip if you're not interested.|DUNGEON|
 A Collecting Memories|QID|168|M|70.31,40.82|Z|1453; Stormwind City|N|From Wilder Thistlenettle. Dungeon quest for Deadmines, skip if you're not interested.|DUNGEON|
 T Detonation at a Distance|QID|92750|M|80.20,70.09|Z|1453; Stormwind City|N|To Jasper Fel.|
-A Detonation at a Distance|QID|92751|M|80.20,70.09|Z|1453; Stormwind City|N|From Jasper Fel.|
+A Detonation at a Distance|QID|92751|PRE|92750|M|80.20,70.09|Z|1453; Stormwind City|N|From Jasper Fel.|
 B Rough Dynamite|ACTIVE|92749|QO|1|M|61.16,71.17|Z|1453; Stormwind City|N|Buy Beg Borrow or steal.|
 T Detonation at a Distance|QID|92751|M|61.87,30.71|Z|1453; Stormwind City|N|To Sprite Jumpsprocket.|
 T A Dynamite Plan|QID|92749|M|61.87,30.71|Z|1453; Stormwind City|N|To Sprite Jumpsprocket.|
-A Explosive Consultation|QID|92752|M|61.86,30.79|Z|1453; Stormwind City|N|From Sprite Jumpsprocket.|
+A Explosive Consultation|QID|92752|PRE|92749&92751|M|61.86,30.79|Z|1453; Stormwind City|N|From Sprite Jumpsprocket.|
 H Sentinel Hill|ACTIVE|92752|M|PLAYER|N|Make your way back to Westfall.|
 T Explosive Consultation|QID|92752|M|52.48,52.98|Z|1436; Westfall|N|To Alba Fairmoon.|
-A Destruction in Deadmines|QID|92753|M|52.48,52.98|Z|1436; Westfall|N|From Alba Fairmoon|DUNGEON|
+A Destruction in Deadmines|QID|92753|PRE|92752|M|52.48,52.98|Z|1436; Westfall|N|From Alba Fairmoon|DUNGEON|
 t Destruction in Deadmines|QID|92819|M|38.6,83.6|Z|1436; Westfall|N|To Alba Fairmoon|
 N The Deadmines|ACTIVE|214|N|You may do the Deadmines at this point. Be sure to loot the Mysterious Letter off Vancleef.|S|
 

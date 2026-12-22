@@ -25,7 +25,7 @@ A Elemental Unrest|QID|92464|PRE|92461|M|42.10,23.50|Z|2521; Zephras Isle|N|From
 A Reading the Leylines|QID|92597|PRE|92461|M|43.33,24.86|Z|2521; Zephras Isle|N|From Falorne Fallwind.|
 A Harvesting Windstones|QID|93552|PRE|92461|M|43.33,24.00|Z|2521; Zephras Isle|N|From Dalia the Collector.|
 A The Anchors of Zephras|QID|94414|M|43.76,24.09|Z|2521; Zephras Isle|N|From Halaan Hawk-Eye at the top of the tower.|
-C The Anchors of Zephras|QID|94414|M|43.76,24.09|Z|2521; Zephras Isle|N|View the Anchor Pylon.|CHAT
+C The Anchors of Zephras|QID|94414|M|43.76,24.09|Z|2521; Zephras Isle|N|View the Anchor Pylon.|CHAT|
 T The Anchors of Zephras|QID|94414|M|43.76,24.08|Z|2521; Zephras Isle|N|To Halaan Hawk-Eye.|
 A Falling With Style|QID|92474|PRE|94414|M|43.67,24.06|Z|2521; Zephras Isle|N|From Myriaal Mistwake.|
 C Falling With Style|QID|92474|M|43.33,23.82|Z|2521; Zephras Isle|N|Use [color=61C9F6]Walk on Air[/color], aim for Rorian the Dayseeker.|

@@ -79,7 +79,7 @@ A Bashal'Aran|QID|957|PRE|956|M|44.17,36.29|Z|1439; Darkshore|N|From Asterion.|
 R The Red Crystal|QID|4811|QO|1|M|47.20,48.85|Z|1439; Darkshore|N|Just run towards it until the quest completes.\n[color=FF0000]NOTE: [/color]The Moonkin won't make this easy.|
 
 C Tools of the Highborne|QID|958|M|42.99,60.74|Z|1439; Darkshore|L|5360 7|ITEM|5360|N|any Highborne around Ameth'Aran.|S|
-A The Fall of Ameth'Aran|QID|953|M|40.30,59.73|Z|1439; Darkshore||N|From Sentinel Tysha Moonblade.|
+A The Fall of Ameth'Aran|QID|953|M|40.30,59.73|Z|1439; Darkshore|N|From Sentinel Tysha Moonblade.|
 C The Fall of Ameth'Aran|QID|953|QO|2|M|42.67,63.15|Z|1439; Darkshore|N|After clearing the area, click the tablet to read it.|NC|
 C Bashal'Aran|QID|957|M|42.37,61.83|Z|1439; Darkshore|N|After clearing the area, click on the flame to destroy the seal.|NC|
 C The Lay of Ameth'Aran|QID|953|QO|1|M|43.31,58.70|Z|1439; Darkshore|N|After clearing the area, click the tablet to read it.|NC|
@@ -287,7 +287,7 @@ C A Lost Master|QID|986|M|43.50,76.30|N|Finish up with your Pelts.|US|
 C Buzzbox 525|QID|1003|M|41,80|N|Finish up with your scalps.|US|
 T Buzzbox 525|QID|1003|M|41.40,80.56|N|Finish up with your scalps.|US|
 A Mathystra Relics|QID|951|PRE|950|M|43.5,76.5|Z|1439; Darkshore|N|From Onu.|
-A Swelling Forces|QID|98013|M|43.74,76.49|Z|1439; Darkshore|N|From Arbal.|
+A Swelling Forces|QID|98013|PRE|950|M|43.74,76.49|Z|1439; Darkshore|N|From Arbal.|
 
 H Auberdine|ACTIVE|4740|N|Time to head back and turn stuff in.|
 T WANTED: Murkdeep!|QID|4740|M|37.70,43.40|Z|1439; Darkshore|N|To Sentinel Glynda Nal'Shea.|
