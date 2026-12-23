@@ -225,6 +225,7 @@ B Bolt of Woolen Cloth|AVAILABLE|565|L|2997|ITEM|2997|N|Obtained from the AH or 
 B Fine Thread|AVAILABLE|565|L|2321|ITEM|2321|N|Purchased from any Tailor Supply vendor.|
 B Swiftness Potion|AVAILABLE|647|L|2459|ITEM|2459|N|Buy a Swiftness Potion from the AH or a player with Alchemy.|C|Warrior,Warlock,Paladin|
 B Light Feather|AVAILABLE|647|L|17056|ITEM|17053|N|Make sure you have at least one Light Feather on hand for Slowfall/Levitate|C|Mage,Priest|
+A The Shamed Lieutenant|QID|98219|PRE|98191|M|48.46,50.16|Z|1453; Stormwind City|N|From Lord Grayson Shadowbreaker.|
 A Malin's Request|QID|690|M|50.50,87.45|Z|1453; Stormwind City|N|From Archmage Malin.|
 t An Old History Book|QID|337|M|76.93,30.31|Z|1453; Stormwind City|N|To Milton Sheaf.|
 A Southshore|QID|538|PRE|337|M|76.93,30.31|Z|1453; Stormwind City|N|From Milton Sheaf.|
@@ -463,9 +464,6 @@ A Goblin Sponsorship|QID|1183|PRE|1182|M|27.23,76.87|Z|1434; Stranglethorn Vale|
 T Some Assembly Required|QID|577|M|28.3,77.6|Z|1434; Stranglethorn Vale|N|To Drizzlik. Don't get follow-up.|
 T Anything of Value|QID|97328|M|26.38,73.55|Z|1434; Stranglethorn Vale|N|To Wharfmaster Lozgil.|
 T Zimmix's Great Escape|QID|97331|M|26.38,73.55|Z|1434; Stranglethorn Vale|N|To Wharfmaster Lozgil.|
-
-
-
 
 b Ratchet|AVAILABLE|1112|N|Take the boat to Ratchet.|
 A Parts for Kravel|QID|1112|PRE|1111|M|63.35,38.46|Z|1413; The Barrens|N|From Wharfmaster Dizzywig.|
@@ -782,7 +780,7 @@ A A Sign of Hope|QID|720|M|53.03,33.93|Z|1418; Badlands|N|Get quest from map on 
 C A Dwarf and His Tools|QID|719|M|52.3,30.4|Z|1418; Badlands|N|Kill Dwarves around here until you get 'Ryedol's Lucky Pick' for this quest.|
 C Mirages|QID|718|M|66.60,22.03|Z|1418; Badlands|N|Loot the Supply Crate at this location.|NC|
 T A Sign of Hope|QID|720|M|53.42,43.40|Z|1418; Badlands|N|To Prospecter Ryedol.|
-A A Sign of Hope|QID|721|PRE|720|M|53.42,43.40|Z|1418; Badlands|ELITE|N|[color=e6cc80]Dungeon: Uldaman[/color]\nFrom Prospecter Ryedol.|
+A A Sign of Hope|QID|721|PRE|720|M|53.42,43.40|Z|1418; Badlands|ELITE|N|[color=e6cc80]Dungeon: Uldaman[/color]\nFrom Prospecter Ryedol.|DUNGEON|
 T A Dwarf and His Tools|QID|719|M|53.42,43.40|Z|1418; Badlands|N|To Prospecter Ryedol.|
 T Mirages|QID|718|M|53.79,43.31|Z|1418; Badlands|N|To Sigrun Ironhew.|
 A Scrounging|QID|733|PRE|718|M|53.79,43.31|Z|1418; Badlands|N|From Sigrun Ironhew.|
@@ -819,18 +817,19 @@ T Indurium|QID|1108|M|42.22,52.69|Z|1418; Badlands|N|To Martek the Exiled.|
 A News for Fizzle|QID|1137|PRE|1108|M|42.22,52.69|Z|1418; Badlands|N|From Martek the Exiled.|
 T Barbecued Buzzard Wings|QID|703|M|42.39,52.92|Z|1418; Badlands|N|To Rigglefuzz.|
 T Scrounging|QID|733|M|53.80,43.30|Z|1418; Badlands|N|To Sigrun Ironhew.|
+
 R Loch Modan|QID|739|M|47.66,82.19|Z|1432; Loch Modan|N|Run up to Loch Modan.|
 T Murdaloc|QID|739|M|65.9,65.6|Z|1432; Loch Modan|N|To Prospecter Ironband.|
 T Badlands Reagent Run|QID|2500|M|37,49.2|Z|1432; Loch Modan|N|To Ghak Healtouch.|
 
-F Stormwind|QID|603|M|33.92,50.95|Z|1432; Loch Modan|N|Fly to Stormwind.\n\nThis is a long flight, use the restroom, go get a drink or snack!\n\nWhatever you do, don't waste your hearthstone, you will be needing it soon.|C|-Mage|
+F Stormwind|QID|603|M|33.92,50.95|Z|1432; Loch Modan|N|Fly to Stormwind.\n\nThis is a long flight, use the restroom, go get a drink or snack!\n\nWhatever you do, don't waste your hearthstone, you will be needing it soon.|C|-Mage|TZ|Stormwind City|
 P Wizard's Sanctum|QID|603|M|33.92,50.95|Z|1432; Loch Modan|N|Teleport to Storwind, or optionally you can fly|C|Mage|
 N City stuff|QID|603|Z|1453; Stormwind City|N|Take care of your big city needs, train, auction ect. This is the final stretch, mainly wrapping up your final quest turn-ins.|
 h Stormwind City|QID|603|M|60.38,75.28|Z|1453; Stormwind City|N|Set Hearthstone in Stormwind.\n[color=FF0000]NOTE: [/color]Seriously... this is the only reason we came back here.|
 F Booty Bay|QID|603|M|71.29,72.23|Z|1453; Stormwind City|N|Fly to Booty Bay.|
 T Dream Dust in the Swamp|QID|1116|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|To Krazek up on the top floor of the Inn.|
 A Rumors for Kravel|QID|1117|PRE|1116|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek up on the top floor of the Inn.|
-A Tran'rek|QID|2864|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek up on the top floor of the Inn.|
+A Tran'rek|QID|2864|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek up on the top floor of the Inn.|DUNGEON|
 T Sunken Treasure|QID|669|M|27.17,77.00|Z|1434; Stranglethorn Vale|N|To Fleet Master Seahorn. Don't get follow-up.|
 T Ansirem's Key|QID|603|M|27.28,77.53|Z|1434; Stranglethorn Vale|N|To Catelyn on 2nd floor of the Inn.|
 A "Pretty Boy" Duncan|QID|610|PRE|603|M|27.28,77.53|Z|1434; Stranglethorn Vale|N|From Catelyn on 2nd floor of the Inn.|

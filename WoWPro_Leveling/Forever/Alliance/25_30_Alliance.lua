@@ -69,7 +69,6 @@ t A Scroll from Mauren|QID|1075|M|53.01,86.60|Z|1453; Stormwind City|N|To Collin
 T A Friend of the Family|QID|98190|M|80.14,38.40|Z|1453; Stormwind City|N|To Highlord Bolvar Fordragon.|
 A A Friend of the Family|QID|98191|PRE|98190|M|80.14,38.40|Z|1453; Stormwind City|N|From Highlord Bolvar Fordragon.|
 T A Friend of the Family|QID|98191|M|48.46,50.16|Z|1453; Stormwind City|N|To Lord Grayson Shadowbreaker.|
-A The Shamed Lieutenant|QID|98219|PRE|98191|M|48.46,50.16|Z|1453; Stormwind City|N|From Lord Grayson Shadowbreaker.|
 
 F Lakeshire|QID|128|M|70.90,72.60|Z|1453; Stormwind City|N|Fly to Lakeshire in Redridge Mountains.|
 A Blackrock Bounty|QID|128|M|26.45,57.86|Z|1433; Redridge Mountains|N|From Guard Howe.|
