@@ -254,7 +254,7 @@ T Return to Bellowfiz|QID|320|M|49.42,48.41|Z|1426; Dun Morogh|N|To Pilot Bellow
 A Rejold's New Brew|QID|415|PRE|315|LEAD|413|M|49.42,48.41|Z|1426; Dun Morogh|N|From Pilot Bellowfiz.|
 A A Visitor to Dun Morogh|QID|96408|M|50.45,49.09|Z|1426; Dun Morogh|N|From Beldin Steelgrill in Steelgrill's Depot.|
 
-= Level 10 Training|ACTIVE|95041^291|AVAILABLE|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]If you wish, you can manually check this step off and wait until you get to Ironforge shortly.|LVL|10|C|Warlock,Paladin|IZ|Kharanos^Thunderbrew Distillery^Steelgrill's Depot|
+= Level 10 Training|ACTIVE|95041^291|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]If you wish, you can manually check this step off and wait until you get to Ironforge shortly.|LVL|10|C|Warlock,Paladin|IZ|Kharanos^Thunderbrew Distillery^Steelgrill's Depot|
 = Level 10 Training|ACTIVE|95041^291|M|PLAYER|CC|N|Do your level 10 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|10|C|-Warlock,-Paladin|IZ|Kharanos^Thunderbrew Distillery^Steelgrill's Depot|
 
 ; ---------- LEVEL 10 CLASS QUEST ------------
