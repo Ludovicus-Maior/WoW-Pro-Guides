@@ -1,3 +1,26 @@
+# Release 2026.12.24.A
+## Bug Fixes
+* Extract Grail integration from broker into its own file
+* Fix skipped prerequisite propagation
+* Avoid false quest difference reports
+* Filter related steps for restricted quests
+* Update Ace Alpha to r1429-alpha
+* Removed `LegacyRowUpdate()` and `IncrementActiveStickyCount()`
+* Fix auto-turn-in for quests with duplicate titles
+* Fix misspelled professionID field in tradeskill scanner.
+* fix(guidelist): close after valid selection
+* defer anchor sync during combat
+* Replace continuous taxi polling with shared landing validation
+* Prevent multi-ID PRE tags from passing extra values to tonumber, fixing crashes when skipping dependent quest steps.
+* Extract QID evaluation from Broker
+* Fix guide window position after combat
+* Fix taxi auto-completion without in-flight polling
+## Guide Updates
+* Forever Leveling
+	* Alliance: Dun Morogh, Elwynn, Teldrassil, Zephras Isle, Darkshore, EK 12-20, Alliance (19-44), Riverglades
+	* Horde: Durotar, Tirisfal Glades, Silverpine Forest, Barrens 2, Horde Chaperts 2+3
+
+
 # Release 2026.12.10.A
 ## Bug Fixes
 * **Forever** Support: The Ace3 r1428-alpha is now activated for Forever only until they release a final candidate
