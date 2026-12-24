@@ -124,11 +124,15 @@ local function AddQuestListLines(gt, label, list, showClassification)
     list = tostring(list)
     local anyOf = list:find("^", 1, true) ~= nil
     local qids = { ("^&"):split(list) }
-    local met = 0
-    for _, qid in ipairs(qids) do
-        if WoWPro:IsQuestFlaggedCompleted(qid, true) then met = met + 1 end
-    end
-    local ok = anyOf and met > 0 or (not anyOf and met == #qids)
+    local ok = WoWPro:QIDsUsingPredicate(
+        list,
+        function(qid)
+            return WoWPro:IsQuestFlaggedCompleted(qid, true)
+        end,
+        false,
+        false,
+        "AddQuestListLines"
+    )
     local summary
     if #qids > 1 then
         summary = ("%s (%s): %s"):format(label, anyOf and "any of" or "all of", ok and "|cff00ff00met|r" or "|cffff4040NOT met|r")
@@ -390,17 +394,15 @@ end
 
 local function IsQIDVisible(qids, visibility)
     if not qids or qids == "*" then return true end
-    qids = tostring(qids)
-    local anyOf = qids:find("^", 1, true) ~= nil
-    for token in qids:gmatch("[^%^&]+") do
-        local qid = tonumber(token)
-        if qid then
-            local matches = visibility[_G.math.abs(qid)] ~= false
-            if anyOf and matches then return true end
-            if not anyOf and not matches then return false end
-        end
-    end
-    return not anyOf
+    return WoWPro:QIDsUsingPredicate(
+        qids,
+        function(qid)
+            return visibility[qid] ~= false
+        end,
+        false,
+        false,
+        "IsQIDVisible"
+    )
 end
 
 local function UpdateVisibleSteps()
