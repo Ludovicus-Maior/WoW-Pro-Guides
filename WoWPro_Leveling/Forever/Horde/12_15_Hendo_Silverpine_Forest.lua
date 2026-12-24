@@ -73,7 +73,7 @@ N Cure Poison Class Quest|AVAILABLE|6126|ACTIVE|437|N|This is generally not wort
 H The Sepulcher|ACTIVE|437|M|46.21,41.59|Z|1421; Silverpine Forest|N|Hearth back to The Sepulcher|
 T The Dead Fields|QID|437|M|43.43,40.86|Z|1421; Silverpine Forest|N|To High Executor Hadrec inside the Crypt.|
 T Wild Eyes|QID|91920|M|42.80,40.86|Z|1421; Silverpine Forest|N|To Apothecary Renferrel.|
-A Back to Quinn (Again)|QID|91921|M|42.80,40.86|Z|1421; Silverpine Forest|N|From Apothecary Renferrel.|
+A Return to Quinn (Again)|QID|91921|M|42.80,40.86|Z|1421; Silverpine Forest|N|From Apothecary Renferrel.|
 A The Decrepit Ferry|QID|438|PRE|437|M|43.43,40.86|Z|1421; Silverpine Forest|N|From High Executor Hadrec.|
 A Supplying the Sepulcher|QID|6321|M|43.43,41.69|Z|1421; Silverpine Forest|N|From Deathguard Podrig at the Crypt entrance.|R|Undead|
 T Arugal's Folly|QID|422|M|44.20,39.78|Z|1421; Silverpine Forest|N|To Dalar Dawnweaver.|
@@ -101,7 +101,7 @@ F The Sepulcher|ACTIVE|438|M|63.26,48.54|Z|1458; Undercity|N|Fly back to The Sep
 T Return to Podrig|QID|6324|M|43.43,41.69|Z|1421; Silverpine Forest|N|To Deathguard Podrig at the Crypt entrance.|R|Undead|
 R North Tide's Hollow|ACTIVE|423|QO|1;2|M|44.78,34.34|Z|1421; Silverpine Forest|N|Exit the Sepulcher through the gap in the hills on the north side and follow the hill down to the bottom.\n[color=FF0000]NOTE: [/color]This is a one way trip; you cannot climb back up this way.|
 C Arugal's Folly|QID|423|QO|1;2|M|44.21,38.11;40,29|CS|Z|1421; Silverpine Forest|L|3156 6;3157 3|ITEM|3156;3157|N|Moonrage Gluttons and Darksouls.\n[color=FF0000]NOTE: [/color]Keep an eye out for Son of Arugal, a lv 20-25 Elite that roams the area.|
-T Back to Quinn (Again)|QID|91921|M|53.43,12.59|Z|1421; Silverpine Forest|N|To Quinn Yorick on the 2nd floor of the house in the Ivar Patch.|
+T Return to Quinn (Again)|QID|91921|M|53.43,12.59|Z|1421; Silverpine Forest|N|To Quinn Yorick on the 2nd floor of the house in the Ivar Patch.|
 A Ivar the Foul|QID|425|PRE|430|M|53.46,13.43|Z|1421; Silverpine Forest|N|From Rane Yorick.|
 C Ivar the Foul|ACTIVE|425|M|51.52,13.89|Z|1421; Silverpine Forest|N|Kill Ivar the Foul inside the barn.\n[color=FF0000]NOTE: [/color]Make your way inside the barn at the end of the field; clearing the mobs as you get to them. If you do not clear them as you go, you will become overwhelmed very QUICKLY with adds.\n \nStaying against the outside wall as you enter the barn, wait for the mob to path up to you and kill him. Ivar is in the far corner with a mob protecting him; if you pull one, you pull both.|
 T Ivar the Foul|QID|425|M|53.46,13.43|Z|1421; Silverpine Forest|N|To Rane Yorick.\n[color=FF0000]NOTE: [/color]Do not linger inside the barn or you'll be fighting respawns as you exit.|

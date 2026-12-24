@@ -6,10 +6,10 @@ Permissions beyond the scope of this license may be available at http://github.c
 local guide = WoWPro:RegisterGuide('ClassicAlliance3041', 'Leveling', 'Thousand Needles', 'WoWPro Team', 'Alliance', 1)
 WoWPro:GuideName(guide, 'Alliance Leveling 30-41')
 WoWPro:GuideLevels(guide,30, 40)
-WoWPro:GuideNextGuide(guide, 'Dungeon_Uld')
+WoWPro:GuideNextGuide(guide, 'ForeverRiverglades4044')
 WoWPro:GuideSteps(guide, function()
 return [[
-N Gnomeregan|QID|2929|N|Now would be a good time to run Gnomeregan. This will avoid some grinding you may need to do shortly. Be sure to collect all the quests as they give a lot of experience.|LVL|-31|DUNGEON|
+N Gnomeregan|QID|2929|DUNGEON|N|Now would be a good time to run Gnomeregan. This will avoid some grinding you may need to do shortly. Be sure to collect all the quests as they give a lot of experience.|LVL|-31|
 F Ironforge|AVAILABLE|1179|N|Make your way to Ironforge|
 A The Brassbolts Brothers|QID|1179|M|72.60,93.80|Z|1455; Ironforge|N|From Pilot Longbeard at the back of the Military Ward.|
 N Required items|AVAILABLE|713^714^715^716^627|Z|1455; Ironforge|N|Obtain the following items and make sure you keep them on you.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|IZ|Ironforge^Stormwind City|
@@ -35,13 +35,13 @@ T Soothing Spices|QID|1218|M|55.44,26.27|Z|1445; Dustwallow Marsh|N|To "Swamp Ey
 A The Orc Report|QID|1219|M|55.45,25.93|Z|1445; Dustwallow Marsh|N|Click the Loose Dirt on the grave behind the house.|
 
 R Shady Rest Inn|AVAILABLE|1100|M|45.3,23.2;29.71,47.64|CS|Z|1445; Dustwallow Marsh|N|Follow the road Northwest and then south towards the Barrens. Be on alert for mobs that path close to road. Stick to the road.|
-A Suspicious Hoofprints|QID|1284|M|29.71,47.64|Z|1445; Dustwallow Marsh|N|Just in front of the Inn. It has about a 5 minute respwn timer if someone else needs it too.|
-A Lieutenant Paval Reethe|QID|1252|M|29.83,48.24|Z|1445; Dustwallow Marsh|N|A very tiny Guard Badge on the ground on top of the pieces of timber.|
-A The Black Shield|QID|1253|M|29.63,48.59|Z|1445; Dustwallow Marsh|N|Above the fireplace. It has about a 5 minute respwn timer if someone else needs it too.|
+A Suspicious Hoofprints|QID|1284|PRE|1282^1302|M|29.71,47.64|Z|1445; Dustwallow Marsh|N|Just in front of the Inn. It has about a 5 minute respwn timer if someone else needs it too.|
+A Lieutenant Paval Reethe|QID|1252|PRE|1282^1302|M|29.83,48.24|Z|1445; Dustwallow Marsh|N|A very tiny Guard Badge on the ground on top of the pieces of timber.|
+A The Black Shield|QID|1253|PRE|1282^1302|M|29.63,48.59|Z|1445; Dustwallow Marsh|N|Above the fireplace. It has about a 5 minute respwn timer if someone else needs it too.|
 
 R Southern Barrens|AVAILABLE|1100|M|29.05,48.72|Z|1445; Dustwallow Marsh|N|And into the Barrens.|
 R Thousand Needles|AVAILABLE|1100|M|32.23,20.63|Z|1441; Thousand Needles|N|Head southwest toward Thousand Needles. Run past the guard at the great lift and take the lift down.|
-l Henrig Lonebrow's Journal|AVAILABLE|1100|M|30.72,24.34|Z|1441; Thousand Needles|L|5791|N|Pick up the Journal held by the dead dwarf at the base of the Great Lift. It's got ~3 minute respawn timer, if someone else needs it too.|
+l Henrig Lonebrow's Journal|AVAILABLE|1100|M|31.31,28.11|Z|1441; Thousand Needles|L|5791|N|Pick up the Journal held by the dead dwarf at the base of the Great Lift. It's got ~3 minute respawn timer, if someone else needs it too.|
 A Lonebrow's Journal|QID|1100|M|PLAYER|CC|N|Use the journal to start the quest.|U|5791|O|
 R Thalanaar|ACTIVE|1100|M|89.50,45.85|Z|1444; Feralas|N|Head westwardly to Thalanaar at the Feralas border.\n[color=FF0000]NOTE: [/color]If you follow the road, you'll get there safer and avoid the Centaur camps.|
 f Thalanaar|ACTIVE|1100|M|89.50,45.85|Z|1444; Feralas|N|Pick up the flightpath.\n[color=FF0000]NOTE: [/color]Open the flight map to populate the FPs.|
@@ -57,7 +57,7 @@ T The Brassbolts Brothers|QID|1179|M|78.14,77.13|Z|1441; Thousand Needles|N|To W
 A Hardened Shells|QID|1105|M|78.14,77.13|Z|1441; Thousand Needles|N|From Wizzle Brassbolts.|
 A Load Lightening|QID|1176|M|80.18,75.88|Z|1441; Thousand Needles|N|From Pozzik.|
 A A Bump in the Road|QID|1175|M|81.63,77.95|Z|1441; Thousand Needles|N|From Trackmaster Zherin.|
-C Rocket Car Parts|QID|1110|M|75.4,55.0|Z|1441; Thousand Needles|N|Collect Rocket Car Parts which are scattered everywhere.|S|
+C Rocket Car Parts|QID|1110|M|75.4,55.0|Z|1441; Thousand Needles|N|Collect Rocket Car Parts which are scattered everywhere.|S|NC|
 K Turtles|QID|555|M|82.70,54.70|Z|1441; Thousand Needles|L|3712 10|ITEM|3712|N|turtles.\n[color=FF0000]NOTE: [/color]This is for a later quest so don't sell it.|S|
 C Hardened Shells|QID|1105|M|83.2,55.4|Z|1441; Thousand Needles|N|Kill turtles for their Hardened Tortoise Shells.|S|
 C Salt Flat Venom|QID|1104|M|72.00,73.00|Z|1441; Thousand Needles|N|Kill Scorpids for their venom.|S|
@@ -68,7 +68,7 @@ C Load Lightening|QID|1176|M|87.00,66.00|Z|1441; Thousand Needles|N|Kill vulture
 C Salt Flat Venom|QID|1104|M|72.00,73.00|Z|1441; Thousand Needles|N|Kill Scorpids for their venom.|US|
 C Hardened Shells|QID|1105|M|83.2,55.4|Z|1441; Thousand Needles|N|Kill turtles for their Hardened Tortoise Shells.|US|
 K Turtles|QID|555|M|82.70,54.70|Z|1441; Thousand Needles|L|3712 10|ITEM|3712|N|turtles.\n[color=FF0000]NOTE: [/color]This is for a later quest so don't sell it.|US|
-C Rocket Car Parts|QID|1110|M|75.4,55.0|Z|1441; Thousand Needles|N|Collect Rocket Car Parts which are scattered everywhere.|US|
+C Rocket Car Parts|QID|1110|M|75.4,55.0|Z|1441; Thousand Needles|N|Collect Rocket Car Parts which are scattered everywhere.|US|NC|
 T A Bump in the Road|QID|1175|M|81.63,77.95|Z|1441; Thousand Needles|N|To Trackmaster Zherin.|
 T Load Lightening|QID|1176|M|80.18,75.88|Z|1441; Thousand Needles|N|To Pozzik.|
 A Goblin Sponsorship|QID|1178|PRE|1176|M|80.18,75.88|Z|1441; Thousand Needles|N|From Pozzik.|
@@ -120,6 +120,7 @@ T The Haunted Isle|QID|616|M|27.23,76.87|Z|1434; Stranglethorn Vale|N|To Baron R
 A The Stone of the Tides|QID|578|PRE|616|M|27.23,76.87|Z|1434; Stranglethorn Vale|N|From Baron Revilgaz on the Balcony of the top floor.|
 T Goblin Sponsorship|QID|1181|M|27.23,76.87|Z|1434; Stranglethorn Vale|N|To Baron Revilgaz. (skip followup for now)|
 f Booty Bay|QID|1041|M|27.53,77.78|Z|1434; Stranglethorn Vale|N|Get the flight path, on top of the building facing the inn.\n[color=FF0000]NOTE: [/color]Open the flight map to populate the FPs.|
+F Stormwind|QID|198|M|27.53,77.78|Z|1434; Stranglethorn Vale|TZ|Stormwind City|N|Fly to Stormwind to train and take care of city business.|C|-Mage|
 N Required items|AVAILABLE|713^714^715^716^627|Z|1455; Ironforge|N|Obtain the following items and make sure you keep them on you.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|IZ|Booty Bay|
 B Frost Oil|AVAILABLE|713|Z|1455; Ironforge|L|3829|ITEM|3829|N|Obtain a Frost Oil from the AH or a player with Alchemy.\n[color=FF0000]NOTE: [/color]Skip this step for now if you cannot find one.|IZ|Booty Bay|
 B Gyrochronatom|AVAILABLE|714|Z|1455; Ironforge|L|4389|ITEM|4389|N|Obtain a Gyrochronatom from the AH or a player with Engineering.\n[color=FF0000]NOTE: [/color]Skip this step for now if you cannot find one.|IZ|Booty Bay|
@@ -128,11 +129,10 @@ B Lesser Invisibility Potion|AVAILABLE|715|Z|1455; Ironforge|L|3823|ITEM|3823|N|
 B Patterned Bronze Bracers|AVAILABLE|716|Z|1455; Ironforge|L|2868|ITEM|2868|N|Obtain a Patterned Bronze Bracers from the AH or a player with Blacksmithing.\n[color=FF0000]NOTE: [/color]Skip this step for now if you cannot find one.|IZ|Booty Bay|
 B Lesser Bloodstone Ore|QID|627|Z|1455; Ironforge|L|4278 4|ITEM|4278|N|Obtain four Lesser Bloodstone Ores from the AH or a player with Mining.\n[color=FF0000]NOTE: [/color]You may find this one quite difficult to find cheap, or even at all.\nSkip this step for now if you cannot find them.|IZ|Booty Bay|
 
-F Stormwind|QID|198|M|27.53,77.78|Z|1434; Stranglethorn Vale|N|Fly to Stormwind to train and take care of city business.|C|-Mage|
 P Wizard's Sanctum|QID|198|M|27.53,77.78|Z|1434; Stranglethorn Vale|N|Teleport to Stormwind to train and take care of city business.|C|Mage|
 N Clear Bags!|QID|198|M|71,72.6|Z|1453; Stormwind City|N|Stranglethorn has a lot of stuff you collect, now is the time to clear out bags as much as you can, use your bank, buy bigger bags from auction if needed.|
 F Darkshire|QID|198|M|71.29,72.23|Z|1453; Stormwind City|N|Take a flight up to Duskwood.|
-l An Old History Book|AVAILABLE|337|M|PLAYER|CC|L|2794|ITEM|2794|N|any Duskwood mob.|S|
+l An Old History Book|AVAILABLE|337|M|PLAYER|CC|L|2794|ITEM|2794|N|any Duskwood mob.|IZ|Duskwood|S|
 A An Old History Book|QID|337|M|PLAYER|CC|N|From the item you just picked up.|U|2794|O|
 R Elwynn Forest|ACTIVE|74|M|84.6,69.4|Z|1429; Elwynn Forest|N|Run north to Elwynn to Marshal Hagard turn in the quest accept follow up and run back to Darkshire.|
 t The Legend of Stalvan|QID|74|M|84.6,69.4|Z|1429; Elwynn Forest|N|To Marshal Haggard.|
@@ -174,9 +174,10 @@ C The Second Rebellion|QID|203|M|44.0,11.2|Z|1434; Stranglethorn Vale|N|Kill and
 C Bad Medicine|QID|204|QO|2|M|44.07,9.61|Z|1434; Stranglethorn Vale|N|Loot a Fern Extract from one of the crates by the Kurzen campfire.|
 C Bad Medicine|QID|204|QO|1|M|44.00,11.00|Z|1434; Stranglethorn Vale|N|Loot the Jungle Remedies from Kurzen Medicine Men or Headshrinkers.|
 C Panther Mastery|QID|190|M|41.00,10.00|Z|1434; Stranglethorn Vale|N|Finish your Young Panther kills since they spawn in the area.|US|
+C The Second Rebellion|QID|203|M|44.0,11.2|Z|1434; Stranglethorn Vale|N|Kill and loot the Kurzen fighters.|US|
 T The Second Rebellion|QID|203|M|38.02,3.33|Z|1434; Stranglethorn Vale|N|To Sergeant Yohwa.|
 T Bad Medicine|QID|204|M|38.02,3.33|Z|1434; Stranglethorn Vale|N|To Sergeant Yohwa. Don't get follow-up.|
-A Kurzen's Mystery|QID|207|PRE|204|M|37.83,3.56|Z|1434; Stranglethorn Vale|N|From Brother Nimetz.|
+A Kurzen's Mystery|QID|207|PRE|203&204|M|37.83,3.56|Z|1434; Stranglethorn Vale|N|From Brother Nimetz.|
 C Tiger Mastery|QID|185|M|33.66,11|Z|1434; Stranglethorn Vale|N|Kill the rest of the Young Tigers you need for Tiger Mastery.|US|
 T Tiger Mastery|QID|185|M|35.62,10.62|Z|1434; Stranglethorn Vale|N|To Ajeck Rouack.|
 A Tiger Mastery|QID|186|PRE|185|M|35.62,10.62|Z|1434; Stranglethorn Vale|N|From Ajeck Rouack.|
@@ -203,7 +204,7 @@ H The Salty Sailor Tavern|QID|201|M|27.07,77.60|Z|1434; Stranglethorn Vale|N|Hea
 T Investigate the Camp|QID|201|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|To Krazek up on the top floor of the Inn.|
 T Krazek's Cookery|QID|210|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|To Krazek up on the top floor of the Inn.|
 B Lesser Bloodstone Ore|QID|627|Z|1455; Ironforge|L|4278 4|ITEM|4278|N|Obtain four Lesser Bloodstone Ores from the AH or a player with Mining.\n[color=FF0000]NOTE: [/color]You require them for the next quest.\nSkip this step if you cannot find them.|IZ|Booty Bay|
-A Favor for Krazek|QID|627|PRE|210|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek.\n[color=FF0000]NOTE: [/color]Skip this step if you couldn't find the four Lesser Bloodstone Ores.|NA|
+A Favor for Krazek|QID|627|PRE|210|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek.\n[color=FF0000]NOTE: [/color]Skip this step if you couldn't find the four Lesser Bloodstone Ores.|
 t Favor for Krazek|QID|627|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|To Krazek.|
 T The Stone of the Tides|QID|578|M|27.23,76.87|Z|1434; Stranglethorn Vale|N|To Baron Revilgaz.|
 * Trash Library Scrip|QID|575|N|Delete the Library Scrip as it's only use is for lore purposes.|U|3898|
@@ -215,7 +216,7 @@ T Worgen in the Woods|QID|222|M|75.29,48.05|Z|1431; Duskwood|N|To Calor.|
 A Worgen in the Woods|QID|223|PRE|222|M|75.29,48.05|Z|1431; Duskwood|N|From Calor.|
 T Worgen in the Woods|QID|223|M|75.32,49.03|Z|1431; Duskwood|N|To Jonathan Carevin.|
 
-F Stormwind|AVAILABLE|555|M|77.50,44.30|Z|1431; Duskwood|N|Fly to Stormwind City|TZ|Stormwind City|
+F Stormwind|AVAILABLE|555|M|77.50,44.30|Z|1431; Duskwood|TZ|Stormwind City|N|Fly to Stormwind City|
 = Train skills|AVAILABLE|555|N|Train any skills available in Stormwind.|
 r Housekeeping|AVAILABLE|555|N|Sell, repair and replenish your supplies.\n[color=FF0000]NOTE: [/color]You can store any 'Green Hills of Stranglethorn Pages' you have in your bank for now.\nManually check this step off to continue.|
 B Turtles|AVAILABLE|555|L|3712 10|N|Don't forget your turtle meat if you stashed it in the bank.|
@@ -224,6 +225,7 @@ B Bolt of Woolen Cloth|AVAILABLE|565|L|2997|ITEM|2997|N|Obtained from the AH or 
 B Fine Thread|AVAILABLE|565|L|2321|ITEM|2321|N|Purchased from any Tailor Supply vendor.|
 B Swiftness Potion|AVAILABLE|647|L|2459|ITEM|2459|N|Buy a Swiftness Potion from the AH or a player with Alchemy.|C|Warrior,Warlock,Paladin|
 B Light Feather|AVAILABLE|647|L|17056|ITEM|17053|N|Make sure you have at least one Light Feather on hand for Slowfall/Levitate|C|Mage,Priest|
+A The Shamed Lieutenant|QID|98219|PRE|98191|M|48.46,50.16|Z|1453; Stormwind City|N|From Lord Grayson Shadowbreaker.|
 A Malin's Request|QID|690|M|50.50,87.45|Z|1453; Stormwind City|N|From Archmage Malin.|
 t An Old History Book|QID|337|M|76.93,30.31|Z|1453; Stormwind City|N|To Milton Sheaf.|
 A Southshore|QID|538|PRE|337|M|76.93,30.31|Z|1453; Stormwind City|N|From Milton Sheaf.|
@@ -237,14 +239,16 @@ T Malin's Request|QID|690|M|46.65,47.01|Z|1417; Arathi Highlands|N|To Skuerto.\n
 A Northfold Manor|QID|681|M|45.83,47.55|Z|1417; Arathi Highlands|N|From Captain Nials.|
 C Northfold Manor|QID|681|M|33.95,33.00|Z|1417; Arathi Highlands|N|Kill the Syndicate in this area.|
 
-R Hillsbrad Foothills|ACTIVE|538|M|19.86,29.17|Z|1417; Arathi Highlands|N|Run northwest to Hillsbrad.|
-f Southshore|ACTIVE|538|M|49.34,52.28|Z|1424; Hillsbrad Foothills|N|Get the flightpath from Darla Harris.\n[color=FF0000]NOTE: [/color]Open the flight map to populate the FPs.|
+R Hillsbrad Foothills|QID|98219|M|19.86,29.17|Z|1417; Arathi Highlands|N|Run northwest to Hillsbrad.|
+f Southshore|ACTIVE|98219|M|49.34,52.28|Z|1424; Hillsbrad Foothills|N|Get the flightpath from Darla Harris.\n[color=FF0000]NOTE: [/color]Open the flight map to populate the FPs.|
 B Soothing Spices|QID|555|M|48.94,55.03|Z|1424; Hillsbrad Foothills|L|3713|ITEM|3713|N|Buy from Micha Yance.|
 B Fine Thread|QID|565|M|48.94,55.03|Z|1424; Hillsbrad Foothills|L|2321|ITEM|2321|N|Buy from Micha Yance.|
 T Southshore|QID|538|M|50.57,57.08|Z|1424; Hillsbrad Foothills|N|To Loremaster Dibbs.|
 A Preserving Knowledge|QID|540|PRE|538|M|50.57,57.09|Z|1424; Hillsbrad Foothills|N|From Loremaster Dibbs.|
 h Southshore|AVAILABLE|536|M|51.16,58.93|Z|1424; Hillsbrad Foothills|N|Set your home location to Southshore.|
 r Housekeeping|AVAILABLE|536|Z|1424; Hillsbrad Foothills|N|Sell junk, repair, restock|
+T The Shamed Lieutenant|QID|98219|M|51.41,58.51|Z|1424; Hillsbrad Foothills|N|To Lieutenant Farren Orinelle.|
+
 A Down the Coast|QID|536|M|51.46,58.39|Z|1424; Hillsbrad Foothills|N|From Lieutenant Farren Orinelle.|
 A Soothing Turtle Bisque|QID|555|M|51.89,58.67|Z|1424; Hillsbrad Foothills|N|From Chef Jessen.|
 t Soothing Turtle Bisque|QID|555|M|51.89,58.67|Z|1424; Hillsbrad Foothills|N|To Chef Jessen.|
@@ -261,7 +265,7 @@ A Farren's Proof|QID|561|PRE|560|M|49.47,58.73|Z|1424; Hillsbrad Foothills|N|Fro
 T Farren's Proof|QID|561|M|51.46,58.39|Z|1424; Hillsbrad Foothills|N|Turn in your quest to Lieutenant Fahren Orinelle.|
 A Stormwind Ho!|QID|562|PRE|561|M|51.46,58.39|Z|1424; Hillsbrad Foothills|N|From Lieutenant Farren Orinelle.|
 r Housekeeping.|QID|562|N|Sell junk, repair, restock.|
-C Stormwind Ho!|N|Complete this quest on the Eastern Shore.|QID|562|M|56.20,64.70|Z|1424; Hillsbrad Foothills|
+C Stormwind Ho!|QID|562|M|56.20,64.70|Z|1424; Hillsbrad Foothills|N|Complete this quest on the Eastern Shore.|
 T Stormwind Ho!|QID|562|M|51.46,58.39|Z|1424; Hillsbrad Foothills|N|To Lieutenant Farren Orinelle. Don't get follow-up just yet.|
 
 F Refuge Pointe|QID|659|M|49.34,52.28|Z|1424; Hillsbrad Foothills|N|Fly to Refuge Pointe.|
@@ -269,7 +273,7 @@ T Northfold Manor|QID|681|M|45.83,47.55|Z|1417; Arathi Highlands|N|To Captain Ni
 A Worth Its Weight in Gold|QID|691|PRE|690|M|46.20,47.76|Z|1417; Arathi Highlands|N|From Apprentice Kryten.|
 T Hints of a New Plague?|QID|659|M|60.18,53.85|Z|1417; Arathi Highlands|N|To Quae.|
 A Hints of a New Plague?|QID|658|PRE|659|M|60.18,53.85|Z|1417; Arathi Highlands|N|From Quae.|
-K Forsaken Courier|ACTIVE|658|M|61.00,60.00|Z|1417; Arathi Highlands|L|647|N|Look out for a group of Forsaken leaving Go'Shek Farm. The Forsaken Courier in the center drops a Sealed Folder. A group is recommended to kill these.\nIf unable to find others use and cooldowns or crowd control available whilst focusing the Courier then reset the Guards and loot the letter|T|Forsaken Courier|S|IZ|1417; Arathi Highlands|
+K Forsaken Courier|ACTIVE|658|M|61.00,60.00|Z|1417; Arathi Highlands|L|4482|N|Look out for a group of Forsaken leaving Go'Shek Farm. The Forsaken Courier in the center drops a Sealed Folder. A group is recommended to kill these.\nIf unable to find others use and cooldowns or crowd control available whilst focusing the Courier then reset the Guards and loot the letter|T|Forsaken Courier|IZ|1417; Arathi Highlands|S|
 R Thandol Span|AVAILABLE|647|M|60.80,60.65;45.80,59.20;43.25,91.20|CC|Z|1417; Arathi Highlands|N|Head to the road leading out of Go'Shek Farm. Follow the road west and towards Wetlands when the road turns south|
 A MacKreel's Moonshine|QID|647|M|43.25,91.20;43.24,92.64|CC|Z|1417; Arathi Highlands|N|Accept the quest from Foggy MacKreel in the room on the right.\n[color=FF0000]NOTE: [/color]Head to the broken side of the bridge. Stand on the right side of the chain and use Slowfall/Levitate on yourself. Aim yourself towards the Torch on the opposite side. Run and jump off the bridge to float over. Accept the quest from Foggy MacKreel in the room on the right. Be aware this is a timed quest. If you fail the jump swim east until you come to a hill you can run back up.|C|Mage,Priest|
 A MacKreel's Moonshine|QID|647|M|42.90,91.25;43.24,92.64|CC|Z|1417; Arathi Highlands|N|Accept the quest from Foggy MacKreel in the room on the right.\n[color=FF0000]NOTE: [/color]From Head to the broken side of the bridge. Stand on the ledge to the far right and use your Swiftness Potion (if you have one) or Movement Ability. Run and jump onto the ledge on the opposite side.\nIf you fail the jump, swim east until you come to a hill you can run back up and try it again.|
@@ -321,9 +325,9 @@ C Crushridge Bounty|QID|500|M|49.00,61.60|Z|1416; Alterac Mountains|N|Kill Crush
 R Ruins of Alterac|QID|540|M|44.78,46.61|Z|1416; Alterac Mountains|N|Stay on the road and run to the ruins, this should be soloable, but if you find a group go for it. Just need a quick in and out to grab a book and then you can leave the elite area.|
 C Preserving Knowledge|QID|540|QO|2|M|38.46,46.38|Z|1416; Alterac Mountains|N|The book you are looking for is on a bookcase inside the house, a level 40 elite will spawn. You don't have to kill it, you can run away, vanish, etc.|
 C Preserving Knowledge|QID|540|QO|1|M|49.00,61.60|Z|1416; Alterac Mountains|N|Continue killing ogres until you have the 5 tomes needed. These drop off the non-elites|
-C Crushridge Bounty|QID|500|Z|1416; Alterac Mountains|M|49.00,61.60|N|Kill Crushridge Ogres and loot their Dirty Knucklebones.|US|
-C Syndicate Assassins|QID|505|Z|1416; Alterac Mountains|M|47.00,76.00|N|Kill Syndicates to finish this quest.|US|
-C Costly Menace|QID|564|Z|1416; Alterac Mountains|M|38.00,85.00|N|Kill Lions until you finish this quest.|US|
+C Crushridge Bounty|QID|500|M|49.00,61.60|Z|1416; Alterac Mountains|N|Kill Crushridge Ogres and loot their Dirty Knucklebones.|US|
+C Syndicate Assassins|QID|505|M|47.00,76.00|Z|1416; Alterac Mountains|N|Kill Syndicates to finish this quest.|US|
+C Costly Menace|QID|564|M|38.00,85.00|Z|1416; Alterac Mountains|N|Kill Lions until you finish this quest.|US|
 
 H Southshore|ACTIVE|500|N|Hearth or otherwise make your way to Southshore.|
 A Reassignment|QID|563|PRE|562|M|51.5,58.4|Z|1424; Hillsbrad Foothills|N|From Lieutenant Farren Orinelle.|
@@ -350,7 +354,7 @@ F Ironforge|QID|563|M|9.46,59.62|Z|1437; Wetlands|N|Fly to Ironforge to take car
 T A King's Tribute|QID|689|M|38.74,87.05|Z|1455; Ironforge|N|To Grand Mason Marblesten.|
 A A King's Tribute|QID|700|PRE|689|M|38.74,87.05|Z|1455; Ironforge|N|From Grand Mason Marblesten. \n\nNeed to wait about a minute while he goes downstairs and builds the thing, feel free to follow him and watch.|
 T A King's Tribute|QID|700|M|39.11,56.21|Z|1455; Ironforge|N|To King Magni Bronzebeard.|
-A Reclaimers' Business in Desolace|QID|1453|Z|1455; Ironforge|M|69.9,21.3|N|From Roetten Stonehammer.|
+A Reclaimers' Business in Desolace|QID|1453|M|69.9,21.3|Z|1455; Ironforge|N|From Roetten Stonehammer.|
 T Letter to Stormpike|QID|514|M|74.7,11.7|Z|1455; Ironforge|N|To Prospector Stormpike. Don't get the followup.|
 
 R Deeprun Tram|QID|563|M|76.83,51.28|Z|1455; Ironforge|N|Goto Tinker Town and zone into the Deeprun Tram.|
@@ -358,7 +362,7 @@ R Stormwind City|QID|563|N|Take the tram ride and then run into Stormwind.|
 R The Canals|ACTIVE|542|M|70.41,47.02|Z|1453; Stormwind City|N|To Milton Sheaf in Stormwind Keep.|
 R Stormwind Keep|ACTIVE|542|M|73.15,46.36|Z|1453; Stormwind City|N|To Milton Sheaf in Stormwind Keep.|
 T Return to Milton|QID|542|M|77.07,30.21|Z|1453; Stormwind City|N|To Milton Sheaf in the Library.|
-T Reassignment|QID|563|Z|1453; Stormwind City|M|75.82,36.72|N|To Major Samuelson. \n\nCheck Mini-Map, need to run back to the main hallway and head NE turning left into first entryway.|
+T Reassignment|QID|563|M|75.82,36.72|Z|1453; Stormwind City|N|To Major Samuelson. \n\nCheck Mini-Map, need to run back to the main hallway and head NE turning left into first entryway.|
 R The Canals|QID|622|M|73.15,46.36|Z|1453; Stormwind City|N|Out of the Keep.|
 R Cathedral Square|QID|622|M|59.32,50.16|Z|1453; Stormwind City|N|Toward the Cathedral of Light.|
 R Cathedral of Light|QID|622|M|52.99,51.07|Z|1453; Stormwind City|N|Toward the Cathedral of Light.|
@@ -371,7 +375,7 @@ B Gyrochronatom|AVAILABLE|714|Z|1455; Ironforge|L|4389|ITEM|4389|N|Obtain a Gyro
 B Patterned Bronze Bracers|AVAILABLE|716|Z|1455; Ironforge|L|2868|ITEM|2868|N|Obtain a Patterned Bronze Bracers from the AH or a player with Blacksmithing.\n[color=FF0000]NOTE: [/color]Skip this step for now if you cannot find one.|IZ|Stormwind City|
 r Repair, restock, train|QID|622|M|62.17,73.78|Z|1453; Stormwind City|N|We are going to Stranglethorn if you banked your green hills of stranglethorn pages you may want to grab them if you got the bag space. There is a bank in Booty Bay if you need.|
 
-F Booty Bay|QID|622|N|Fly back to Booty Bay.|Z|1453; Stormwind City|M|71,72.6|
+F Booty Bay|QID|622|M|71,72.6|Z|1453; Stormwind City|N|Fly back to Booty Bay.|
 A Singing Blue Shards|QID|605|M|27.12,77.21|Z|1434; Stranglethorn Vale|N|From Crank Fizzlebub.|
 A Return to Corporal Kaleb|QID|622|PRE|627|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek.|
 A Hostile Takeover|QID|213|M|27.0,77.13|Z|1434; Stranglethorn Vale|N|From Kebok.|
@@ -406,14 +410,24 @@ A Tiger Mastery|QID|187|PRE|186|M|35.62,10.62|Z|1434; Stranglethorn Vale|N|From 
 A Panther Mastery|QID|192|PRE|191|M|35.55,10.55|Z|1434; Stranglethorn Vale|N|From Sir S. J. Erlgadin.|
 A Raptor Mastery|QID|195|PRE|194|M|35.66,10.81|Z|1434; Stranglethorn Vale|N|From Hemet Nesingwary.|
 
-C Bloodscalp Ears|QID|189|M|29.00,20.00|Z|1434; Stranglethorn Vale|N|Get 15 bloodscalp ears from the Trolls here.|S|
-C The Emperor's Tomb|QID|207|QO|4|M|24.70,8.90|NC|Z|1434; Stranglethorn Vale|N|Inside the ruins up to the top and go right.|
-C Fall of Gurubashi|QID|207|QO|3|M|22.96,12.02|NC|Z|1434; Stranglethorn Vale|N|Back out to the main road, stay left, don't go down.|
+A Anything of Value|QID|97328|M|31.45,12.81|Z|1434; Stranglethorn Vale|N|From Thoroughly Scavenged Supplies.|
+C Anything of Value|QID|97328|M|23.42,12.74|Z|1434; Stranglethorn Vale|N|Collect the crates in the area as your getting your tablets and ears.|S|
+A Where's the Key?|QID|97329|M|23.42,12.74|Z|1434; Stranglethorn Vale|N|From Zimmix Sputterspark.|
+t Where's the Key?|QID|97329|M|23.42,12.74|Z|1434; Stranglethorn Vale|N|To Zimmix Sputterspark.|
+A Zimmix's Great Escape|QID|97331|PRE|97329|M|23.42,12.74|Z|1434; Stranglethorn Vale|N|From Zimmix Sputterspark.|
+C Zimmix's Great Escape|QID|97331|M|26.85,11.41|Z|1434; Stranglethorn Vale|N|Escort Zimmix Sputterspark.|
 
-C "Gri"lek the Wanderer|QID|207|QO|2|M|24.75,22.86|NC|Z|1434; Stranglethorn Vale|N|Loot the scroll from the tablet underwater at this location.|
-C Moon Over the Vale|QID|207|QO|1|M|29.49,19.15|NC|Z|1434; Stranglethorn Vale|N|Loot the scroll from the Tablet at this location.|
+C Where's the Key?|QID|97329|M|29.00,20.00|Z|1434; Stranglethorn Vale|N|The key drops from all the trolls in this area.|S|
+C Bloodscalp Ears|QID|189|M|29.00,20.00|Z|1434; Stranglethorn Vale|N|Get 15 bloodscalp ears from the Trolls here.|S|
+C The Emperor's Tomb|QID|207|QO|4|M|24.70,8.90|Z|1434; Stranglethorn Vale|N|Inside the ruins up to the top and go right.|NC|
+C Anything of Value|QID|97328|M|23.42,12.74|Z|1434; Stranglethorn Vale|N|Collect the crates in the area as your getting your tablets and ears.|US|
+C Fall of Gurubashi|QID|207|QO|3|M|22.96,12.02|Z|1434; Stranglethorn Vale|N|Back out to the main road, stay left, don't go down.|NC|
+
+C "Gri"lek the Wanderer|QID|207|QO|2|M|24.75,22.86|Z|1434; Stranglethorn Vale|N|Loot the scroll from the tablet underwater at this location.|NC|
+C Moon Over the Vale|QID|207|QO|1|M|29.49,19.15|Z|1434; Stranglethorn Vale|N|Loot the scroll from the Tablet at this location.|NC|
 C Singing Blue Shards|QID|605|M|26.80,18.70|Z|1434; Stranglethorn Vale|N|Feel free to kill Basilisks to the West of the Troll Ruins if you are waiting for respawns.|S|
 C Bloodscalp Ears|QID|189|M|29.00,20.00|Z|1434; Stranglethorn Vale|N|Get 15 bloodscalp ears from the Trolls here.|US|
+C Where's the Key?|QID|97329|M|29.00,20.00|Z|1434; Stranglethorn Vale|N|The key drops from all the trolls in this area.|US|
 C Water Elementals|QID|601|M|21,21|Z|1434; Stranglethorn Vale|N|Kill and loot water elementals until you have the required bracers.|
 C Singing Blue Shards|QID|605|M|26.80,18.70|Z|1434; Stranglethorn Vale|N|Back across the water. Kill Basilisks until you get ten Singing Crystal Shards.|US|
 C Tiger Mastery|QID|187|M|32.20,15.20|Z|1434; Stranglethorn Vale|N|Kill Elder Stranglethorn Tigers.|S|
@@ -426,11 +440,12 @@ r Repair and Sell|QID|192|M|35.76,10.66|Z|1434; Stranglethorn Vale|N|Bags will g
 K Sin'dall|ACTIVE|188|QO|1|M|32.18,17.30|Z|1434; Stranglethorn Vale|N|Kill Sin'dall on top of the hill and loot his paw.|T|Sin'dall|
 C Some Assembly Required|QID|577|M|36.94,32.63|Z|1434; Stranglethorn Vale|N|Kill Snapjaw Crocolisks for their skins. (Not the River Crocolisks)|S|
 C Hostile Takeover|QID|213|M|44.96,21.03|Z|1434; Stranglethorn Vale|N|Kill geologists.|S|
-K Foreman Cozzle|QID|1182|M|42.65,18.34|Z|1434; Stranglethorn Vale|N|Kill Foreman Cozzle at the top of the control tower and loot his key.|L|5851|
+K Foreman Cozzle|QID|1182|M|42.65,18.34|Z|1434; Stranglethorn Vale|L|5851|N|Kill Foreman Cozzle at the top of the control tower and loot his key.|
 C Goblin Sponsorship|QID|1182|M|43.33,20.32|Z|1434; Stranglethorn Vale|N|Loot the bluebrints from a chest in the small house.|NC|
 C Hostile Takeover|QID|213|M|44.96,21.03|Z|1434; Stranglethorn Vale|N|Kill geologists. \n\nI suggest turning your graphics settings down to 1 for this.|US|
-C Panther Mastery|QID|192|M|38.83,36.65|Z|1434; Stranglethorn Vale|N|Kill Shadowmaw Panthers, they are stealthed and can sneak up on you.\n\nThey also roam on the other side of the road.|
+C Panther Mastery|QID|192|M|38.83,36.65|Z|1434; Stranglethorn Vale|N|Kill Shadowmaw Panthers, they are stealthed and can sneak up on you.\n\nThey also roam on the other side of the road.|T|Shadowmaw Panther|
 C Some Assembly Required|QID|577|M|36.94,32.63|Z|1434; Stranglethorn Vale|N|Finish Killing Snapjaw Crocolisks until you get the skins needed.\n\nHead to waypoint and follow the river back up.|US|
+A The Cook in the Cage|QID|97047|M|44.28,7.98|Z|1434; Stranglethorn Vale|N|From Wendel Mathers.|
 C Special Forces|QID|574|M|46.16,7.92|Z|1434; Stranglethorn Vale|N|Kill Kurzen in and near this cave until you complete the quest.|
 T Kurzen's Mystery|QID|207|M|37.83,3.56|Z|1434; Stranglethorn Vale|N|To Brother Nimetz.|
 T Special Forces|QID|574|M|38.04,3.01|Z|1434; Stranglethorn Vale|N|To Lieutenant Doren, in the Rebel Camp. Don'te get follow-up.|
@@ -447,6 +462,8 @@ A Magical Analysis|QID|602|PRE|601|M|27.22,76.87|Z|1434; Stranglethorn Vale|N|Fr
 T Goblin Sponsorship|QID|1182|M|27.23,76.87|Z|1434; Stranglethorn Vale|N|To Baron Revilgaz.|
 A Goblin Sponsorship|QID|1183|PRE|1182|M|27.23,76.87|Z|1434; Stranglethorn Vale|N|From Baron Revilgaz.|
 T Some Assembly Required|QID|577|M|28.3,77.6|Z|1434; Stranglethorn Vale|N|To Drizzlik. Don't get follow-up.|
+T Anything of Value|QID|97328|M|26.38,73.55|Z|1434; Stranglethorn Vale|N|To Wharfmaster Lozgil.|
+T Zimmix's Great Escape|QID|97331|M|26.38,73.55|Z|1434; Stranglethorn Vale|N|To Wharfmaster Lozgil.|
 
 b Ratchet|AVAILABLE|1112|N|Take the boat to Ratchet.|
 A Parts for Kravel|QID|1112|PRE|1111|M|63.35,38.46|Z|1413; The Barrens|N|From Wharfmaster Dizzywig.|
@@ -463,7 +480,7 @@ T Delivery to the Gnomes|QID|1114|M|78.07,77.13|Z|1441; Thousand Needles|N|To Fi
 A The Rumormonger|QID|1115|PRE|1114|M|77.79,77.28|Z|1441; Thousand Needles|N|From Kravel Koalbeard.|
 
 R Tanaris|QID|1260|M|51.50,21.92|Z|1446; Tanaris|N|Run south to Tanaris.|
-F Theramore|QID|1260|M|51.01,29.34|Z|1446; Tanaris|N|Fly up to Theramore Isle.|TZ|Theramore Isle|
+F Theramore|QID|1260|M|51.01,29.34|Z|1446; Tanaris|TZ|Theramore Isle|N|Fly up to Theramore Isle.|
 T James Hyal|QID|1302|M|67.87,48.24|Z|1445; Dustwallow Marsh|N|To Clerk Lendry on the third floor of the Foothold Citadel.|
 T The Missing Diplomat|QID|1264|M|68.02,48.7|Z|1445; Dustwallow Marsh|N|To Commander Samaul on the third floor of the Foothold Citadel.|
 A The Missing Diplomat|QID|1265|PRE|1264|M|68.02,48.7|Z|1445; Dustwallow Marsh|N|From Commander Samaul.|
@@ -483,7 +500,7 @@ A Down the Scarlet Path|QID|261|M|66.52,7.91|Z|1443; Desolace|N|From Brother Ant
 T Reclaimers' Business in Desolace|QID|1453|M|66.2,9.6|Z|1443; Desolace|N|To Kreldig Ungor.|
 A The Karnitol Shipwreck|QID|1454|PRE|1453|M|66.20,9.64|Z|1443; Desolace|N|From Karntol's chest.|
 A Reagents for Reclaimers Inc.|QID|1458|PRE|1453|M|66.20,9.64|Z|1443; Desolace|N|From Kreldig Ungor.|
-A Strange Alliance|QID|1382|Z|1443; Desolace|M|66.67,10.94|N|From Captain Pentigast. \n\nSkip the other quest as they are conflicting factions Going Gelkis is best for an alliance character.|
+A Strange Alliance|QID|1382|M|66.67,10.94|Z|1443; Desolace|N|From Captain Pentigast. \n\nSkip the other quest as they are conflicting factions Going Gelkis is best for an alliance character.|
 A Centaur Bounty|QID|1387|M|66.74,10.88|Z|1443; Desolace|N|To Corporal Melkins.|
 A Vahlarriel's Search|QID|1437|M|66.44,11.82|Z|1443; Desolace|N|From Vahlarriel Demonslayer.|
 
@@ -528,7 +545,7 @@ C The Karnitol Shipwreck|QID|1456|M|30.00,7.00|Z|1443; Desolace|N|Kill Slitherbl
 C Book of the Ancients|QID|6027|M|28.24,6.62|Z|1443; Desolace|N|Clear the area around the statue at this location. Make sure your health is full, and click the statue until Lord Kragaru spawns. Loot the book for the quest.|
 C The Karnitol Shipwreck|QID|1456|M|30.00,7.00|Z|1443; Desolace|N|Kill Slitherblade Sea Witches and Tidehunters until you get Karnitol's Satchel.\n\nThis can be annoying because a lot of other types spawn here as well. you need to keep clearing the others and hope the nagas you need will spawn.|US|
 T Book of the Ancients|QID|6027|M|38.89,27.16|Z|1443; Desolace|N|To Azore Aldamort.|
-C Bone Collector|QID|5501|M|49.00,58.00|Z|1443; Desolace|NC|N|Get 10 Kodo Bones from the graveyard. A Kodo Apparition may spawn each time you click a bone.|S|
+C Bone Collector|QID|5501|M|49.00,58.00|Z|1443; Desolace|N|Get 10 Kodo Bones from the graveyard. A Kodo Apparition may spawn each time you click a bone.|S|NC|
 R Scrabblescrew's Camp|QID|5561|M|60.90,61.90|Z|1443; Desolace|N|Head generally east to the road, then follow the arrow to Scrabblescrew's cammp.|
 A Kodo Roundup|QID|5561|M|60.86,61.87|Z|1443; Desolace|N|From Smeed Scrabblescrew.|
 A Ghost-o-plasm Round Up|QID|6134|M|47.83,61.83|Z|1443; Desolace|N|From Hornizz Brimbuzzle.|
@@ -541,7 +558,7 @@ C Centaur Bounty|QID|1387|M|70.00,70.00|Z|1443; Desolace|N|Kill Magrim Centaurs 
 C Down the Scarlet Path|QID|261|M|63.40,91.40|Z|1443; Desolace|N|Kill Undead Ravagers near this location.|S|
 C Ghost-o-plasm Round Up|QID|6134|M|64.22,91.46|Z|1443; Desolace|N|Clear the area around you, click the crate and run back to a safe spot where you can pull the spectres from range.\n[color=FF0000]NOTE: [/color]They will clump up eventually and pulling just 1 can get difficult at times, if there is too many you can wait for them to despawn.|U|15848|
 C Down the Scarlet Path|QID|261|M|63.40,91.40|Z|1443; Desolace|N|Kill 30 Undead Ravagers near this location.|US|
-C Strange Alliance|QID|1382|M|70.00,70.00|Z|1443; Desolace|REP|Gelkis Clan Centaur;91;hated-neutral|N|Kill Magrim Centaurs until you are friendly with the Gelkis faction. It will take 50 centaurs, 46 if you are human.|
+C Strange Alliance|QID|1382|M|70.00,70.00|Z|1443; Desolace|N|Kill Magrim Centaurs until you are friendly with the Gelkis faction. It will take 50 centaurs, 46 if you are human.|REP|Gelkis Clan Centaur;91;hated-neutral|
 C Centaur Bounty|QID|1387|M|70.00,70.00|Z|1443; Desolace|N|Get the rest of the Centaur Ears if you haven't already.|US|
 C Reagents for Reclaimers Inc.|QID|1459|M|66.2,9.6|Z|1443; Desolace|N|Time to finish this up if you haven't already.|US|
 T Ghost-o-plasm Round Up|QID|6134|M|47.83,61.83|Z|1443; Desolace|N|To Hornizz Brimbuzzle.|
@@ -565,7 +582,7 @@ C The Infernal Orb|QID|1954|M|52.65,82.00|Z|1443; Desolace|N|Kill Burning Blad S
 T Raid on the Kolkar|QID|1384|PRE|1382|M|36.23,79.24|Z|1443; Desolace|N|To Uthek the Wise.|
 
 R Feralas|QID|1286|M|42.71,97.35|Z|1443; Desolace|N|Run to Feralas.|
-R Feathermoon Stronghold|QID|1286|M|48.11,38.25;46.44,37.55;43.38,42.76|Z|1444; Feralas|CC|N|Stick to the road because this is a high level area; watch for creatures that wander too close.\n[color=FF0000]NOTE: [/color]After first waypoint follow the torch lit road down the mountain. Be careful there are still high level creatures down here.|
+R Feathermoon Stronghold|QID|1286|M|48.11,38.25;46.44,37.55;43.38,42.76|CC|Z|1444; Feralas|N|Stick to the road because this is a high level area; watch for creatures that wander too close.\n[color=FF0000]NOTE: [/color]After first waypoint follow the torch lit road down the mountain. Be careful there are still high level creatures down here.|
 ; auto complete needs to be smarter than just waypoint
 b Feathermoon Stronghold|QID|1286|M|43.38,42.76|Z|1444; Feralas|N|Take boat into.|
 f Feathermoon Stronghold|QID|1286|M|30.24,43.25|Z|1444; Feralas|N|Grab the flightpath from Fyldren Moonfeather.\n[color=FF0000]NOTE: [/color]Open the flight map to populate the FPs.|TAXI|-Feathermoon|
@@ -573,13 +590,13 @@ F Nijel's Point|ACTIVE|1466|M|30.24,43.25|Z|1444; Feralas|N|Fly back to Nijel's 
 T Reagents for Reclaimers Inc.|QID|1466|M|66.2,9.6|Z|1443; Desolace|N|To Kreldig Ungor.|
 A Reagents for Reclaimers Inc.|QID|1467|PRE|1466|M|66.2,9.6|Z|1443; Desolace|N|From Kreldig Ungor.|
 
-F Theramore|QID|1286|M|64.66,10.54|Z|1443; Desolace|N|Fly to Theramore.|TZ|Theramore Isle|
+F Theramore|QID|1286|M|64.66,10.54|Z|1443; Desolace|TZ|Theramore Isle|N|Fly to Theramore.|
 A The Deserters|QID|1286|PRE|1285|M|68.21,48.62|Z|1445; Dustwallow Marsh|N|From Captain Garran Vimes, 3rd floor of the Citidel.|
 r Housekeeping|AVAILABLE|1204|M|67.39,47.86|Z|1445; Dustwallow Marsh|N|Sell junk, repair, and restock at Piter Verance on the ground floor.|
 A Mudrock Soup and Bugs|QID|1204|PRE|1260|M|66.34,45.47|Z|1445; Dustwallow Marsh|N|From Morgan Stern.|
 h Theramore Isle|QID|1177|M|66.55,45.24|Z|1445; Dustwallow Marsh|N|Make Theramore your home location.|
 T The Missing Diplomat|QID|1265|M|59.68,41.18|Z|1445; Dustwallow Marsh|N|To Archmage Tervosh.|
-A The Missing Diplomat|QID|1266|PRE|1265|M|66.39,49.25|Z|1445; Dustwallow Marsh|N|From Archmage Tervosh.|
+A The Missing Diplomat|QID|1266|PRE|1265|M|59.68,41.27|Z|1445; Dustwallow Marsh|N|From Archmage Tervosh.|
 A Jarl Needs Eyes|QID|1206|PRE|1218|M|55.44,26.27|Z|1445; Dustwallow Marsh|N|From "Swamp Eye" Jarl.|
 A Stinky's Escape|QID|1222|M|46.88,17.52|Z|1445; Dustwallow Marsh|N|From "Stinky" Ignatz. This is an escort quest, might need to wait for him to spawn if he isn't there. Start clearing raptors around the area.|
 C Stinky's Escape|QID|1222|M|46.88,17.52|Z|1445; Dustwallow Marsh|N|Escort him around the swamp while looks for herbs, beware of the elite raptor running around. No waves come to attack, he will just walk into stuff.|
@@ -609,12 +626,12 @@ b Booty Bay|QID|1467|M|63.70,38.63|Z|1413; The Barrens|N|Take the boat to Booty 
 T The Rumormonger|QID|1115|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|To Krazek up on the top floor of the Inn.|
 A Dream Dust in the Swamp|QID|1116|PRE|1115|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek up on the top floor of the Inn.|
 
-F Stormwind|QID|1396|M|27.4,77.6|Z|1434; Stranglethorn Vale|N|Fly to Stormwind.|TZ|Stormwind City|C|-Mage|
+F Stormwind|QID|1396|M|27.4,77.6|Z|1434; Stranglethorn Vale|TZ|Stormwind City|N|Fly to Stormwind.|C|-Mage|
 P Wizard's Sanctum|QID|1396|M|27.4,77.6|Z|1434; Stranglethorn Vale|N|Teleport or Fly to Stormwind.|C|Mage|
 N Train up|QID|1396|N|Do your big city stuff, train, auction, repair, sell ect.|
 A Mazen's Behest|QID|1363|M|51.80,74.22|Z|1453; Stormwind City|N|From Mazen Mac'Nadir.|
 T Mazen's Behest|QID|1363|M|51.40,73.82|Z|1453; Stormwind City|N|Just up the stairs for turn in to Acolyte Dellis.|
-A Mazen's Behest|QID|1364|M|51.40,73.82|Z|1453; Stormwind City|N|From Acolyte Dellis.|
+A Mazen's Behest|QID|1364|PRE|1363|M|51.40,73.82|Z|1453; Stormwind City|N|From Acolyte Dellis.|
 A In Search of The Temple|QID|1448|M|69.47,40.40|Z|1453; Stormwind City|N|From Brohann Caskbelly, inside a pub in the Dwarven District.|
 
 F Darkshire|AVAILABLE|1396|M|71.29,72.23|Z|1453; Stormwind City|N|At Dungar Longdrink.|
@@ -628,8 +645,8 @@ C Encroaching Wildlife|QID|1396|M|26,60|Z|1435; Swamp of Sorrows|N|Kill the anim
 T Encroaching Wildlife|QID|1396|M|26.73,59.83|Z|1435; Swamp of Sorrows|N|To Watcher Biggs.|
 A The Lost Caravan|QID|1421|PRE|1396|M|26.73,59.83|Z|1435; Swamp of Sorrows|N|From Watcher Biggs.|
 A Draenethyst Crystals|QID|1389|M|26,31.4|Z|1435; Swamp of Sorrows|N|From Magtoor.|
-C Draenethyst Crystals|QID|1389|M|55.75,28.74|Z|1435; Swamp of Sorrows|NC|N|Gather 6 Draenethyst Crystals (Big blue crystals scattered around the camp).|
-C The Lost Caravan|QID|1421|M|64.47,18.30|Z|1435; Swamp of Sorrows|NC|N|Click the 'Caravan Chest' on the destoyed wagon and get the 'Wizards' Reagents'.|
+C Draenethyst Crystals|QID|1389|M|55.75,28.74|Z|1435; Swamp of Sorrows|N|Gather 6 Draenethyst Crystals (Big blue crystals scattered around the camp).|NC|
+C The Lost Caravan|QID|1421|M|64.47,18.30|Z|1435; Swamp of Sorrows|N|Click the 'Caravan Chest' on the destoyed wagon and get the 'Wizards' Reagents'.|NC|
 A Galen's Escape|QID|1393|M|65.4,18.2|Z|1435; Swamp of Sorrows|N|From Galen Goodward. Advise clearing the 'lost ones' camp to the sw before you start the quest.|
 C Galen's Escape|QID|1393|M|53.05,29.62|Z|1435; Swamp of Sorrows|N|Let Galen During take the lead (so he has first agro and will stop), but don't let him die.|
 T Galen's Escape|QID|1393|M|47.80,39.75|Z|1435; Swamp of Sorrows|N|After he fades out, proceed to the strongbox for your reward.|
@@ -640,7 +657,7 @@ T Noboru the Cudgel|QID|1392|M|26,31|Z|1435; Swamp of Sorrows|N|To Magtoor.|
 r Empty your bags|QID|1421|M|26.45,31.48|Z|1435; Swamp of Sorrows|N|If your bags are getting full there is a vendor here.|
 T The Lost Caravan|QID|1421|M|26.73,59.81|Z|1435; Swamp of Sorrows|N|To Watcher Biggs.|
 A Driftwood|QID|1398|PRE|1421|M|26.73,59.83|Z|1435; Swamp of Sorrows|N|From Watcher Biggs.|
-C In Search of The Temple|QID|1448|M|65.00,48.00|Z|1435; Swamp of Sorrows|NC|N|Swim east towards the temple if you need to complete this quest. Continue east after the quest update.|
+C In Search of The Temple|QID|1448|M|65.00,48.00|Z|1435; Swamp of Sorrows|N|Swim east towards the temple if you need to complete this quest. Continue east after the quest update.|NC|
 l Artisan Cooking|QID|1258|ACTIVE|1398|M|94.7,44.8;84.3,83.8|CN|Z|1435; Swamp of Sorrows|L|7974 10|N|If you want to go beyond 225 cooking, collect the Zesty Clam Meat from clams that drop off crawlers.|P|Cooking;185;0+10;0|S|
 C Driftwood|QID|1398|M|94.7,44.8;81.94,10.6|CN|Z|1435; Swamp of Sorrows|N|Run south along the coast picking up driftwood.|S|
 C ... and Bugs|QID|1258|M|94.7,44.8;81.94,10.6|CN|Z|1435; Swamp of Sorrows|N|Kill Silt Crawlers. Monstorous Crawlers will work but they are too tough right now. Silts spawn on the northern half of the coast.|
@@ -649,28 +666,28 @@ C Driftwood|QID|1398|M|94.7,44.8;81.94,10.6|CN|Z|1435; Swamp of Sorrows|N|Run no
 T Driftwood|QID|1398|M|26.74,59.82|Z|1435; Swamp of Sorrows|N|To Watcher Biggs. (Avoid Stonard as you run back)|
 A Deliver the Shipment|QID|1425|PRE|1398|M|26.74,59.82|Z|1435; Swamp of Sorrows|N|From Watcher Biggs.|
 
-R Blasted Lands|ACTIVE|1425|M|33.18,59.87;34.76,61.81;33.14,68.38|Z|1435; Swamp of Sorrows|CC|N|Follow the road east and go south at the junction to get to Blasted Lands.|
+R Blasted Lands|ACTIVE|1425|M|33.18,59.87;34.76,61.81;33.14,68.38|CC|Z|1435; Swamp of Sorrows|N|Follow the road east and go south at the junction to get to Blasted Lands.|
 t Mazen's Behest|QID|1364|M|67.64,19.16|Z|1419; Blasted Lands|N|To Watcher Mahar Ba, at the top of the tower (watching).|
 T Deliver the Shipment|QID|1425|M|66.52,21.38|Z|1419; Blasted Lands|N|To Quartermaster Lungertz.|
 T The Lost Supplies|QID|1423|M|66.52,21.38|Z|1419; Blasted Lands|N|To Quartermaster Lungertz.|
 f Nethergarde Keep|ACTIVE|1448|M|65.54,24.34|Z|1419; Blasted Lands|N|Get the flight path from Alexandra Constantine at the top of the tower.\n[color=FF0000]NOTE: [/color]Open the flight map to populate the FPs.|
 
-F Stormwind|ACTIVE|1448|M|65.54,24.34|Z|1419; Blasted Lands|N|Fly to Stormwind.|TZ|Stormwind City|C|-Mage|
+F Stormwind|ACTIVE|1448|M|65.54,24.34|Z|1419; Blasted Lands|TZ|Stormwind City|N|Fly to Stormwind.|C|-Mage|
 P Wizard's Sanctum|ACTIVE|1448|N|Teleport to Storwind|C|Mage|
 T In Search of The Temple|QID|1448|M|69.46,40.39|Z|1453; Stormwind City|N|To Brohann Caskbelly, in the Dwarven District. Don't take follow-up.|
 R Deeprun Tram|QID|1467|M|69.08,30.77|Z|1453; Stormwind City|N|Run to the Deeprun tram.|
 R Tinker Town|QID|1467|N|Take the tram ride and then run into Ironforge.|
 T Reagents for Reclaimers Inc.|QID|1467|M|69.9,21.3|Z|1455; Ironforge|N|To Roetten Stonehammer. He patrols the entrance to the Hall of Explorers.|
 T The Karnitol Shipwreck|QID|1457|M|69.9,21.3|Z|1455; Ironforge|N|To Roetten Stonehammer. He patrols the entrance to the Hall of Explorers.|
-A Mythology of the Titans|QID|1050|M|74.8,12.4|Z|1455; Ironforge|ELITE|N|[color=E6CC80]Dungeon: 'Scarlet Monestary'[/color]\nFrom Librarian Mae Paledust.|DUNGEON|
+A Mythology of the Titans|QID|1050|M|74.8,12.4|Z|1455; Ironforge|DUNGEON|ELITE|N|[color=E6CC80]Dungeon: 'Scarlet Monestary'[/color]\nFrom Librarian Mae Paledust.|
 A Further Mysteries|QID|525|PRE|514|M|74.7,11.7|Z|1455; Ironforge|N|From Prospector Stormpike.|
 = Train up!|QID|525|N|You can finally train up. Do professions, auctions, repairs, get ready for our next leg.|
 B Elixir of Water Breathing|QID|525|L|5996|ITEM|5996|N|If you don't already have a means of breathing underwater, buy or make 1 (or 2 in case you die) because it will make part of the next section MUCH easier.|C|-Druid,-Warlock|
 h Ironforge|QID|525|M|18.14,51.45|Z|1455; Ironforge|N|Set your home location in Ironforge.|
 F Southshore|QID|525|M|55.5,48.2|Z|1455; Ironforge|N|At Gryth Thurden, flightmaster.|
 T Down the Scarlet Path|QID|1052|M|51.46,58.35|Z|1424; Hillsbrad Foothills|N|To Raleigh the Devout upstairs in the Inn.|
-A In the Name of the Light|QID|1053|PRE|1052|M|51.46,58.35|Z|1424; Hillsbrad Foothills|ELITE|N|[color=E6CC80]Dungeon: 'Scarlet Monestary'[/color]\nFrom Raleigh the Devout.|DUNGEON|
-N Scarlet Monestary|ACTIVE|1050^1053|N|Find/make a group for the dungeon run.\n[color=FF0000]NOTE: [/color]Manually check this off if you don't want this reminder any longer.|S|DUNGEON|
+A In the Name of the Light|QID|1053|PRE|1052|M|51.46,58.35|Z|1424; Hillsbrad Foothills|DUNGEON|ELITE|N|[color=E6CC80]Dungeon: 'Scarlet Monestary'[/color]\nFrom Raleigh the Devout.|
+N Scarlet Monestary|ACTIVE|1050^1053|DUNGEON|N|Find/make a group for the dungeon run.\n[color=FF0000]NOTE: [/color]Manually check this off if you don't want this reminder any longer.|S|
 T Further Mysteries|QID|525|M|48.14,59.11|Z|1424; Hillsbrad Foothills|N|To Magistrate Henry Maleb.|
 A Dark Council|QID|537|PRE|525|M|48.14,59.11|Z|1424; Hillsbrad Foothills|N|From Magistrate Henry Maleb.|
 
@@ -684,14 +701,14 @@ T Magical Analysis|QID|602|M|18.83,78.49|Z|1416; Alterac Mountains|N|To Archmage
 A Ansirem's Key|QID|603|PRE|602|M|18.83,78.49|Z|1416; Alterac Mountains|N|From Archmage Ansirem Runeweaver.|
 
 R Misty Shore|QID|537|M|23.86,50.60|Z|1416; Alterac Mountains|N|Run up north toward the Misty Shore.|
-C Dark Council|ACTIVE|537|QO|1|M|47.62,12.29;52.30,20.95;54.70,26.00;58,31.73|CN|Z|1416; Alterac Mountains|N|Kill the Shadow Mages.|S|
+C Dark Council|QO|1|ACTIVE|537|M|47.62,12.29;52.30,20.95;54.70,26.00;58,31.73|CN|Z|1416; Alterac Mountains|N|Kill the Shadow Mages.|S|
 C Noble Deaths|QID|512|Z|1416; Alterac Mountains|N|Kill Syndicate in the area and loot their Signet Rings.|S|
 K Nagaz|ACTIVE|537|QO|2|M|39.20,14.35|Z|1416; Alterac Mountains|N|Kill Nagaz and loot his head.|T|Nagaz|
-l The Ensorcelled Parchment|QID|551|M|39.18,14.66|Z|1416; Alterac Mountains|NC|N|Click on the Worn Wooden Chest near Nagaz|L|3706|
+l The Ensorcelled Parchment|QID|551|M|39.18,14.66|Z|1416; Alterac Mountains|L|3706|N|Click on the Worn Wooden Chest near Nagaz|NC|
 A The Ensorcelled Parchment|QID|551|M|PLAYER|Z|1416; Alterac Mountains|N|Click the Ensorcelled Parchment.|U|3706|
 C Baron's Demise|ACTIVE|523|Z|1416; Alterac Mountains|N|Kill Baron Vardus and loot his head, he roams from camp to camp so keep an eye out.|T|Baron Vardus|S|
 C Dark Council|QID|537|QO|1|M|47.62,12.29;52.30,20.95;54.70,26.00;58,31.73|CN|Z|1416; Alterac Mountains|N|Kill the Shadow Mages. Only 1 mage seems to spawn per camp.|US|
-C Baron's Demise|ACTIVE|523|QO|1|M|59,43|Z|1416; Alterac Mountains|N|Kill Baron Vardus and loot his head.\n[color=FF0000]NOTE: [/color]If you didn't spot him at camps, he can also spawn in the cellar of the inn at Strahnbrad.|T|Baron Vardus|US|
+C Baron's Demise|QO|1|ACTIVE|523|M|59,43|Z|1416; Alterac Mountains|N|Kill Baron Vardus and loot his head.\n[color=FF0000]NOTE: [/color]If you didn't spot him at camps, he can also spawn in the cellar of the inn at Strahnbrad.|T|Baron Vardus|US|
 C Noble Deaths|QID|512|M|58,31.73|Z|1416; Alterac Mountains|N|Finish killing Syndicate in the area for their Signet Rings.|US|
 
 R Western Plaguelands|QID|512|M|66.64,47.08;78.07,45.88;80.70,33.95|CC|Z|1416; Alterac Mountains|N|Since you're so close, we're gonna snag the flightpath and take a ride back to town. Stick to the road.|
@@ -708,8 +725,8 @@ R Faldir's Cove|QID|663|M|29.50,67.65;21.35,72.75;22.40,80.45|CC|Z|1417; Arathi 
 A Land Ho!|QID|663|M|31.8,82.73|Z|1417; Arathi Highlands|N|From Lolo the Lookout.|
 T Land Ho!|QID|663|M|32.29,81.36|Z|1417; Arathi Highlands|N|To Shakes O'Breen.|
 A Deep Sea Salvage|QID|662|PRE|663|M|32.75,81.43|Z|1417; Arathi Highlands|N|From First Mate Nilzlix.|
-A Drowned Sorrows|QID|664|M|34.00,80.79|Z|1417; Arathi Highlands|N|From Captain Steelgut.|
-A Sunken Treasure|QID|665|M|33.87,80.55|Z|1417; Arathi Highlands|N|Don't pick this up until you are ready to escort Professor Phizzlethorpe into a fight.|
+A Drowned Sorrows|QID|664|PRE|663|M|34.00,80.79|Z|1417; Arathi Highlands|N|From Captain Steelgut.|
+A Sunken Treasure|QID|665|PRE|663|M|33.87,80.55|Z|1417; Arathi Highlands|N|Don't pick this up until you are ready to escort Professor Phizzlethorpe into a fight.|
 C Sunken Treasure|QID|665|M|35.14,80.47|Z|1417; Arathi Highlands|N|Escort the gnome to the cave, stay at the entrance to the cave (to avoid multiple spawns) where two level 40 elemental will attack you.|
 T Sunken Treasure|QID|665|M|33.86,80.45|Z|1417; Arathi Highlands|N|To Dr. Draxlegauge, it may take a few seconds after the fighting ends.|
 A Sunken Treasure|QID|666|PRE|665|M|33.86,80.45|Z|1417; Arathi Highlands|N|From Dr. Draxlegauge.|
@@ -740,7 +757,7 @@ A Badlands Reagent Run|QID|2500|M|37.07,49.38|Z|1432; Loch Modan|N|From Ghak Hea
 T Ironband Wants You!|QID|707|M|65.93,65.62|Z|1432; Loch Modan|N|To Prospecter Ironband.|
 A Find Agmond|QID|738|PRE|707|M|65.93,65.62|Z|1432; Loch Modan|N|To Prospecter Ironband.|
 
-R Badlands|QID|1106|M|55.6,68.23;47.2,77.6;47.00,85.00|Z|1432; Loch Modan|CC|N|Run to The Badlands|
+R Badlands|QID|1106|M|55.6,68.23;47.2,77.6;47.00,85.00|CC|Z|1432; Loch Modan|N|Run to The Badlands|
 C Badlands Reagent Run|QID|2500|M|PLAYER|CC|N|From now on, kill any Buzzard or Coyote you see.|S|
 A A Dwarf and His Tools|QID|719|M|53.42,43.39|Z|1418; Badlands|N|From Prospector Ryedol.|
 A Mirages|QID|718|M|53.79,43.31|Z|1418; Badlands|N|From Sigrun Ironhew.|
@@ -749,9 +766,9 @@ A Indurium|QID|1108|PRE|1106|M|42.22,52.69|Z|1418; Badlands|N|From Martek the Ex
 A Barbecued Buzzard Wings|QID|703|M|42.39,52.92|Z|1418; Badlands|N|From Rigglefuzz.|
 r Repair & Restock|ACTIVE|703|M|42.47,52.5|Z|1418; Badlands|N|FYI, This is the only alliance vendor and repairer in all of Badlands.|
 A Study of the Elements: Rock|QID|710|M|25.95,44.87|Z|1418; Badlands|N|To Lotwil Veriatus.|
-A Coolant Heads Prevail|QID|713|M|25.95,44.87|Z|1418; Badlands|N|From Lotwil Veriatus.|ITEM|3829|
+A Coolant Heads Prevail|QID|713|M|25.95,44.87|Z|1418; Badlands|ITEM|3829|N|From Lotwil Veriatus.|
 T Coolant Heads Prevail|QID|713|M|25.95,44.87|Z|1418; Badlands|N|To Lotwil Veriatus.|
-A Gyro... What?|QID|714|PRE|713|M|25.95,44.87|Z|1418; Badlands|N|From Lotwil Veriatus.|ITEM|4389|
+A Gyro... What?|QID|714|PRE|713|M|25.95,44.87|Z|1418; Badlands|ITEM|4389|N|From Lotwil Veriatus.|
 T Gyro... What?|QID|714|M|25.95,44.87|Z|1418; Badlands|N|To Lotwil Veriatus.|
 A Liquid Stone|QID|715|PRE|714|M|25.82,44.23|Z|1418; Badlands|N|From Lucien Tosselwrench.|
 T Liquid Stone|QID|715|M|25.82,44.23|Z|1418; Badlands|N|To Lucien Tosselwrench.|
@@ -761,9 +778,9 @@ T Study of the Elements: Rock|QID|710|M|25.95,44.87|Z|1418; Badlands|N|To Lotwil
 A Study of the Elements: Rock|QID|711|PRE|710|M|25.95,44.87|Z|1418; Badlands|N|From Lotwil Veriatus.|
 A A Sign of Hope|QID|720|M|53.03,33.93|Z|1418; Badlands|N|Get quest from map on the ground here.|
 C A Dwarf and His Tools|QID|719|M|52.3,30.4|Z|1418; Badlands|N|Kill Dwarves around here until you get 'Ryedol's Lucky Pick' for this quest.|
-C Mirages|QID|718|M|66.60,22.03|Z|1418; Badlands|NC|N|Loot the Supply Crate at this location.|
+C Mirages|QID|718|M|66.60,22.03|Z|1418; Badlands|N|Loot the Supply Crate at this location.|NC|
 T A Sign of Hope|QID|720|M|53.42,43.40|Z|1418; Badlands|N|To Prospecter Ryedol.|
-A A Sign of Hope|QID|721|PRE|720|M|53.42,43.40|Z|1418; Badlands|ELITE|N|[color=e6cc80]Dungeon: Uldaman[/color]\nFrom Prospecter Ryedol.|
+A A Sign of Hope|QID|721|PRE|720|M|53.42,43.40|Z|1418; Badlands|ELITE|N|[color=e6cc80]Dungeon: Uldaman[/color]\nFrom Prospecter Ryedol.|DUNGEON|
 T A Dwarf and His Tools|QID|719|M|53.42,43.40|Z|1418; Badlands|N|To Prospecter Ryedol.|
 T Mirages|QID|718|M|53.79,43.31|Z|1418; Badlands|N|To Sigrun Ironhew.|
 A Scrounging|QID|733|PRE|718|M|53.79,43.31|Z|1418; Badlands|N|From Sigrun Ironhew.|
@@ -772,7 +789,7 @@ A Murdaloc|QID|739|PRE|738|M|50.9,62.4|Z|1418; Badlands|N|From Battered Dwarven 
 C Indurium|QID|1108|M|51.8,65.6|Z|1418; Badlands|N|Kill Stonevault mobs for Indurium Flakes.|S|
 C Murdaloc|QID|739|M|50.53,67.92|Z|1418; Badlands|N|Kill Stonevault Bonesnappers and Murdaloc.|
 C Indurium|QID|1108|M|51.8,65.6|Z|1418; Badlands|N|Continue to kill Stonevault mobs until you complete this quest.|US|
-A Solution to Doom|QID|709|M|51.39,76.87|Z|1418; Badlands|ELITE|N|[color=e6cc80]Dungeon: Uldaman[/color]\nFrom Theldurin the Lost.|DUNGEON|
+A Solution to Doom|QID|709|M|51.39,76.87|Z|1418; Badlands|DUNGEON|ELITE|N|[color=e6cc80]Dungeon: Uldaman[/color]\nFrom Theldurin the Lost.|
 r Repair & Restock|ACTIVE|711|M|42.47,52.5|Z|1418; Badlands|N|Reminder to clear your bags if you want since it isn't too far out of the way.|
 C Study of the Elements: Rock|QID|711|M|42.84,83.87|Z|1418; Badlands|N|Kill Rock Elementals until you get 3 Large Stone Slabs for this quest.|
 T Study of the Elements: Rock|QID|711|M|25.95,44.87|Z|1418; Badlands|N|To Lotwil Veriatus.|
@@ -784,13 +801,13 @@ C Study of the Elements: Rock|QID|712|M|17.00,83.00|Z|1418; Badlands|N|Kill Grea
 C Barbecued Buzzard Wings|QID|703|M|16.07,60.37|Z|1418; Badlands|N|Kill Buzzards until you get 4 Buzzard Wings|US|
 C Badlands Reagent Run|QID|2500|M|16.00,60.00|Z|1418; Badlands|N|Finish gathering the materials needed for this quest by killing Buzzards, Coyotes, and Rock Elementals.|US|
 T Study of the Elements: Rock|QID|712|M|25.95,44.87|Z|1418; Badlands|N|To Lotwil Veriatus.|
-A This Is Going to Be Hard|QID|734|M|25.95,44.87|Z|1418; Badlands|N|From Lotwil Veriatus.|
+A This Is Going to Be Hard|QID|734|PRE|712&714|M|25.95,44.87|Z|1418; Badlands|N|From Lotwil Veriatus.|
 A Stone Is Better than Cloth|QID|716|PRE|712|M|25.82,44.23|Z|1418; Badlands|N|From Lucien Tosselwrench.|
 T Stone Is Better than Cloth|QID|716|M|25.82,44.23|Z|1418; Badlands|N|To Lucien Tosselwrench. You do have those bracers with you, right?|
 T This Is Going to Be Hard|QID|734|M|25.82,44.23|Z|1418; Badlands|N|To Lucien Tosselwrench.|
 A This Is Going to Be Hard|QID|777|PRE|734|M|25.82,44.23|Z|1418; Badlands|N|From Lucien Tosselwrench.|
 T This Is Going to Be Hard|QID|777|M|25.95,44.87|Z|1418; Badlands|N|To Lotwil Veriatus.|
-N Be forewarned!|AVAILABLE|778|PRE|777|N|A level 45 Elemental will spawn after accepting the next quest.\n[color=FF0000]NOTE: [/color]Unless you're level 41 already this will be very difficult to do solo, (but not impossible) as reds take only half damage and resist/dodge a lot. Almost 5k experience and speed trinket so it's worth a try, even having another player in the area to help should make it doable.|
+N Be forewarned!|PRE|777|AVAILABLE|778|N|A level 45 Elemental will spawn after accepting the next quest.\n[color=FF0000]NOTE: [/color]Unless you're level 41 already this will be very difficult to do solo, (but not impossible) as reds take only half damage and resist/dodge a lot. Almost 5k experience and speed trinket so it's worth a try, even having another player in the area to help should make it doable.|
 A This Is Going to Be Hard|QID|778|PRE|777|M|25.95,44.87|Z|1418; Badlands|N|From Lotwil Veriatus.\n\nCaution: You must be level 41 minimum to do this quest or grouped with someone level 41 or higher.|
 C This Is Going to Be Hard|QID|778|M|25.9,44.6|Z|1418; Badlands|N|Kill the Elemental and loot the shackles.|T|Fam'retor Elemental|
 T This Is Going to Be Hard|QID|778|M|25.95,44.87|Z|1418; Badlands|N|To Lotwil Veriatus.|
@@ -800,18 +817,19 @@ T Indurium|QID|1108|M|42.22,52.69|Z|1418; Badlands|N|To Martek the Exiled.|
 A News for Fizzle|QID|1137|PRE|1108|M|42.22,52.69|Z|1418; Badlands|N|From Martek the Exiled.|
 T Barbecued Buzzard Wings|QID|703|M|42.39,52.92|Z|1418; Badlands|N|To Rigglefuzz.|
 T Scrounging|QID|733|M|53.80,43.30|Z|1418; Badlands|N|To Sigrun Ironhew.|
+
 R Loch Modan|QID|739|M|47.66,82.19|Z|1432; Loch Modan|N|Run up to Loch Modan.|
 T Murdaloc|QID|739|M|65.9,65.6|Z|1432; Loch Modan|N|To Prospecter Ironband.|
 T Badlands Reagent Run|QID|2500|M|37,49.2|Z|1432; Loch Modan|N|To Ghak Healtouch.|
 
-F Stormwind|QID|603|M|33.92,50.95|Z|1432; Loch Modan|N|Fly to Stormwind.\n\nThis is a long flight, use the restroom, go get a drink or snack!\n\nWhatever you do, don't waste your hearthstone, you will be needing it soon.|C|-Mage|
+F Stormwind|QID|603|M|33.92,50.95|Z|1432; Loch Modan|N|Fly to Stormwind.\n\nThis is a long flight, use the restroom, go get a drink or snack!\n\nWhatever you do, don't waste your hearthstone, you will be needing it soon.|C|-Mage|TZ|Stormwind City|
 P Wizard's Sanctum|QID|603|M|33.92,50.95|Z|1432; Loch Modan|N|Teleport to Storwind, or optionally you can fly|C|Mage|
 N City stuff|QID|603|Z|1453; Stormwind City|N|Take care of your big city needs, train, auction ect. This is the final stretch, mainly wrapping up your final quest turn-ins.|
 h Stormwind City|QID|603|M|60.38,75.28|Z|1453; Stormwind City|N|Set Hearthstone in Stormwind.\n[color=FF0000]NOTE: [/color]Seriously... this is the only reason we came back here.|
 F Booty Bay|QID|603|M|71.29,72.23|Z|1453; Stormwind City|N|Fly to Booty Bay.|
 T Dream Dust in the Swamp|QID|1116|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|To Krazek up on the top floor of the Inn.|
 A Rumors for Kravel|QID|1117|PRE|1116|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek up on the top floor of the Inn.|
-A Tran'rek|QID|2864|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek up on the top floor of the Inn.|
+A Tran'rek|QID|2864|M|26.94,77.21|Z|1434; Stranglethorn Vale|N|From Krazek up on the top floor of the Inn.|DUNGEON|
 T Sunken Treasure|QID|669|M|27.17,77.00|Z|1434; Stranglethorn Vale|N|To Fleet Master Seahorn. Don't get follow-up.|
 T Ansirem's Key|QID|603|M|27.28,77.53|Z|1434; Stranglethorn Vale|N|To Catelyn on 2nd floor of the Inn.|
 A "Pretty Boy" Duncan|QID|610|PRE|603|M|27.28,77.53|Z|1434; Stranglethorn Vale|N|From Catelyn on 2nd floor of the Inn.|
@@ -823,9 +841,9 @@ T The Infernal Orb|QID|1954|M|46.06,57.09|Z|1445; Dustwallow Marsh|N|To Tabetha.
 A The Exorcism|QID|1955|PRE|1954|M|46.06,57.09|Z|1445; Dustwallow Marsh|ELITE|N|[color=ff8000]Elite: [/color]From Tabetha. Get ready for an Elite fight.|C|Mage|
 C The Exorcism|QID|1955|M|46.06,57.09|Z|1445; Dustwallow Marsh|ELITE|N|[color=ff8000]Elite: [/color]Defeat the Demon of the Orb, a level 40 elite.|C|Mage|
 T The Exorcism|QID|1955|M|46.06,57.09|Z|1445; Dustwallow Marsh|N|To Tabetha.\n[color=FF0000]NOTE: [/color]The follow-up is a dungeon quest that you may not see if you have 'Skip Dungeon Quests' enabled in the settings.|C|Mage|
-A Power in Uldaman|QID|1956|PRE|1955|M|46.06,57.09|Z|1445; Dustwallow Marsh|ELITE|N|[color=e6cc80]Dungeon: Uldaman[/color]\nFrom Tabetha.|C|Mage|DUNGEON|
+A Power in Uldaman|QID|1956|PRE|1955|M|46.06,57.09|Z|1445; Dustwallow Marsh|DUNGEON|ELITE|N|[color=e6cc80]Dungeon: Uldaman[/color]\nFrom Tabetha.|C|Mage|
 
-F Gadgetzan|QID|1137|Z|1445; Dustwallow Marsh|M|67.6,51.4|N|Fly to Gadgetzan.|
+F Gadgetzan|QID|1137|M|67.6,51.4|Z|1445; Dustwallow Marsh|N|Fly to Gadgetzan.|
 T Tran'rek|QID|2864|M|51.56,26.76|Z|1446; Tanaris|N|To Tran'rek. Don't get follow-up.|
 R The Shimmering Flats|QID|1137|M|75.51,97.69|Z|1441; Thousand Needles|N|Return to Thousand Needles.|
 T Rumors for Kravel|QID|1117|M|77.79,77.28|Z|1441; Thousand Needles|N|To Kravel Koalbeard.|

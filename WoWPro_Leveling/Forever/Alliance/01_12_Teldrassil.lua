@@ -25,7 +25,7 @@ A A Good Friend|QID|4495|M|60.90,41.97|Z|1438;Teldrassil|N|From Dirania Silversh
 
 r Sell|ACTIVE|458|M|59.31,41.09|Z|1438;Teldrassil|N|Sell your trash to Keina in Aldrassil.|
 
-A The Goddess Provides|QID|97979|M|59.19,40.52|Z|1438; Teldrassil|N|From Shandra upstairs in the building.|
+A The Goddess Provides|QID|97979|PRE|456|M|59.19,40.52|Z|1438; Teldrassil|N|From Shandra upstairs in the building.|
 C The Goddess Provides|QID|97979|M|59.19,40.52|Z|1438; Teldrassil|N|Cast your racial abilities, Shadowmeld and Elune's Light.|
 T The Goddess Provides|QID|97979|M|59.19,40.52|Z|1438; Teldrassil|N|To Shandra upstairs in the building.|
 
@@ -42,7 +42,7 @@ K The Balance of Nature|QID|457|QO|1;2|M|61.08,34.71|Z|1438;Teldrassil|N|Kill an
 R Shadowglen Moonwell|ACTIVE|77574|QO|1|M|59.93,33.08|Z|1438;Teldrassil|N|Exit the building (if you haven't yet) and run north to the Moonwell.|BUFF|419308^419307|C|Priest|
 T The Woodland Protector|QID|458|M|57.73,45.23|Z|1438;Teldrassil|N|To Tarindrella.|
 A The Woodland Protector|QID|459|PRE|458|M|57.73,45.23|Z|1438;Teldrassil|N|From Tarindrella.|
-A Nature's Call|QID|97977|M|57.73,45.23|Z|1438;Teldrassil|N|From Tarindrella.|
+A Nature's Call|QID|97977|PRE|458|M|57.73,45.23|Z|1438;Teldrassil|N|From Tarindrella.|
 
 C Nature's Call|QID|97977|M|55.91,45.79|Z|1438;Teldrassil|N|Loot Gnarlpine Totem's off the ground.|S|
 C The Woodland Protector|QID|459|M|55.91,45.79|Z|1438;Teldrassil|L|3297 8|ITEM|3297|N|Grell found in camps along the east mountains.|T|Grell|
@@ -245,7 +245,7 @@ H Hearth or Grind|ACTIVE|932|M|55.62,59.79|Z|1438;Teldrassil|N|As most of the mo
 A The Road to Darnassus|QID|487|M|55.84,58.30|Z|1438;Teldrassil|N|From Moon Priestess Amara.\n[color=FF0000]NOTE: [/color]Only if she's waiting on the road.|S|IZ|Dolanaar|
 
 T Twisted Hatred|QID|932|M|55.58,56.95|Z|1438;Teldrassil|N|To Tallonkai Swiftroot at the top of the tree.|
-A Twisted Hatred|QID|98403|M|55.58,56.95|Z|1438;Teldrassil|N|From Tallonkai Swiftroot at the top of the tree.|
+A Twisted Hatred|QID|98403|PRE|932|M|55.58,56.95|Z|1438;Teldrassil|N|From Tallonkai Swiftroot at the top of the tree.|
 
 ;B Skinning Knife|ACTIVE|922|M|55.27,57.15|Z|1438;Teldrassil|L|7005|N|If you plan on learning skinning, get your [color=33fff9]Skinning Knife[/color] now from Narret Shadowgrove. Otherwise, you'll have to wait until you get to Darnassus before you can do any skinning.\n[color=FF0000]NOTE: [/color]Manually check this step off if you don't want it.|
 
@@ -410,7 +410,7 @@ A Tears of the Moon|QID|2518|M|36.63,85.94|Z|1457;Darnassus|N|From Priestess A'm
 C Tears of the Moon|QID|2518|M|48.01,25.11;41.81,25.24;39.15,25.27|CN|Z|1438;Teldrassil|L|8344|ITEM|8344|N|Loot the Silvery Spinnerets from the giant spider named Lady Sathrah\n[color=FF0000]NOTE: [/color]She spawns in multiple locations.|T|Lady Sathrah|
 C Destiny Calls|QID|2242|M|37,21|Z|1438;Teldrassil|N|Stealth up, sneak behind him and pickpocket Sethir's Journal.|C|Rogue|
 C The Enchanted Glade|QID|937|L|5204 6|ITEM|5204|N|Any Harpy around The Oracle Glade.|S|
-A The Shimmering Frond|QID|931|M|34.67,28.75|Z|1438;Teldrassil|N|From the Strange Fronded Plant.\n[color=FF0000]NOTE: [/color]Right-click the glowing tree.|
+A The Shimmering Frond|QID|931|PRE|918|M|34.67,28.75|Z|1438;Teldrassil|N|From the Strange Fronded Plant.\n[color=FF0000]NOTE: [/color]Right-click the glowing tree.|
 C The Enchanted Glade|QID|937|M|33.0,32.0|Z|1438;Teldrassil|L|5204 6|ITEM|5204|N|Any Harpy around The Oracle Glade.|US|
 N Clear the area|AVAILABLE|938|M|31.53,31.61|Z|1438;Teldrassil|N|Clear anything you see in the area. You want nothing alive to get in your way as you do the next quest.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|
 A Mist|QID|938|M|31.53,31.61|Z|1438;Teldrassil|ELITE|N|[color=80FF00]Escort Quest:[/color]\nFrom Mist.\n[color=FF0000]NOTE: [/color]Once accepted, this will start a 9 minute timer.\nIf Mist is not here, someone is already on the quest and you have to wait.|R|Human,NightElf,Dwarf|
@@ -418,10 +418,10 @@ A Mist|QID|938|M|31.53,31.61|Z|1438;Teldrassil|N|[color=CC00FF]QUEST FAILED [/co
 C Mist|QID|938|M|38.32,34.37|Z|1438;Teldrassil|N|Lead Mist to Sentinel Arynia Cloudsbreak.\n[color=FF0000]NOTE: [/color]Mist will follow you, but will not help you fight.|NC|
 T Mist|QID|938|M|38.32,34.37|Z|1438;Teldrassil|N|To Sentinel Arynia Cloudsbreak.|
 T The Enchanted Glade|QID|937|M|38.32,34.37|Z|1438;Teldrassil|N|To Sentinel Arynia Cloudsbreak.|
-A Darkness in the Glade|QID|98392|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
+A Darkness in the Glade|QID|98392|PRE|937|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
 C Darkness in the Glade|QID|98392|M|34.27,27.99;33.20,36.10;35.13,39.17|CS|Z|1438; Teldrassil|N|Kill and loot the quest items from each of 3 named harpies at the waypoints.|
 T Darkness in the Glade|QID|98392|M|38.32,34.37|Z|1438;Teldrassil|N|To Sentinel Arynia Cloudsbreak.|
-A The Oracle Tree|QID|98398|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
+A The Oracle Tree|QID|98398|PRE|98392|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
 T The Oracle Tree|QID|98398|M|36.99,34.10|Z|1438; Teldrassil|N|To Oracle Tree Bark.|
 A Teldrassil|QID|940|PRE|937|M|38.32,34.37|Z|1438;Teldrassil|N|From Sentinel Arynia Cloudsbreak.|
 L Level 11|ACTIVE|7383|N|Grind until you're within 2 bubbles of level 11.|LVL|10;-650|
@@ -432,7 +432,7 @@ K Vorlus Vilehoof|ACTIVE|1683|QO|1|M|47.22,63.52|Z|1438;Teldrassil|N|Follow the 
 R Dolanaar|ACTIVE|7383|M|47.23,49.56;53.94,58.13|CS|Z|1438;Teldrassil|N|Head back to Dolanaar.|C|-Warrior|
 R Dolanaar|ACTIVE|7383|M|53.94,58.13|CS|Z|1438;Teldrassil|N|Head back to Dolanaar.|C|Warrior|
 T Not Dead Yet|QID|99047|M|55.31,56.80|Z|1438; Teldrassil|N|To Byancie.|
-A The Great Tree Provides|QID|99050|M|55.31,56.80|Z|1438; Teldrassil|N|From Byancie.|
+A The Great Tree Provides|QID|99050|PRE|99047|M|55.31,56.80|Z|1438; Teldrassil|N|From Byancie.|
 r Sell/Repair|ACTIVE|7383|M|56.25,59.25|Z|1438;Teldrassil|N|Sell Junk and Repair.|
 C The Great Tree Provides|QID|99050|N|The Empty Vial and Refreshing Spring Water can be purchased from vendors in town.  Kill and loot Lasher Sproutlings for Dewy Lasher Fronds.|S|
 T Crown of the Earth|QID|7383|M|56.15,61.71|Z|1438;Teldrassil|N|To Corithras Moonrage.|
@@ -446,7 +446,7 @@ A Planting the Heart|QID|941|PRE|927|Z|1438;Teldrassil|N|Plant the Tainted Heart
 A The Sprouted Fronds|QID|2399|PRE|931|M|60.79,68.58|Z|1438;Teldrassil|N|Click one of the sprouted plants to show this quest.|
 C Gargantuan Tumor|QID|2499|M|53.05,74.49|Z|1438;Teldrassil|L|8136|ITEM|8136|N|Oakenscowl\nLocate him inside the cave at the southwest end of Lake Al'Ameth.\n[color=FF0000]NOTE: [/color]He's a Level 9 elite, but shouldn't be a problem at your level.\nIf you accidentally pull an add or two, just curse him with your Severed Voodoo Claw (if you have charges left) to reduce his damage.|
 R Strange Fruited Plant|AVAILABLE|930|ACTIVE|2499^486|M|51.27,75.74|CC|Z|1438;Teldrassil|N|Go up this path.|
-A The Glowing Fruit|QID|930|M|42.62,76.11|Z|1438;Teldrassil|N|Right-click the glowing plant.|
+A The Glowing Fruit|QID|930|PRE|918|M|42.62,76.11|Z|1438;Teldrassil|N|Right-click the glowing plant.|
 K Ursal the Mauler|QID|486|QO|1|M|39.04,80.08|Z|1438;Teldrassil|N|He's level 12 and can be difficult for some classes. Try to single pull him: Watch his patrolling route and clear out a few of the other Furbolgs beforehand. Use your Severed Voodoo Claw to curse him (if you still have charges left) and the fight shouldn't be any problem.|T|Ursal the Mauler|
 L Level 12|ACTIVE|2499|N|Grind until you're within 7 bubbles of level 12.|LVL|11;-2970|
 T Oakenscowl|QID|2499|M|60.90,68.50|Z|1438;Teldrassil|N|To Denalan.\n[color=FF0000]NOTE: [/color]If your hearth is still set for Dolanaar, use it to shorten the distance.|
@@ -456,7 +456,7 @@ C The Great Tree Provides|QID|99050|N|The Empty Vial and Refreshing Spring Water
 r Sell/Repair|ACTIVE|486|M|55.89,59.21|Z|1438;Teldrassil|N|Sell/Repair at one of the vendors.|
 T Ursal the Mauler|QID|486|M|55.96,57.28|Z|1438;Teldrassil|N|To Athridas Bearmantle.|
 T The Great Tree Provides|QID|99050|M|55.31,56.80|Z|1438; Teldrassil|N|To Byancie.|
-A Easing Suffering|QID|99073|M|55.31,56.80|Z|1438; Teldrassil|N|From Byancie.|
+A Easing Suffering|QID|99073|PRE|99050|M|55.31,56.80|Z|1438; Teldrassil|N|From Byancie.|
 T Easing Suffering|QID|99073|M|37.56,36.83|Z|1438; Teldrassil|N|To Sentinel Eralya Leafshadow.|
 
 H Darnassus|ACTIVE|935|M|88.20,35.61|Z|1457;Darnassus|N|Say goodbye to Teldrassil and hearth to Darnassus.\n[color=FF0000]NOTE: [/color]If your hearth is on cooldown, you'll have to foot it all the way there.|
@@ -468,9 +468,9 @@ R Crown of the Earth|ACTIVE|935|M|34.34,08.80|CC|Z|1457;Darnassus|N|Go to the to
 T Crown of the Earth|QID|935|M|34.91,08.82|Z|1457;Darnassus|N|To Arch Druid Fandral Staghelm at the top.|
 T Teldrassil|QID|940|M|34.91,08.82|Z|1457;Darnassus|N|To Arch Druid Fandral Staghelm.|
 A Grove of the Ancients|QID|952|PRE|940|M|34.91,08.82|Z|1457;Darnassus|N|From Arch Druid Fandral Staghelm.\n[color=FF0000]NOTE: [/color]This quest is turned-in in the next guide, Darkshore.|
-A Crown of the Earth|QID|98046|M|34.91,08.82|Z|1457;Darnassus|N|From Arch Druid Fandral Staghelm.|
+A Crown of the Earth|QID|98046|PRE|935|M|34.91,08.82|Z|1457;Darnassus|N|From Arch Druid Fandral Staghelm.|
 T Crown of the Earth|QID|98046|M|40.42,88.50|Z|1457; Darnassus|N|To Lariia.|
-A Crown of the Earth|QID|98065|M|40.42,88.50|Z|1457; Darnassus|N|From Lariia.|
+A Crown of the Earth|QID|98065|PRE|98046|M|40.42,88.50|Z|1457; Darnassus|N|From Lariia.|
 T Tears of the Moon|QID|2518|M|36.63,85.94|Z|1457;Darnassus|N|To Priestess A'moora, upstairs in the Temple of Moon.|
 A Sathrah's Sacrifice|QID|2520|PRE|2518|M|36.63,85.94|Z|1457;Darnassus|N|From Priestess A'moora.|
 T Crown of the Earth|QID|98065|M|39.11,81.44|Z|1457; Darnassus|N|To Tyrande Whisperwind.|
