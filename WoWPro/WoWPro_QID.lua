@@ -138,7 +138,13 @@ function WoWPro:QIDsInTableLogical(QIDs,tabla, abs_quid, debug, why)
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:QIDsInTableLogical(%s,%s)",tostring(QIDs),tostring(tabla))
     end
-    local value = QidMapReduce(QIDs,false,"^","&",function (qid) return tabla[qid] end, why or "QIDsInTableLogical", debug or quids_debug, abs_quid)
+    local value = WoWPro:QIDsUsingPredicate(
+        QIDs,
+        function(qid) return tabla[qid] end,
+        abs_quid,
+        debug,
+        why or "QIDsInTableLogical"
+    )
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:QIDsInTableLogical(%s) return %s",tostring(QIDs),tostring(value))
     end
@@ -186,7 +192,13 @@ function WoWPro:AllIDsInTable(QIDs,tabla, debug, why)
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:AllIDsInTable(%s,%s)",tostring(QIDs),tostring(tabla))
     end
-    local value = QidMapReduce(QIDs,false,"^","&",function (qid) return tabla[qid] end, why or "AllIDsInTable", debug or quids_debug)
+    local value = WoWPro:QIDsUsingPredicate(
+        QIDs,
+        function(qid) return tabla[qid] end,
+        false,
+        debug,
+        why or "AllIDsInTable"
+    )
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:AllIDsInTable(%s) return %s",tostring(QIDs),tostring(value))
     end
@@ -271,6 +283,36 @@ function WoWPro.QuestCompleteInLog(QIDs, debug, why)
     )
     if debug or quids_debug then
         WoWPro:dbp("WoWPro.QuestCompleteInLog(%s) return %s",tostring(QIDs),tostring(value))
+    end
+    return value
+end
+
+function WoWPro.QuestObjectivesComplete(QIDs, objectives, debug, why)
+    if debug or quids_debug then
+        WoWPro:dbp("WoWPro.QuestObjectivesComplete(%s,%s)",tostring(QIDs),tostring(objectives))
+    end
+    local value = WoWPro:QIDsUsingPredicate(
+        QIDs,
+        function(qid)
+            if not WoWPro.QuestLog[qid] or not WoWPro.QuestLog[qid].leaderBoard then
+                return false
+            end
+            local numObjectives = select("#", (";"):split(objectives))
+            for i=1,numObjectives do
+                local objective = select(numObjectives-i+1, (";"):split(objectives))
+                if not WoWPro.ValidObjective(objective)
+                or not WoWPro.QuestObjectiveStatus(qid, objective) then
+                    return false
+                end
+            end
+            return true
+        end,
+        false,
+        debug,
+        why or "QuestObjectivesComplete"
+    )
+    if debug or quids_debug then
+        WoWPro:dbp("WoWPro.QuestObjectivesComplete(%s) return %s",tostring(QIDs),tostring(value))
     end
     return value
 end

@@ -341,74 +341,78 @@ function WoWPro:AutoCompleteQuestUpdate(questComplete)
     for i=1,#WoWPro.action do
         local action = WoWPro.action[i]
         local completion = WoWProCharDB.Guide[GID].completion[i]
-        if WoWPro.QID[i] and WoWPro.QID[i] ~= "*" then
-            local numQIDs = select("#", ("^&"):split(WoWPro.QID[i]))
-            for j=1,numQIDs do
-                local QID = select(numQIDs-j+1, ("^&"):split(WoWPro.QID[i]))
-                if not tonumber(QID) then
-                    WoWPro:Error("Bad QID [%s] in Guide %s, step [%s %s]", WoWPro.QID[i], GID, action, WoWPro.step[i])
-                    break
-                end
-                QID = tonumber(QID)
+        local QIDs = WoWPro.QID[i]
+        if QIDs and QIDs ~= "*" then
+            if not WoWPro.IntListVerify(QIDs, false, "^", "&") then
+                WoWPro:Error("Bad QID [%s] in Guide %s, step [%s %s]", QIDs, GID, action, WoWPro.step[i])
+            else
+                local missingQuestMatches = WoWPro:QIDsInTable(QIDs, {[WoWPro.missingQuest or 0] = true})
+                local eventQuestMatches = WoWPro:QIDsInTable(QIDs, {[questComplete or 0] = true})
+                local questsCompleted = WoWPro.QuestCompleted(QIDs, false, "AutoCompleteQuestUpdate")
+                local questsCompleteInLog = WoWPro.QuestCompleteInLog(QIDs, false, "AutoCompleteQuestUpdate")
 
                 -- Quest Turn-Ins --
-                if WoWPro.CompletingQuest and action == "T" and not completion and WoWPro.missingQuest == QID then
+                if WoWPro.CompletingQuest and action == "T" and not completion
+                and missingQuestMatches and questsCompleted then
                     WoWPro.CompleteStep(i,"AutoCompleteQuestUpdate: quest turn-in.", nil, "AutoCompleteQuestUpdate")
                     if not WoWPro.nocache[i] then
-                        WoWProCharDB.completedQIDs[QID] = true
+                        WoWProCharDB.completedQIDs[WoWPro.missingQuest] = true
                     end
                     WoWPro.CompletingQuest = false
                     WoWPro.missingQuest = nil  -- We got it, dont let the recorder get it!
+                    completion = WoWProCharDB.Guide[GID].completion[i]
                 end
 
                 -- Abandoned Quests --
                 if not WoWPro.CompletingQuest and ( action == "A" or action == "C" )
-                and completion and WoWPro.missingQuest == QID then
+                and completion and missingQuestMatches then
                     WoWProCharDB.Guide[GID].completion[i] = nil
                     WoWPro:UpdateGuide("ACQU: Abandoned Quest")
+                    completion = nil
                 end
 
                 -- Quest AutoComplete --
-                if questComplete and (action == "A" or action == "C" or action == "T" or action == "N") and QID == questComplete then
+                if not completion and eventQuestMatches and questsCompleted
+                and (action == "A" or action == "C" or action == "T" or action == "N") then
                     if action == "C" and WoWPro.lootitem and WoWPro.lootitem[i] and not WoWPro.LootItemsCollected(WoWPro.lootitem[i]) then
                         WoWPro:dbp("AutoCompleteQuestUpdate: skipping auto-complete for loot-backed C step %d", i)
-                        break
-                    elseif WoWPro.mygroupsteps[i] and action == "C" and not WoWPro.QID[i]:find("^",1,true) then
-                        break
+                    elseif WoWPro.mygroupsteps[i] and action == "C" and not QIDs:find("^",1,true) then
+                        WoWPro:dbp("AutoCompleteQuestUpdate: skipping group auto-complete for C step %d", i)
                     else
                         WoWPro.CompleteStep(i, "AutoCompleteQuestUpdate: AutoComplete", nil, "AutoCompleteQuestUpdate")
+                        completion = WoWProCharDB.Guide[GID].completion[i]
                     end
                 end
 
                 -- Quest Completion via QuestLog--
-                if WoWPro.QuestLog[QID] and action == "C" and not completion and WoWPro.QuestLog[QID].complete then
+                if action == "C" and not completion and questsCompleteInLog then
                     if action == "C" and WoWPro.lootitem and WoWPro.lootitem[i] and not WoWPro.LootItemsCollected(WoWPro.lootitem[i]) then
                         WoWPro:dbp("AutoCompleteQuestUpdate: skipping QuestLog completion for loot-backed C step %d", i)
-                        break
-                    elseif WoWPro.mygroupsteps[i] and action == "C" and not WoWPro.QID[i]:find("^",1,true) then
-                        break
+                    elseif WoWPro.mygroupsteps[i] and action == "C" and not QIDs:find("^",1,true) then
+                        WoWPro:dbp("AutoCompleteQuestUpdate: skipping group QuestLog completion for C step %d", i)
                     else
                         WoWPro.CompleteStep(i, "AutoCompleteQuestUpdate: via QuestLog", nil, "AutoCompleteQuestUpdate")
-                        WoWPro.oldQuests[QID] = WoWPro.oldQuests[QID] or {}
-                        WoWPro.oldQuests[QID].complete = true -- We got it, dont let the recorder get it!
+                        local numQIDs = select("#", ("^&"):split(QIDs))
+                        for j=1,numQIDs do
+                            local QID = tonumber(select(numQIDs-j+1, ("^&"):split(QIDs)))
+                            if WoWPro.QuestLog[QID] and WoWPro.QuestLog[QID].complete == 1 then
+                                WoWPro.oldQuests[QID] = WoWPro.oldQuests[QID] or {}
+                                WoWPro.oldQuests[QID].complete = true -- We got it, dont let the recorder get it!
+                            end
+                        end
+                        completion = WoWProCharDB.Guide[GID].completion[i]
                     end
                 end
 
                 -- Partial Completion --
-                if WoWPro.QuestLog[QID] and WoWPro.QuestLog[QID].leaderBoard and WoWPro.questtext[i]
-                and not WoWProCharDB.Guide[GID].completion[i] then
-                    local numquesttext = select("#", (";"):split(WoWPro.questtext[i]))
-                    local complete = true
-                    for l=1,numquesttext do
-                        local lquesttext = select(numquesttext-l+1, (";"):split(WoWPro.questtext[i]))
-                        local lcomplete = false
-                        if WoWPro.ValidObjective(lquesttext) then
-                            lcomplete = WoWPro.QuestObjectiveStatus(QID, lquesttext)
-                        end
-                        if not lcomplete then complete = false end --if one of the listed objectives isn't complete, then the step is not complete.
-                    end
-                    if complete then
-                        --if the step has been found to be complete, run the completion function
+                if WoWPro.questtext[i] and not completion then
+                    local objectivesComplete = WoWPro.QuestObjectivesComplete(
+                        QIDs,
+                        WoWPro.questtext[i],
+                        false,
+                        "AutoCompleteQuestUpdate: objectives"
+                    )
+                    if objectivesComplete then
                         WoWPro.CompleteStep(i, "AutoCompleteQuestUpdate: complete", nil, "AutoCompleteQuestUpdate")
                     end
                 end

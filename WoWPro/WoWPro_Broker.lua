@@ -1129,34 +1129,20 @@ function WoWPro.NextStep(guideIndex, rowIndex)
 				pre = tostring(pre)
                 if pre == "" then
                     WoWPro.why[guideIndex] = "NextStep(): Empty PRE tag!"
-                elseif pre:find("^",1,true) then
-                    -- Any prereq met is OK, skip only if none are met
-                    local numprereqs = select("#", ("^"):split(pre))
-                    -- WoWPro:dbp("NextStep:PRE^: %d on %s", numprereqs, pre)
-                    local totalFailure = true
-                    for j=1,numprereqs do
-                        local jprereq = select(numprereqs-j+1, ("^"):split(pre))
-                        if WoWPro:IsQuestFlaggedCompleted(jprereq, true) then
-                            totalFailure = false -- If one of the prereqs is complete, step is not skipped.
-                            WoWPro:dbp("NextStep:PRE^(%d): QID is completed, not skipping",guideIndex, jprereq)
-                        end
-                    end
-                    if totalFailure then
-                        skip = true
-                        WoWPro.why[guideIndex] = "NextStep(): None of possible prereqs was met."
-                    end
                 else
-                    -- All prereq met must be met
-                    local numprereqs = select("#", ("&"):split(pre))
-                    -- WoWPro:dbp("NextStep:PRE&: %d on %s", numprereqs, pre)
-                    for j=1,numprereqs do
-                        local jprereq = select(numprereqs-j+1, ("&"):split(pre))
-                        if not WoWPro:IsQuestFlaggedCompleted(jprereq, true) then
-                            skip = true -- If one of the prereqs is NOT complete, step is skipped.
-                            WoWPro.why[guideIndex] = ("NextStep:PRE&(%s): A mandatory prereq was not met: %s"):format(pre, tostring(jprereq))
-                            WoWPro:dbp(WoWPro.why[guideIndex])
-                            break
-                        end
+				    local prereqsMet = WoWPro:QIDsUsingPredicate(
+				        pre,
+				        function(qid)
+				            return WoWPro:IsQuestFlaggedCompleted(qid, true)
+				        end,
+				        false,
+				        false,
+				        "NextStep:PRE"
+				    )
+				    if not prereqsMet then
+				        skip = true
+				        WoWPro.why[guideIndex] = ("NextStep(): Prereqs not met: %s"):format(pre)
+				        WoWPro:dbp(WoWPro.why[guideIndex])
                     end
                 end
                 if skip then
@@ -1166,15 +1152,19 @@ function WoWPro.NextStep(guideIndex, rowIndex)
 
             -- Checking off leadin steps --
             if WoWPro.leadin and WoWPro.leadin[guideIndex] then
-                local numQIDs = select("#", ("^"):split(WoWPro.leadin[guideIndex]))
-                for j=1,numQIDs do
-                    local lQID = select(numQIDs-j+1, ("^"):split(WoWPro.leadin[guideIndex]))
-                    if WoWPro:IsQuestFlaggedCompleted(lQID, true) then
-                        WoWPro.CompleteStep(guideIndex,"NextStep(): The leadin quest is completed.")
-                        skip = true
-                        WoWPro.why[guideIndex] = "NextStep(): Leadin quest ".. lQID .. " is complete."
-                        break
-                    end
+                local leadin = WoWPro.leadin[guideIndex]
+                if WoWPro:QIDsUsingPredicate(
+                    leadin,
+                    function(qid)
+                        return WoWPro:IsQuestFlaggedCompleted(qid, true)
+                    end,
+                    false,
+                    false,
+                    "NextStep:LEAD"
+                ) then
+                    WoWPro.CompleteStep(guideIndex,"NextStep(): The leadin quest is completed.")
+                    skip = true
+                    WoWPro.why[guideIndex] = "NextStep(): Leadin quest ".. leadin .. " is complete."
                 end
             end
 
@@ -1182,22 +1172,21 @@ function WoWPro.NextStep(guideIndex, rowIndex)
             if pre
             and not guide.skipped[guideIndex]
             and not WoWPro:QIDsInTable(QID,WoWProCharDB.skippedQIDs) then
-                local numprereqs = select("#", ("&"):split(pre))
-                for j=1,numprereqs do
-                    local jprereq = select(numprereqs-j+1, ("&"):split(pre))
-                    if WoWProCharDB.skippedQIDs[tonumber(jprereq)] and not WoWPro:IsQuestFlaggedCompleted(jprereq, true) then
-                        skip = true
-                        WoWPro.why[guideIndex] = "NextStep(): Skipping step with skipped prerequisite."
-                        WoWPro:dbp("MissingPreReq2(%d)",guideIndex)
-                        -- If their prerequisite has been skipped, skipping any dependant quests --
-                        if stepAction == "A" or stepAction == "C" or stepAction == "$" or stepAction == "T" then
-                            -- LFO: Questionable, needs review
-                            WoWProCharDB.skippedQIDs[tonumber(jprereq)] = true
-                            guide.skipped[guideIndex] = true
-                        else
-                            guide.skipped[guideIndex] = true
-                        end
-                    end
+                local usablePrereqs = WoWPro:QIDsUsingPredicate(
+                    pre,
+                    function(qid)
+                        return not WoWProCharDB.skippedQIDs[qid]
+                            or WoWPro:IsQuestFlaggedCompleted(qid, true)
+                    end,
+                    false,
+                    false,
+                    "NextStep:skipped PRE"
+                )
+                if not usablePrereqs then
+                    skip = true
+                    WoWPro.why[guideIndex] = "NextStep(): Skipping step with skipped prerequisite."
+                    WoWPro:dbp("MissingPreReq2(%d)",guideIndex)
+                    guide.skipped[guideIndex] = true
                 end
             end
 
@@ -1252,32 +1241,23 @@ function WoWPro.NextStep(guideIndex, rowIndex)
             end
 
             -- Partial Completion --
-            if WoWPro:QIDsInTable(QID,WoWPro.QuestLog) and WoWPro.questtext[guideIndex] and not guide.completion[guideIndex] then
-                local questLogQID = WoWPro:QIDInTable(QID,WoWPro.QuestLog)
-                -- WoWPro:Print("LFO: questLogQID is %s",tostring(questLogQID))
-                local numQuestObjectives = select("#", (";"):split(WoWPro.questtext[guideIndex]))
-                local allObjectivesComplete = true
-                for questObjIdx=1,numQuestObjectives do
-                    local questObjectiveText = select(numQuestObjectives-questObjIdx+1, (";"):split(WoWPro.questtext[guideIndex]))
-                    local isObjectiveComplete = false
-                    if WoWPro.ValidObjective(questObjectiveText) then
-                        isObjectiveComplete = WoWPro.QuestObjectiveStatus(questLogQID, questObjectiveText)
-                    end
-                    if not isObjectiveComplete then allObjectivesComplete = false end --if one of the listed objectives isn't complete, then the step is not complete.
-                end
-                --if the step has not been found to be incomplete, run the completion function
-                if allObjectivesComplete then
-                    WoWPro.CompleteStep(guideIndex,"Criteria met")
-                    skip = true
-                    break
-                end
+            if WoWPro.questtext[guideIndex] and not guide.completion[guideIndex]
+            and WoWPro.QuestObjectivesComplete(
+                QID,
+                WoWPro.questtext[guideIndex],
+                false,
+                "NextStep: partial completion"
+            ) then
+                WoWPro.CompleteStep(guideIndex,"Criteria met")
+                skip = true
+                break
             end
 
             -- C step implicit completion
-            if (stepAction == "C") and WoWPro:QIDsInTableLogical(QID,WoWPro.QuestLog) and (not WoWPro.questtext[guideIndex]) then
+            if (stepAction == "C") and (not WoWPro.questtext[guideIndex]) then
                 if WoWPro.lootitem and WoWPro.lootitem[guideIndex] and not WoWPro.LootItemsCollected(WoWPro.lootitem[guideIndex]) then
                     WoWPro:dbp("NextStep(): Skipping implicit C completion for loot-backed step %d; loot not collected.", guideIndex)
-                elseif WoWPro.QidMapReduce(QID,false,"&","^",function (qid) return WoWPro.QuestLog[qid] and WoWPro.QuestLog[qid].complete end, "C-implicit") then
+                elseif WoWPro.QuestCompleteInLog(QID, false, "C-implicit") then
                     WoWPro.CompleteStep(guideIndex,"Implicit criteria met")
                 end
             end
@@ -1368,9 +1348,17 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                         WoWPro.why[guideIndex] = "NextStep(): Skipping C/T step because quest is not in QuestLog."
                         break
                     end
-                elseif stepAction == "T" and WoWPro.QidMapReduce(QID,false,"^","&",function (qid) return WoWPro.QuestLog[qid] and WoWPro.QuestLog[qid].leaderBoard end, "Skip-CT1") then
+                elseif stepAction == "T" and WoWPro:QIDsUsingPredicate(
+                    QID,
+                    function(qid)
+                        return WoWPro.QuestLog[qid] and WoWPro.QuestLog[qid].leaderBoard
+                    end,
+                    false,
+                    false,
+                    "Skip-CT1"
+                ) then
                     -- For turnins, make sure we have completed the criteria
-                    if WoWPro.conditional[guideIndex] and not WoWPro.QidMapReduce(QID,false,"^","&",function (qid) return WoWPro.QuestLog[qid] and WoWPro.QuestLog[qid].complete end, "Skip-CT2") then
+                    if WoWPro.conditional[guideIndex] and not WoWPro.QuestCompleteInLog(QID, false, "Skip-CT2") then
                         skip = true
                         WoWPro.why[guideIndex] = "T criteria not met"
                         break
@@ -2917,26 +2905,19 @@ function WoWPro:IsQuestFlaggedCompleted(qid,force)
     if qid == "*" then return nil; end
     local QID = tonumber(qid)
     if not QID then
-        -- is it a QID list?
-        local quids = select("#", ("^&"):split(qid))
-        if (not quids) or quids == 1 then
+        if not WoWPro.IntListVerify(qid, false, "^", "&") then
             WoWPro:Warning("Guide %s has a bad QID! [%s]",WoWProDB.char.currentguide,tostring(qid))
-            return nil;
-        else
-            -- Yup, return true if any are complete
-            for j=1,quids do
-                local jquid = select(quids-j+1, ("^&"):split(qid))
-                jquid = tonumber(jquid)
-                if not jquid then
-                    WoWPro:Warning("Guide %s has a bad sub QID! [%s]",WoWProDB.char.currentguide,tostring(qid))
-                    return nil
-                end
-                if WoWPro:IsQuestFlaggedCompleted(jquid,force) then
-                    return true
-                end
-            end
-            return false
+            return nil
         end
+        return WoWPro:QIDsUsingPredicate(
+            qid,
+            function(questID)
+                return WoWPro:IsQuestFlaggedCompleted(questID, force)
+            end,
+            false,
+            false,
+            "IsQuestFlaggedCompleted"
+        )
     end
     if not WoWProCharDB.completedQIDs then
         WoWProCharDB.completedQIDs = {}
