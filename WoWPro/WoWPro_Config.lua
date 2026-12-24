@@ -122,6 +122,34 @@ local function createDisplayConfig()
                 name = "Behavior",
                 inline = false,
                 args = {
+                    anttrail = {
+                        order = 4,
+                        type = "group",
+                        name = "Ant Trail",
+                        hidden = function() return not WoWPro.TrailSettings end,
+                        inline = true,
+                        args = {
+                            enabled = {
+                                order = 1,
+                                type = "toggle",
+                                name = "Show ant trail",
+                                desc = "Draws dots from you to the current waypoints on the world map and minimap.",
+                                get = function(info) return WoWPro.TrailSettings().enabled end,
+                                set = function(info, val) WoWPro.TrailSettings().enabled = val end,
+                            },
+                            color = {
+                                order = 2,
+                                type = "color",
+                                name = "Trail color",
+                                hasAlpha = false,
+                                get = function(info)
+                                    local c = WoWPro.TrailSettings().color
+                                    return c[1], c[2], c[3]
+                                end,
+                                set = function(info, r, g, b) WoWPro.TrailSettings().color = {r, g, b} end,
+                            },
+                        },
+                    },
                     visibility = {
                         order = 1,
                         type = "group",

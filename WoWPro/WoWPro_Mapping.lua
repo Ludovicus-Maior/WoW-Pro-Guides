@@ -136,7 +136,7 @@ local function WoWProMapping_distance(event, uid, range, distance, lastdistance)
     end
 
     if autoarrival == 1 then
-        for i=iactual,#cache do
+        for i=#cache,iactual,-1 do
             if cache[i] then
                 WoWPro:dbp("Mapping(AA1): removing uid #%d %s.", i, tostring(cache[i].uid))
                 TomTom:RemoveWaypoint(cache[i].uid)
@@ -571,6 +571,7 @@ function WoWPro:MapPoint(row)
 
                     if iactual then
                         for i = iactual + 1, #cache, 1 do
+                            cache[i].hidden = true
                             if TomTom and not Nx then
                                 TomTom:RemoveWaypoint(cache[i].uid)
                             elseif Nx then
@@ -637,4 +638,274 @@ function WoWPro:LogLocation()
     else
         WoWPro:print("Player [%.2f,%.2f@%d] WPZone=%q, Zone=%q, SubZone=%q", x*100 , y*100, mapId, WoWPro.GetZoneText(), _G.GetZoneText(), _G.GetSubZoneText() )
     end
+end
+
+----------------------------------
+--          Ant trail           --
+----------------------------------
+
+local Pins = _G.LibStub("HereBeDragons-Pins-2.0", true)
+
+-- The trail is only for Vanilla (1.1x) and Forever (1.6x) clients
+local interface = select(4, _G.GetBuildInfo())
+local TRAIL_SUPPORTED = interface >= 10000 and interface < 20000
+local trailOwner, worldDots, miniDots = {}, {}, {}
+-- Saved per character; looked up when needed because saved data loads late
+local fallback = { enabled = true, color = {1, 0.8, 0} }
+local function Settings()
+    local db = _G.WoWProCharDB
+    if not db then return fallback end
+    db.Trail = db.Trail or { enabled = true }
+    if type(db.Trail.color) ~= "table" then db.Trail.color = {1, 0.8, 0} end
+    return db.Trail
+end
+
+if TRAIL_SUPPORTED then WoWPro.TrailSettings = Settings end  -- used by WoWPro_Config.lua
+
+local function GetDot(pool, i, size)
+    if not pool[i] then
+        local f = _G.CreateFrame("Frame", nil, _G.UIParent)
+        f:SetSize(size, size)
+        f.tex = f:CreateTexture(nil, "OVERLAY")
+        f.tex:SetAllPoints()
+        pool[i] = f
+    end
+    local c = Settings().color
+    pool[i].tex:SetColorTexture(c[1], c[2], c[3], 0.9)
+    return pool[i]
+end
+
+local function ClearTrail()
+    Pins:RemoveAllWorldMapIcons(trailOwner)
+    Pins:RemoveAllMinimapIcons(trailOwner)
+end
+
+-- Player position, then waypoints in travel order (end of cache is first)
+local function TrailPoints(map)
+    local px, py, pmap = WoWPro:GetPlayerZonePosition()
+    if not (px and py) then return end
+    if pmap ~= map then
+        px, py = HBD:TranslateZoneCoordinates(px, py, pmap, map, true)
+        if not px then return end
+    end
+    local points = { {px, py} }
+    for i = #cache, 1, -1 do
+        local w = cache[i]
+        if not w.hidden and w.map == map then
+            tinsert(points, {w.x / 100, w.y / 100})
+        end
+    end
+    return points
+end
+
+----------------------------------
+--   Trail paths you've walked  --
+----------------------------------
+
+local CELL = 10         -- yards per grid cell
+local SNAP = 6          -- how many cells away we look for a known path
+local lastMap, lastX, lastY, airTime
+local routes = {}
+
+-- graph[map][cell] = { [neighbourCell] = true }, saved account-wide
+local function Graph(map, create)
+    local db = WoWProDB and WoWProDB.global
+    if not db then return end
+    db.TrailPaths = db.TrailPaths or {}
+    if create then db.TrailPaths[map] = db.TrailPaths[map] or {} end
+    return db.TrailPaths[map]
+end
+
+local function Key(cx, cy) return cx * 10000 + cy end
+local function Cell(key) return floor(key / 10000), key % 10000 end
+
+local function Link(g, a, b)
+    g[a] = g[a] or {}
+    g[b] = g[b] or {}
+    g[a][b], g[b][a] = true, true
+end
+
+local function Record()
+    local flying = _G.UnitOnTaxi("player") or _G.UnitIsDeadOrGhost("player")
+        or (_G.IsFlying and _G.IsFlying())
+    if flying then lastMap = nil return end
+    -- short hops are bridged; a long fall is a one-way drop, so break the path
+    if _G.IsFalling() then
+        airTime = airTime or _G.GetTime()
+        if _G.GetTime() - airTime > 1 then lastMap = nil end
+        return
+    end
+    airTime = nil
+
+    local x, y, map = WoWPro:GetPlayerZonePosition()
+    if not (x and y) then lastMap = nil return end
+    local w, h = HBD:GetZoneSize(map)
+    if not w or w == 0 then return end
+    local px, py = x * w / CELL, y * h / CELL
+    local g = Graph(map, true)
+    if not g then return end
+
+    if lastMap == map then
+        local dx, dy = px - lastX, py - lastY
+        local steps = math.ceil(math.max(math.abs(dx), math.abs(dy)))
+        -- a big jump means a teleport or hearth, not walking
+        if steps > 0 and steps <= 4 then
+            local prev = Key(floor(lastX), floor(lastY))
+            for i = 1, steps do
+                local k = Key(floor(lastX + dx * i / steps), floor(lastY + dy * i / steps))
+                if k ~= prev then Link(g, prev, k) end
+                prev = k
+            end
+        end
+    end
+    lastMap, lastX, lastY = map, px, py
+end
+
+local function Nearest(g, cx, cy)
+    local best, bestDist
+    for dx = -SNAP, SNAP do
+        for dy = -SNAP, SNAP do
+            local k = Key(cx + dx, cy + dy)
+            local d = dx * dx + dy * dy
+            if g[k] and (not bestDist or d < bestDist) then best, bestDist = k, d end
+        end
+    end
+    return best
+end
+
+local function Distance(a, b)
+    local ax, ay = Cell(a)
+    local bx, by = Cell(b)
+    return sqrt((ax - bx)^2 + (ay - by)^2)
+end
+
+-- Small priority queue (binary heap) for the search
+local function Push(heap, node, score)
+    local i = #heap + 1
+    while i > 1 do
+        local parent = floor(i / 2)
+        if heap[parent].score <= score then break end
+        heap[i], i = heap[parent], parent
+    end
+    heap[i] = { node = node, score = score }
+end
+
+local function Pop(heap)
+    local top, last = heap[1], tremove(heap)
+    local n, i = #heap, 1
+    if n == 0 then return top.node end
+    while i * 2 <= n do
+        local c = i * 2
+        if c < n and heap[c+1].score < heap[c].score then c = c + 1 end
+        if heap[c].score >= last.score then break end
+        heap[i], i = heap[c], c
+    end
+    heap[i] = last
+    return top.node
+end
+
+-- A* over the walked cells
+local function Search(g, start, goal)
+    local cost, from, done, open = { [start] = 0 }, {}, {}, {}
+    Push(open, start, Distance(start, goal))
+    while open[1] do
+        local node = Pop(open)
+        if node == goal then
+            local path = { node }
+            while from[node] do
+                node = from[node]
+                tinsert(path, 1, node)
+            end
+            return path
+        end
+        if not done[node] then
+            done[node] = true
+            for nextNode in pairs(g[node]) do
+                local c = cost[node] + Distance(node, nextNode)
+                if not cost[nextNode] or c < cost[nextNode] then
+                    cost[nextNode], from[nextNode] = c, node
+                    Push(open, nextNode, c + Distance(nextNode, goal))
+                end
+            end
+        end
+    end
+end
+
+-- Bend each leg of the trail along walked paths; straight where none are known
+local function AlongPaths(map, points)
+    local g = Graph(map)
+    local w, h = HBD:GetZoneSize(map)
+    if not g or not w or w == 0 then return points end
+
+    local function Snap(p)
+        return Nearest(g, floor(p[1] * w / CELL), floor(p[2] * h / CELL))
+    end
+
+    local out = { points[1] }
+    for s = 1, #points - 1 do
+        local a, b = Snap(points[s]), Snap(points[s+1])
+        if a and b then
+            local id = map .. ":" .. a .. ":" .. b
+            local r = routes[s]
+            if not r or r.id ~= id then
+                r = { id = id, path = Search(g, a, b) }
+                routes[s] = r
+            end
+            for _, k in ipairs(r.path or {}) do
+                local cx, cy = Cell(k)
+                tinsert(out, { (cx + 0.5) * CELL / w, (cy + 0.5) * CELL / h })
+            end
+        end
+        tinsert(out, points[s+1])
+    end
+    return out
+end
+
+if TRAIL_SUPPORTED then _G.C_Timer.NewTicker(0.25, Record) end
+
+-- Place dots every "spacing" yards along the path, up to "limit" dots
+local function Walk(map, points, spacing, limit, place)
+    -- The start offset grows from 0 to one full spacing each second, so dots march forward
+    local count, carry = 0, spacing * (_G.GetTime() % 1)
+    for s = 1, #points - 1 do
+        local a, b = points[s], points[s+1]
+        local len = HBD:GetZoneDistance(map, a[1], a[2], map, b[1], b[2])
+        if len and len > 0 then
+            local d = carry
+            while d <= len and count < limit do
+                count = count + 1
+                place(count, a[1] + (b[1]-a[1]) * d/len, a[2] + (b[2]-a[2]) * d/len)
+                d = d + spacing
+            end
+            carry = d - len
+        end
+    end
+end
+
+local function DrawTrail()
+    ClearTrail()
+    if not Settings().enabled or not cache[1] then return end
+    local map = cache[#cache].map
+    local points = TrailPoints(map)
+    if not points or #points < 2 then return end
+    points = AlongPaths(map, points)
+
+    local total = 0
+    for s = 1, #points - 1 do
+        total = total + (HBD:GetZoneDistance(map, points[s][1], points[s][2],
+                                             map, points[s+1][1], points[s+1][2]) or 0)
+    end
+
+    -- World map: spread dots over the whole route
+    Walk(map, points, math.max(total / 40, 15), 40, function(i, x, y)
+        Pins:AddWorldMapIconMap(trailOwner, GetDot(worldDots, i, 5), map, x, y)
+    end)
+    -- Minimap: tight spacing for the nearby part only
+    Walk(map, points, 15, 20, function(i, x, y)
+        Pins:AddMinimapIconMap(trailOwner, GetDot(miniDots, i, 3), map, x, y, true, false)
+    end)
+end
+
+if Pins and TRAIL_SUPPORTED then
+    _G.C_Timer.NewTicker(0.1, DrawTrail)
 end
