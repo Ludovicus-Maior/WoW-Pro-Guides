@@ -121,12 +121,12 @@ function WoWPro.IntListVerify(list,empty_ok,or_string,and_string)
     return true
 end
 
--- See if any of the list of QIDs are true using the predicate, respecting logical separators
+-- Evaluate a QID expression with the predicate, respecting logical separators and negation.
 function WoWPro:QIDsUsingPredicate(QIDs, predicate, abs_quid, debug, why)
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:QIDsUsingPredicate(%s,%s)",tostring(QIDs),tostring(predicate))
     end
-    local value = QidMapReduce(QIDs,false,"^","&",predicate , why or "QIDsUsingPredicate", debug or quids_debug, abs_quid)
+    local value = not not QidMapReduce(QIDs,false,"^","&",predicate , why or "QIDsUsingPredicate", debug or quids_debug, abs_quid)
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:QIDsUsingPredicate(%s) return %s",tostring(QIDs),tostring(value))
     end
@@ -220,7 +220,16 @@ function WoWPro.QuestAvailable(QIDs, debug, why)
     if debug or quids_debug then
         WoWPro:dbp("WoWPro.QuestAvailable(%s)",tostring(QIDs))
     end
-    local value = QidMapReduce(QIDs,false,"^","&",function (qid) return (not WoWPro:IsQuestFlaggedCompleted(qid, true)) and (not WoWPro.QuestLog[qid]); end, why or "QuestAvailable", debug or quids_debug)
+    local value = WoWPro:QIDsUsingPredicate(
+        QIDs,
+        function(qid)
+            return (not WoWPro:IsQuestFlaggedCompleted(qid, true))
+                and (not WoWPro.QuestLog[qid])
+        end,
+        false,
+        debug,
+        why or "QuestAvailable"
+    )
     if debug or quids_debug then
         WoWPro:dbp("WoWPro.QuestAvailable(%s) return %s",tostring(QIDs),tostring(value))
     end
@@ -231,9 +240,37 @@ function WoWPro.QuestCompleted(QIDs, debug, why)
     if debug or quids_debug then
         WoWPro:dbp("WoWPro.QuestCompleted(%s)",tostring(QIDs))
     end
-    local value = QidMapReduce(QIDs,false,"^","&",function (qid) return WoWPro:IsQuestFlaggedCompleted(qid, true) and (not WoWPro.QuestLog[qid]) and qid; end, why or "QuestCompleted", debug or quids_debug)
+    local value = WoWPro:QIDsUsingPredicate(
+        QIDs,
+        function(qid)
+            return WoWPro:IsQuestFlaggedCompleted(qid, true)
+                and not WoWPro.QuestLog[qid]
+        end,
+        false,
+        debug,
+        why or "QuestCompleted"
+    )
     if debug or quids_debug then
         WoWPro:dbp("WoWPro.QuestCompleted(%s) return %s",tostring(QIDs),tostring(value))
+    end
+    return value
+end
+
+function WoWPro.QuestCompleteInLog(QIDs, debug, why)
+    if debug or quids_debug then
+        WoWPro:dbp("WoWPro.QuestCompleteInLog(%s)",tostring(QIDs))
+    end
+    local value = WoWPro:QIDsUsingPredicate(
+        QIDs,
+        function(qid)
+            return WoWPro.QuestLog[qid] and WoWPro.QuestLog[qid].complete == 1
+        end,
+        false,
+        debug,
+        why or "QuestCompleteInLog"
+    )
+    if debug or quids_debug then
+        WoWPro:dbp("WoWPro.QuestCompleteInLog(%s) return %s",tostring(QIDs),tostring(value))
     end
     return value
 end
@@ -242,7 +279,16 @@ function WoWPro:QuestFailed(QIDs, debug, why)
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:QuestFailed(%s)",tostring(QIDs))
     end
-    local value = QidMapReduce(QIDs,false,"^","&",function (qid) return WoWPro.QuestLog[qid] and tonumber(WoWPro.QuestLog[qid]['complete']) and WoWPro.QuestLog[qid]['complete'] < 0; end, why or "QuestFailed", debug or quids_debug)
+    local value = WoWPro:QIDsUsingPredicate(
+        QIDs,
+        function(qid)
+            local complete = WoWPro.QuestLog[qid] and tonumber(WoWPro.QuestLog[qid].complete)
+            return complete and complete < 0
+        end,
+        false,
+        debug,
+        why or "QuestFailed"
+    )
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:QuestFailed(%s) return %s",tostring(QIDs),tostring(value))
     end
