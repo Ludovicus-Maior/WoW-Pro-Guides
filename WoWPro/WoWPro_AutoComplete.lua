@@ -370,7 +370,10 @@ function WoWPro:AutoCompleteQuestUpdate(questComplete)
 
                 -- Quest AutoComplete --
                 if questComplete and (action == "A" or action == "C" or action == "T" or action == "N") and QID == questComplete then
-                    if action == "C" and WoWPro.lootitem and WoWPro.lootitem[i] and not WoWPro.LootItemsCollected(WoWPro.lootitem[i]) then
+                    if action == "T" and WoWPro.QuestLog[QID] then
+                        WoWPro:dbp("AutoCompleteQuestUpdate: deferring auto-complete for T step %d; quest still in log", i)
+                        break
+                    elseif action == "C" and WoWPro.lootitem and WoWPro.lootitem[i] and not WoWPro.LootItemsCollected(WoWPro.lootitem[i]) then
                         WoWPro:dbp("AutoCompleteQuestUpdate: skipping auto-complete for loot-backed C step %d", i)
                         break
                     elseif WoWPro.mygroupsteps[i] and action == "C" and not WoWPro.QID[i]:find("^",1,true) then
