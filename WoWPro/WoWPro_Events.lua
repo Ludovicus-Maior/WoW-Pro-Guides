@@ -1,5 +1,6 @@
 -- luacheck: globals tostring tonumber string hooksecurefunc
 -- luacheck: globals select ipairs pairs next tinsert type unpack
+local WoWPro = _G.WoWPro
 
 --------------------------
 --  WoWPro_Events.lua   --
@@ -292,7 +293,7 @@ WoWPro.RegisterEventHandler("PLAYER_ENTERING_WORLD", function(event, ...)
     WoWPro:UpdateTradeSkills()
     end, true)
 
--- Locking event processong till after things get settled --
+-- Locking event processing till after things get settled --
 WoWPro.RegisterEventHandler("PLAYER_LEAVING_WORLD", function(event, ...)
     WoWPro:print("Locking Down PLW")
     WoWPro.InitLockdown = true
@@ -360,6 +361,21 @@ WoWPro.RegisterModernEventHandler("SCENARIO_CRITERIA_UPDATE", function(event, ..
 
 WoWPro.RegisterModernEventHandler("CRITERIA_COMPLETE",WoWPro.SCENARIO_CRITERIA_UPDATE)
 
+
+-- Noticing if we might have a new NEW PET (now safe for all clients)
+WoWPro.RegisterModernEventHandler("NEW_PET_ADDED", function(event, ...)
+    local qidx = WoWPro.ActiveStepIndex()
+    if WoWPro.pet and WoWPro.pet[qidx] then
+        WoWPro:UpdateGuide(event)
+    end
+end)
+-- Noticing if we might have a new COMPANION
+WoWPro.RegisterModernEventHandler("COMPANION_UPDATE", function(event, ...)
+    local qidx = WoWPro.ActiveStepIndex()
+    if WoWPro.pet and WoWPro.pet[qidx] then
+        WoWPro:UpdateGuide(event)
+    end
+end)
 
 -- Noticing if we are doing a pet battle!
 WoWPro.RegisterModernEventHandler("PET_BATTLE_OPENING_START", function(event, ...)
