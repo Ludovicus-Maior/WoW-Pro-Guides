@@ -57,7 +57,7 @@ T Keep An Eye Out|QID|576|M|28.6,75.9|N|To Dizzy One-Eye.|
 T Up to Snuff|QID|587|M|26.92,77.34|N|To Deeg. Top floor of the Inn.|
 T The Bloodsail Buccaneers|QID|604|M|27.17,77.01|N|To Fleet Master Seahorn.  Skip follow-up for now.|
 
-F Stormwind|AVAILABLE|212|M|27.53,77.78|N|Fly to stormwind. Get ready for a timed quest.|
+F Stormwind|AVAILABLE|212|M|27.53,77.78|N|Fly to stormwind. Get ready for a timed quest.|TZ|Stormwind City|
 h Stormwind City|AVAILABLE|212|M|60.39,75.25|Z|1453; Stormwind City|N|Set your hearthstone here if it's not already, seriously do it, we're about to take a timed quest.|
 A A Meal Served Cold|QID|212|M|51.79,93.61|Z|1453; Stormwind City|N|From Angus Stern. Once you start this, you will have 30 minutes to complete it. \n\nGet anything done in town that you need to do before you start.|
 F Darkshire|ACTIVE|212|M|71.29,72.23|Z|1453; Stormwind City|N|Fly to Darkshire at Dungar Longdrink. You should have about 28 minutes left if you are running by foot when you get here.|
@@ -111,7 +111,7 @@ A Sweet Amber|QID|48|M|44.62,80.25|Z|1436; Westfall|N|From Grimbooze Thunderbrew
 T Sweet Amber|QID|48|M|44.62,80.25|Z|1436; Westfall|N|To Grimbooze Thunderbrew.|
 A Sweet Amber|QID|49|M|44.62,80.25|Z|1436; Westfall|N|From Grimbooze Thunderbrew|PRE|48|
 
-F Stormwind|QID|1449|M|56.56,52.65|Z|1436; Westfall|N|At Thor.|
+F Stormwind|QID|1449|M|56.56,52.65|Z|1436; Westfall|N|At Thor.|TZ|Stormwind City|
 h Stormwind City|QID|1449|M|60.39,75.25|Z|1453; Stormwind City|N|Set your hearthstone here. And keep it here until otherwise stated in the guide.|
 B Truesilver Bar|QID|49|N|Make sure you buy or make yourself a Truesilver Bar soon.|L|6037|ITEM|6037|
 A To The Hinterlands|QID|1449|M|69.45,40.39|Z|1453; Stormwind City|N|From Brohann Caskbelly.|PRE|1448|
@@ -374,7 +374,7 @@ T Cortello's Riddle|QID|624|M|22.87,48.19|Z|1435; Swamp of Sorrows|N|Under an or
 A Cortello's Riddle|QID|625|M|22.87,48.19|Z|1435; Swamp of Sorrows|N|From A Soggy Scroll.|PRE|624|
 R Deadwind Pass|ACTIVE|625|M|60.00,41.20|Z|1430; Deadwind Pass|N|Run to Duskwood through Deadwind Pass.|
 
-F Stormwind|QID|1452|M|77.48,44.29|Z|1431; Duskwood|N|Fly to Stormwind.|
+F Stormwind|QID|1452|M|77.48,44.29|Z|1431; Duskwood|N|Fly to Stormwind.|TZ|Stormwind City|
 r Repair, Restock, Train|QID|1452|M|62.50,70.72|Z|1453; Stormwind City|N|Take care of your big city stuff, be sure to get those elixers, we will need them on this next leg.|
 B Shopping List|QID|3842|N|Crafted by an alchemist. Check the AH or otherwise acquire 2 Elixirs of Fortitude. You need these on you now.|L|3825 2|
 R Deeprun Tram|QID|1452|M|69.08,30.77|Z|1453; Stormwind City|N|Run to the Deeprun tram.|
