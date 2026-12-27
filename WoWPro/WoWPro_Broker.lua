@@ -861,12 +861,23 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                 WoWPro.why[guideIndex] = "NextStep(): Cleared completion for loot-backed C step because required loot is no longer present."
             end
 
-            -- Uncomplete repeatable A steps if quest no longer in log (L tag controls visibility) --
-            if guide.completion[guideIndex] and WoWPro.repeatable and WoWPro.repeatable[guideIndex]
-               and stepAction == "A" and QID then
-                if not WoWPro:QIDsInTableLogical(QID, WoWPro.QuestLog) then
+            if guide.completion[guideIndex] and QID
+               and (stepAction == "A" or stepAction == "C" or stepAction == "T") then
+                local repeatableA = stepAction == "A"
+                    and WoWPro.repeatable
+                    and WoWPro.repeatable[guideIndex]
+                local questStepComplete = WoWPro.QuestStepComplete(
+                    stepAction,
+                    QID,
+                    WoWPro.questtext[guideIndex],
+                    false,
+                    "Saved step completion"
+                )
+                if (repeatableA and not WoWPro:QIDsInTableLogical(QID, WoWPro.QuestLog))
+                or (not repeatableA and not questStepComplete) then
                     guide.completion[guideIndex] = false
-                    WoWPro.why[guideIndex] = "NextStep(): Uncompleted repeatable A step - quest no longer in log."
+                    WoWPro.why[guideIndex] = "NextStep(): Cleared stale "
+                        .. stepAction .. " step completion."
                 end
             end
 

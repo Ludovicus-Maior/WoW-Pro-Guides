@@ -317,6 +317,23 @@ function WoWPro.QuestObjectivesComplete(QIDs, objectives, debug, why)
     return value
 end
 
+function WoWPro.QuestStepComplete(action, QIDs, objectives, debug, why)
+    why = why or "QuestStepComplete"
+    if WoWPro.QuestCompleted(QIDs, debug, why) then
+        return true
+    end
+    if action == "A" then
+        return WoWPro:QIDsInTableLogical(QIDs, WoWPro.QuestLog, false, debug, why)
+    end
+    if action == "C" then
+        if objectives then
+            return WoWPro.QuestObjectivesComplete(QIDs, objectives, debug, why)
+        end
+        return WoWPro.QuestCompleteInLog(QIDs, debug, why)
+    end
+    return false
+end
+
 function WoWPro:QuestFailed(QIDs, debug, why)
     if debug or quids_debug then
         WoWPro:dbp("WoWPro:QuestFailed(%s)",tostring(QIDs))
