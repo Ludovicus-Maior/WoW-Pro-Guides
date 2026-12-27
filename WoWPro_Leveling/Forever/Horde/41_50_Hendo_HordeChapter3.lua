@@ -319,13 +319,6 @@ f Brackenwall Village|AVAILABLE|1166|M|35.56,31.88|Z|1445; Dustwallow Marsh|N|At
 A Overlord Mok'Morokk's Concern|QID|1166|M|36.29,31.41|Z|1445; Dustwallow Marsh|N|From Mok'Morokk by the bonfire.|
 A Army of the Black Dragon|QID|1168|M|37.37,31.39|Z|1445; Dustwallow Marsh|N|From Tharg next to the eastern exit.|
 A Identifying the Brood|QID|1169|M|37.16,33.08|Z|1445; Dustwallow Marsh|N|From Draz'Zilb in the cave/inn.|
-F Mudsprocket|AVAILABLE|11158|M|35.56,31.88|Z|1445; Dustwallow Marsh|TAXI|Mudsprocket|
-R Shady Rest Inn|AVAILABLE|11158|M|30.24,47.12|CC|Z|1445; Dustwallow Marsh|N|Follow the road south from Brackenwall to the fork in the road.|TAXI|-Mudsprocket|
-R The Dragonmurk|AVAILABLE|11158|M|33.4,46.4;33.89,60.23|CC|Z|1445; Dustwallow Marsh|N|Go east from the fork to the first intersection and continue south from here.|TAXI|-Mudsprocket|
-R The Den of Flame|AVAILABLE|11158|M|37.46,63.48|Z|1445; Dustwallow Marsh|N|Continue along the road.|TAXI|-Mudsprocket|
-R Mudsprocket|AVAILABLE|11158|M|40.0,61.8;40.6,68.8;41.87,72.46|CC|Z|1445; Dustwallow Marsh|N|Make your to the sign post at the intersection and head south to the next sign post. Continue south along the road into Mudsprocket.|TAXI|-Mudsprocket|
-f Mudsprocket|AVAILABLE|11158|M|42.82,72.43|Z|1445; Dustwallow Marsh|N|At Dyslix Silvergrub. He's outside the wall just east of the main entrance.|TAXI|-Mudsprocket|
-A Bloodfen Feathers|QID|11158|M|41.86,73.98|Z|1445; Dustwallow Marsh|N|From Brogg, inside the Inn.|
 R The Den of Flame|ACTIVE|1168|M|40,67|Z|1445; Dustwallow Marsh|N|Head north to The Den of Flame.|
 K Army of the Black Dragon|ACTIVE|1168|QO|1;2;3|M|40,67|Z|1445; Dustwallow Marsh|N|Kill every Dragonkin you come across.\n[color=FF0000]NOTE: [/color]The Scalebanes are inside the Den of Flame cave.|S|
 C Identifying the Brood|QID|1169|QO|1|M|44.23,76.67|Z|1445; Dustwallow Marsh|ITEM|5840|N|Searing Whelps and Hatchlings|S|
@@ -336,11 +329,9 @@ K Firemane Scalebane|ACTIVE|1168|QO|3|M|37.40,68.52|Z|1445; Dustwallow Marsh|
 R Stonemaul Ruins|ACTIVE|1166|M|41.13,67.74|Z|1445; Dustwallow Marsh|N|Exit Den of Flames and follow the road east into Stonemaul Ruins.|
 C Mok'Morokk's Snuff|QID|1166|M|44.53,66.04|Z|1445; Dustwallow Marsh|L|5834|N|Mok'Morokk's snuff is in the center of the fortress.|
 K Army of the Black Dragon|ACTIVE|1168|QO|1;2;3|M|44.53,66.04|Z|1445; Dustwallow Marsh|N|Finish killing any dragonkin you still need.|US|
-C Bloodfen Feathers|QID|11158|M|33.93,67.51|Z|1445; Dustwallow Marsh|L|33085 5|ITEM|33085|N|Bloodfen Raptors|S|
 R Bloodfen Burrow|ACTIVE|625|M|34.94,64.94|Z|1445; Dustwallow Marsh|N|Exit Stonemaul and make your way to the west side of Den of Flames.\nYou can either follow the road around the north, follow the river around the south, or take a chance and run straight through Den of Flames.|
 T Cortello's Riddle|QID|625|M|31.10,66.15|Z|1445; Dustwallow Marsh|N|Once you've cleared the cave, click on the Musty Scroll.|
 A Cortello's Riddle|QID|626|PRE|625|M|31.10,66.15|Z|1445; Dustwallow Marsh|N|From the Musty Scroll.|
-C Bloodfen Feathers|QID|11158|M|33.93,67.51|Z|1445; Dustwallow Marsh|L|33085 5|ITEM|33085|N|Bloodfen Raptors|US|
 R Tabetha's Farm|ACTIVE|1205|M|40.0,61.8;45.95,58.02|CC|Z|1445; Dustwallow Marsh|N|head back to the road and follow it east. At the intersection, turn east (left) and follow the sign post. The road will lead right there.|
 K Deadmire|ACTIVE|1205|M|50.89,53.55|Z|1445; Dustwallow Marsh|L|5945|ITEM|5945|N|Deadmire\n[color=FF0000]NOTE: [/color]Deadmire is a white Lv 41 Crocolisk.|T|Deadmire|S|
 R Beezil's Wreck|ACTIVE|1205^1187|M|50.04,58.66|Z|1445; Dustwallow Marsh|N|Follow the road east from Tabetha's Farm.|
@@ -348,8 +339,6 @@ C Gizmorium Shipping Crate|QID|1187|M|54.07,56.49|Z|1445; Dustwallow Marsh|L|586
 K Deadmire|ACTIVE|1205|M|50.89,53.55|Z|1445; Dustwallow Marsh|L|5945|ITEM|5945|N|Deadmire\n[color=FF0000]NOTE: [/color]Deadmire is a white Lv 41 Crocolisk that roams the area in a circlish pattern between Tabetha's Farm in the south and Beezil's Wreck to the north.|T|Deadmire|US|
 C Identifying the Brood|QID|1169|QO|1|M|44.23,76.67|Z|1445; Dustwallow Marsh|ITEM|5840|N|Searing Whelps and Hatchlings\nLots can be found east and southeast of town.|US|
 C Identifying the Brood.|QID|1169|QO|2|M|44.23,76.67|Z|1445; Dustwallow Marsh|ITEM|5841|N|Searing Whelps and Hatchlings\nLots can be found east and southeast of Mudsprocket.|US| ; '.' to make the steps work as intended - Hendo72|
-R Mudsprocket|ACTIVE|11158|M|42.63,73.75|Z|1445; Dustwallow Marsh|
-T Bloodfen Feathers|QID|11158|M|41.86,73.98|Z|1445; Dustwallow Marsh|N|To Brogg, inside the Inn.|
 F Brackenwall Village|ACTIVE|1166|M|42.82,72.43|Z|1445; Dustwallow Marsh|
 T Identifying the Brood|QID|1169|M|37.16,33.08|Z|1445; Dustwallow Marsh|N|To Draz'Zilb.|
 A The Brood of Onyxia|QID|1170|PRE|1169|M|37.16,33.08|Z|1445; Dustwallow Marsh|N|From Draz'Zilb.|

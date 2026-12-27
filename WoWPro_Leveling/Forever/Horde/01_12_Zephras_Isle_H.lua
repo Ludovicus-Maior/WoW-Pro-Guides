@@ -163,7 +163,7 @@ A The Criminal Element|QID|92517|PRE|92514|M|45.66,45.46|Z|2521|N|From Constable
 
 A Pilfered Windstones|QID|93319|PRE|92514|M|44.42,44.93|Z|2521|N|From Teeri Wellwind.|
 A Hippogryph Harrassment|QID|92516|PRE|92514|M|44.42,44.93|Z|2521|N|From Teeri Wellwind.|
-A The Problem with Prideclaws|QID|92515|PRE|92514|M|44.67,44.52|Z|2521|N|From Indari Sunseam.|
+A The Problem With Prideclaws|QID|92515|PRE|92514|M|44.67,44.52|Z|2521|N|From Indari Sunseam.|
 A A Little Beauty|QID|93951|PRE|92514|M|44.82,44.23|Z|2521|N|From Taleen Shimmerthread.|
 A Restocking the Larders|QID|92553|PRE|92514|M|43.8,43.8|Z|2521; Zephras Isle|N|From Zerril Softbreeze.|
 A WANTED: Vulgara the Insatiable|QID|93318|PRE|92514|M|43.38,45.85|Z|2521|N|From Sign on post.|

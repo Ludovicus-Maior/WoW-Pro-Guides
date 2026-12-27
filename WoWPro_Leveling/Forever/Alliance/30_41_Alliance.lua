@@ -664,11 +664,11 @@ C ... and Bugs|QID|1258|M|94.7,44.8;81.94,10.6|CN|Z|1435; Swamp of Sorrows|N|Kil
 l Artisan Cooking|QID|1258|ACTIVE|1398|M|94.7,44.8;81.94,10.6|CN|Z|1435; Swamp of Sorrows|L|7974 10|N|Keep collecting if you want, there will be other opportunities later. Skip if you wan't to move on.|P|Cooking;185;0+10;0|US|
 C Driftwood|QID|1398|M|94.7,44.8;81.94,10.6|CN|Z|1435; Swamp of Sorrows|N|Run north along the coast picking up driftwood.|US|
 T Driftwood|QID|1398|M|26.74,59.82|Z|1435; Swamp of Sorrows|N|To Watcher Biggs. (Avoid Stonard as you run back)|
-A Deliver the Shipment|QID|1425|PRE|1398|M|26.74,59.82|Z|1435; Swamp of Sorrows|N|From Watcher Biggs.|
+A Deliver the First Shipment|QID|1425|PRE|1398|M|26.74,59.82|Z|1435; Swamp of Sorrows|N|From Watcher Biggs.|
 
 R Blasted Lands|ACTIVE|1425|M|33.18,59.87;34.76,61.81;33.14,68.38|CC|Z|1435; Swamp of Sorrows|N|Follow the road east and go south at the junction to get to Blasted Lands.|
 t Mazen's Behest|QID|1364|M|67.64,19.16|Z|1419; Blasted Lands|N|To Watcher Mahar Ba, at the top of the tower (watching).|
-T Deliver the Shipment|QID|1425|M|66.52,21.38|Z|1419; Blasted Lands|N|To Quartermaster Lungertz.|
+T Deliver the First Shipment|QID|1425|M|66.52,21.38|Z|1419; Blasted Lands|N|To Quartermaster Lungertz.|
 T The Lost Supplies|QID|1423|M|66.52,21.38|Z|1419; Blasted Lands|N|To Quartermaster Lungertz.|
 f Nethergarde Keep|ACTIVE|1448|M|65.54,24.34|Z|1419; Blasted Lands|N|Get the flight path from Alexandra Constantine at the top of the tower.\n[color=FF0000]NOTE: [/color]Open the flight map to populate the FPs.|
 
