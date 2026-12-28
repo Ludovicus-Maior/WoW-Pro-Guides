@@ -364,21 +364,29 @@ function WoWPro:QuestFailed(QIDs, debug, why)
 end
 
 WoWPro.PetsOwned = nil
+local petUniqueWarnings = {}
 
 -- Check for existence of pet
 function WoWPro:PetOwned(npcID)
     LibPetJournal:LoadPets()
     WoWPro.PetsOwned = {}
+    local petIsUnique
+    npcID = tonumber(npcID)
     WoWPro:dbp("WoWPro:PetOwned() Polling for %d pets.", _G.C_PetJournal.GetNumPets())
     for i = 1, _G.C_PetJournal.GetNumPets() do
-        local _petID, speciesID, _owned, _customName, _level, _favorite, _isRevoked, speciesName, _icon, _petType, companionID, _tooltip, _description, _isWild, _canBattle, _isTradeable, _isUnique, _obtainable = _G.C_PetJournal.GetPetInfoByIndex(i);
+        local _petID, speciesID, isOwned, _customName, _level, _favorite, _isRevoked, speciesName, _icon, _petType, companionID, _tooltip, _description, _isWild, _canBattle, _isTradeable, isUnique, _obtainable = _G.C_PetJournal.GetPetInfoByIndex(i);
         -- WoWPro:dbp("%s: %d¦%d@%d",speciesName,speciesID,companionID,i)
-        WoWPro.PetsOwned[companionID] = (WoWPro.PetsOwned[companionID] or 0) + 1
-        WoWPro.PetsOwned[speciesID] = (WoWPro.PetsOwned[speciesID] or 0) + 1
-        WoWPro.PetsOwned[speciesName] = {speciesID=speciesID, companionID=companionID}
+        if isOwned then
+            WoWPro.PetsOwned[companionID] = (WoWPro.PetsOwned[companionID] or 0) + 1
+            WoWPro.PetsOwned[speciesID] = (WoWPro.PetsOwned[speciesID] or 0) + 1
+            WoWPro.PetsOwned[speciesName] = {speciesID=speciesID, companionID=companionID}
+        end
+        if isUnique and (companionID == npcID or speciesID == npcID) then
+            petIsUnique = isUnique
+        end
     end
-    WoWPro:dbp("Testing for pet %s, %s",tostring(npcID),tostring(WoWPro.PetsOwned[tonumber(npcID)]))
-    return WoWPro.PetsOwned[tonumber(npcID)] or 0
+    WoWPro:dbp("Testing for pet %s, %s",tostring(npcID),tostring(WoWPro.PetsOwned[npcID]))
+    return WoWPro.PetsOwned[npcID] or 0, petIsUnique
 end
 
 -- Guide Rank
@@ -2631,8 +2639,19 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                 local petID,petCount,petFlip = (";"):split(WoWPro.pet[guideIndex])
                 petID = tonumber(petID)
                 petFlip = WoWPro.toboolean(petFlip)
-                local found = WoWPro:PetOwned(petID)
                 petCount = tonumber(petCount) or 1
+                local found,isUnique = WoWPro:PetOwned(petID)
+                if petCount > 1 and isUnique then
+                    local warningKey = ("%s:%d:%d:%d"):format(WoWProDB.char.currentguide or "", guideIndex, petID, petCount)
+                    if not petUniqueWarnings[warningKey] then
+                        petUniqueWarnings[warningKey] = true
+                        local message = "Guide %s step %d requests %d pets with ID %d, but that pet is unique."
+                        WoWPro:print(message, WoWProDB.char.currentguide, guideIndex, petCount, petID)
+                        if WoWPro.DebugLevel > 0 then
+                            WoWPro:Print(message, WoWProDB.char.currentguide, guideIndex, petCount, petID)
+                        end
+                    end
+                end
                 local needed = found >= petCount
                 if petFlip then
                     needed = not needed
