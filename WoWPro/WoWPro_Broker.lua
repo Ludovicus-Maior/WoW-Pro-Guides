@@ -2,6 +2,8 @@
 -- luacheck: globals select ipairs pairs next tremove tinsert table
 -- luacheck: globals tostring tonumber type abs max min floor ceil date math
 -- luacheck: globals debugstack strupper strsub strlower string
+local WoWPro = _G.WoWPro
+local LibPetJournal = _G.LibStub("LibPetJournal-2.0")
 
 -----------------------------
 --      WoWPro_Broker      --
@@ -115,25 +117,29 @@ function WoWPro.stack(level)
 end
 
 WoWPro.PetsOwned = nil
+local petUniqueWarnings = {}
 
--- Lazy check for existence of pets
+-- Check for existence of pet
 function WoWPro:PetOwned(npcID)
-    if not WoWPro.PetsOwned then
-        WoWPro.PetsOwned = {}
-        WoWPro:dbp("WoWPro:PetOwned() Polling for %d pets.", _G.C_PetJournal.GetNumPets())
-        for i = 1, _G.C_PetJournal.GetNumPets() do
-            local _, _, _, _, _, _, _, _name, _, _, creatureID = _G.C_PetJournal.GetPetInfoByIndex(i);
-
-            -- WoWPro:dbp("%s: %d@%d",_name,creatureID,i)
-            if WoWPro.PetsOwned[creatureID] then
-                WoWPro.PetsOwned[creatureID] = WoWPro.PetsOwned[creatureID] + 1
-            else
-                WoWPro.PetsOwned[creatureID] = 1
-            end
+    LibPetJournal:LoadPets()
+    WoWPro.PetsOwned = {}
+    local petIsUnique
+    npcID = tonumber(npcID)
+    WoWPro:dbp("WoWPro:PetOwned() Polling for %d pets.", _G.C_PetJournal.GetNumPets())
+    for i = 1, _G.C_PetJournal.GetNumPets() do
+        local _petID, speciesID, isOwned, _customName, _level, _favorite, _isRevoked, speciesName, _icon, _petType, companionID, _tooltip, _description, _isWild, _canBattle, _isTradeable, isUnique, _obtainable = _G.C_PetJournal.GetPetInfoByIndex(i);
+        -- WoWPro:dbp("%s: %d¦%d@%d",speciesName,speciesID,companionID,i)
+        if isOwned then
+            WoWPro.PetsOwned[companionID] = (WoWPro.PetsOwned[companionID] or 0) + 1
+            WoWPro.PetsOwned[speciesID] = (WoWPro.PetsOwned[speciesID] or 0) + 1
+            WoWPro.PetsOwned[speciesName] = {speciesID=speciesID, companionID=companionID}
+        end
+        if isUnique and (companionID == npcID or speciesID == npcID) then
+            petIsUnique = isUnique
         end
     end
-    WoWPro:dbp("Testing for pet %s, %s",tostring(npcID),tostring(WoWPro.PetsOwned[tonumber(npcID)]))
-    return WoWPro.PetsOwned[tonumber(npcID)] or 0
+    WoWPro:dbp("Testing for pet %s, %s",tostring(npcID),tostring(WoWPro.PetsOwned[npcID]))
+    return WoWPro.PetsOwned[npcID] or 0, petIsUnique
 end
 
 -- Guide Rank
@@ -2380,20 +2386,37 @@ function WoWPro.NextStep(guideIndex, rowIndex)
                 end
             end
 
-            -- Test for pets
+            -- Test for pets: default petCount of 1 will complete step if any number of this pet is owned
+            -- |PET|5004| will complete if we have the Prairie Chicken in Forever, 5004 being the species ID
             if WoWPro.pet and WoWPro.pet[guideIndex] then
                 local petID,petCount,petFlip = (";"):split(WoWPro.pet[guideIndex])
-                local found = WoWPro:PetOwned(petID)
-                petCount = tonumber(petCount) or 3
-                local want = found < petCount
-                if petFlip then
-                    want = not want
+                petID = tonumber(petID)
+                petFlip = WoWPro.toboolean(petFlip)
+                petCount = tonumber(petCount) or 1
+                local found,isUnique = WoWPro:PetOwned(petID)
+                if petCount > 1 and isUnique then
+                    local warningKey = ("%s:%d:%d:%d"):format(WoWProDB.char.currentguide or "", guideIndex, petID, petCount)
+                    if not petUniqueWarnings[warningKey] then
+                        petUniqueWarnings[warningKey] = true
+                        local message = "Guide %s step %d requests %d pets with ID %d, but that pet is unique."
+                        WoWPro:print(message, WoWProDB.char.currentguide, guideIndex, petCount, petID)
+                        if WoWPro.DebugLevel > 0 then
+                            WoWPro:Print(message, WoWProDB.char.currentguide, guideIndex, petCount, petID)
+                        end
+                    end
                 end
-                if want then
-                    WoWPro.why[guideIndex] = "NextStep(): Pet wanted."
+                local needed = found >= petCount
+                if petFlip then
+                    needed = not needed
+                end
+                if needed then
+                    local why = ("NextStep(): No pet id %d in journal. Lets do it!"):format(petID)
+                    WoWPro.why[guideIndex] = why
                 else
                     skip = true
-                    WoWPro.why[guideIndex] = "NextStep(): Pet NOT wanted."
+                    local why = ("NextStep(): We have %d pets of id %d in journal. Skip."):format(petCount, petID)
+                    WoWPro.why[guideIndex] = why
+                    WoWPro.CompleteStep(guideIndex, why)
                     break
                 end
             end
