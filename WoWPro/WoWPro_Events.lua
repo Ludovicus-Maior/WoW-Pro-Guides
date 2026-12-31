@@ -168,6 +168,12 @@ function WoWPro.EventHandler(_frame, event, ...)
         WoWPro.UNIT_AURA(event, ...)
         return
     end
+    if event == "CHAT_MSG_ADDON" then
+        local prefix = ...
+        if prefix ~= "WoWPro" then
+            return
+        end
+    end
 
     -- Init Lockdown events are processed unconditionally and first.
     if WoWPro.InitLockdownEvents[event] then
