@@ -162,7 +162,7 @@ function WoWPro.EventReplayStart()
 end
 
 function WoWPro.EventHandler(_frame, event, ...)
-    -- Shunt UNIT_AURA events for fast path processing
+    -- Shunt UNIT_AURA and CHAT_MSG_ADDON events for fast path processing
     if event == "UNIT_AURA" then
          -- Process silently!
         WoWPro.UNIT_AURA(event, ...)
