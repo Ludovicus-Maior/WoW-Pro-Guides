@@ -56,7 +56,7 @@ F Ratchet|ACTIVE|865|M|44.44,59.15|Z|1413; The Barrens|N|Fly to Ratchet.|
 T Raptor Horns|QID|865|M|62.37,37.62|Z|1413; The Barrens|N|To Mebox Mizzyrix.|
 A Smart Drinks|QID|1491|PRE|865|M|62.37,37.62|Z|1413; The Barrens|ELITE|N|[color=E6CC80]Dungeon: Wailing Caverns[/color]\nFrom Mebox Mizzyrix.\n[color=FF0000]NOTE: [/color]Skip if you wish.|DUNGEON|
 A Deepmoss Spider Eggs|QID|1069|M|62.37,37.62|Z|1413; The Barrens|N|From Mebox Mizzyrix.|
-A WANTED:Bruuz|QID|92706|M|62.60,37.55|Z|1413; The Barrens|N|From Wanted Poster.|
+A WANTED: Bruuz|QID|92706|M|62.60,37.55|Z|1413; The Barrens|N|From Wanted Poster.|
 A Trouble at the Docks|QID|959|M|63.09,37.60|Z|1413; The Barrens|ELITE|N|[color=E6CC80]Dungeon: Wailing Caverns[/color]\nFrom Crane Operator Bigglefuzz.\n[color=FF0000]NOTE: [/color]Skip if you wish.|DUNGEON|
 A The Guns of Northwatch|QID|891|M|62.29,39.03|Z|1413; The Barrens|N|From Captain Thalo'thas Brightsun.|
 F Crossroads|ACTIVE|880|M|63.09,37.16|Z|1413; The Barrens|TZ|The Crossroads||N|Fly to The Crossroads.|
