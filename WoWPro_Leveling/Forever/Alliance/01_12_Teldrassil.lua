@@ -202,6 +202,13 @@ C Seek Redemption!|QID|489|M|PLAYER|CC|L|3418 3|N|Look for the Fel Cones at the 
 
 = Level 6 Training|ACTIVE|2459|M|PLAYER|CC|N|Do your level 6 training.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|LVL|6|IZ|Dolanaar|
 
+A Elixirs for the Bladeleafs|QID|1581|M|56.0,57.6|Z|1438;Teldrassil|N|{Update coords}From Syral Bladeleaf.|P|Alchemy;171|SPELL|Alchemy; 2259; Flip|
+M [item=2454/Elixir of Minor Strength]|ACTIVE|1581|P|Alchemy;171;0+15;1|ITEM|2329|CRAFT|2329 6|MATS|2449 1;765 1;3371 1|N|Make 6 of them.|
+B [item=2454/Elixir of Minor Strength]|ACTIVE|1581|P|Alchemy;171;0+15|L|2454 6|ITEM|2454|N|6 from the Auction House.|
+M [item=5997/Elixir of Minor Defense]|ACTIVE|1581|P|Alchemy;171;0+55|ITEM|7183|CRAFT|7183 2|MATS|2447 1;765 1;3371 1|N|Make 2 of them.|
+B [item=5997/Elixir of Minor Defense]|ACTIVE|1581|P|Alchemy;171;0+55;1|L|5997 2|ITEM|5997|N|2 from the Auction House.|
+t Elixirs for the Bladeleafs|QID|1581|M|56.0,57.6|Z|1438;Teldrassil|N|{Update coords}To Syral Bladeleaf.|IZ|Dolanaar|
+
 C Gnarlpine Mystics|QID|2459|QO|1|M|68.83,52.93|Z|1438;Teldrassil|N|Kill the Gnarlpine Mystics.\n[color=FF0000]NOTE: [/color]If you cannot find any Mystics in these camps, they share a spawn point with the Warriors and you'll have to kill them to respawn Mystics.|S|
 K Ferocitas the Dream Eater|ACTIVE|2459|QO|2|M|69.38,53.39|Z|1438;Teldrassil|L|8049|ITEM|8049|N|Ferocitas the Dream Eater in Starbreeze Village.|T|Ferocitas the Dream Eater|
 C Tallonkai's Jewel|QID|2459|M|PLAYER|CC|L|8050|N|Use the Gnarlpine Necklace to reveal Tallonkai's Jewel|U|8049|NC|
