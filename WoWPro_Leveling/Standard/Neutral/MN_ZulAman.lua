@@ -86,7 +86,7 @@ T The Final Exam|QID|93051|M|43.87,64.78|Z|2437; Zul'Aman|N|To Ri'kari.|
 A Lost in Atal'Abasi|QID|94867|PRE|86652|M|45.04,68.33|Z|2437; Zul'Aman|N|From Vakala.|RANK|2|
 A Butchery Basics|QID|93047|PRE|86652|M|45.53,69.38|Z|2437; Zul'Aman|N|From Gijaniji.|RANK|2|
 A The Path of Mourning|QID|89565|PRE|86652|M|45.34,69.70|Z|2437; Zul'Aman|N|From Chana.|RANK|2|
-A Growing Up is Hard|QID|92450|PRE|86652|M|45.21,69.73|Z|2437; Zul'Aman|N|From Ani.|RANK|2|
+A Growing Up Is Hard|QID|92450|PRE|86652|M|45.21,69.73|Z|2437; Zul'Aman|N|From Ani.|RANK|2|
 A Got No Rhythm|QID|93048|M|46.79,66.28|Z|2437; Zul'Aman|N|From Iklani.|RANK|2|
 C Got No Rhythm|QID|93048|M|46.89,66.79|Z|2437; Zul'Aman|QO|1|NC|N|Demonstrate how to /dance for Kovu.|T|Kovu,dance|
 C Got No Rhythm|QID|93048|M|46.89,66.79|Z|2437; Zul'Aman|QO|2|CHAT|N|Talk to Kovu.|
@@ -136,8 +136,8 @@ f Torntusk Overlook|ACTIVE|93261|M|33.88,78.34|Z|2437; Zul'Aman|N|At Eagletender
 T A Crab of Unusual Size|QID|93261|M|33.14,78.98|Z|2437; Zul'Aman|N|To Kahanea.|
 C Butchery Basics|QID|93047|QO|2|M|45.52,69.48|Z|2437; Zul'Aman|N|Boar carcass placed.|H|
 T Butchery Basics|QID|93047|M|45.53,69.38|Z|2437; Zul'Aman|N|To Gijaniji.|
-C Growing Up is Hard|QID|92450|M|48.07,67.64|Z|2437; Zul'Aman|QO|1|CHAT|N|Speak to Ani at the waterfall.|
-T Growing Up is Hard|QID|92450|M|48.08,67.63|Z|2437; Zul'Aman|N|To Ani.|
+C Growing Up Is Hard|QID|92450|M|48.07,67.64|Z|2437; Zul'Aman|QO|1|CHAT|N|Speak to Ani at the waterfall.|
+T Growing Up Is Hard|QID|92450|M|48.08,67.63|Z|2437; Zul'Aman|N|To Ani.|
 A I Think I Can|QID|92451|PRE|92450|M|48.08,67.63|Z|2437; Zul'Aman|N|From Ani.|RANK|2|
 C I Think I Can|QID|92451|M|48.14,67.57|Z|2437; Zul'Aman|QO|1|EAB|N|Ani cheered on.|
 C I Think I Can|QID|92451|M|48.14,67.57|Z|2437; Zul'Aman|QO|2|EAB|N|Ani cheered on... again.|

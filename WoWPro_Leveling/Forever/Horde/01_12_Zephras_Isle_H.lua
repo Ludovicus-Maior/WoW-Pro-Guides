@@ -162,7 +162,7 @@ T Welcome to Shen'dar Village|ACTIVE|92514|M|45.66,45.46|Z|2521|N|To Constable A
 A The Criminal Element|QID|92517|PRE|92514|M|45.66,45.46|Z|2521|N|From Constable Aonda.|
 
 A Pilfered Windstones|QID|93319|PRE|92514|M|44.42,44.93|Z|2521|N|From Teeri Wellwind.|
-A Hippogryph Harrassment|QID|92516|PRE|92514|M|44.42,44.93|Z|2521|N|From Teeri Wellwind.|
+A Hippogryph Harassment|QID|92516|PRE|92514|M|44.42,44.93|Z|2521|N|From Teeri Wellwind.|
 A The Problem With Prideclaws|QID|92515|PRE|92514|M|44.67,44.52|Z|2521|N|From Indari Sunseam.|
 A A Little Beauty|QID|93951|PRE|92514|M|44.82,44.23|Z|2521|N|From Taleen Shimmerthread.|
 A Restocking the Larders|QID|92553|PRE|92514|M|43.8,43.8|Z|2521; Zephras Isle|N|From Zerril Softbreeze.|
@@ -172,11 +172,11 @@ C Camping 101: Fishing|QID|97967|M|46.78,48.93|Z|2521; Zephras Isle|NC|N|Raise y
 T Camping 101: Fishing|QID|97967|M|45.03,48.43|Z|2521; Zephras Isle|N|To Fenn Fairweather.|P|Fishing;356;0+20|
 
 C Restocking the Larders|QID|92553|M|37.26,50.97|Z|2521; Zephras Isle|NC|N|Small Eggs & Strider Meat.|S|QO|1;2|
-C Hippogryph Harrassment|QID|92516|M|39.03,54.31|Z|2521; Zephras Isle|N|Hippogryph Protectors & Youth slain.|S|QO|1;2|
+C Hippogryph Harassment|QID|92516|M|39.03,54.31|Z|2521; Zephras Isle|N|Hippogryph Protectors & Youth slain.|S|QO|1;2|
 C A Little Beauty|QID|93951|M|38.74,53.08|Z|2521; Zephras Isle|NC|N|Hippogryph Down.|S|QO|1|
 C The Problem With Prideclaws|QID|92515|M|40.32,50.30|Z|2521; Zephras Isle|NC|N|10/10 Prideclaw Pelt.|S|QO|1|
-C Hippogryph Harrassment|QID|92516|M|35.43,53.67|Z|2521; Zephras Isle|N|Hippogryph Matriarch slain.|QO|3|
-C Hippogryph Harrassment|QID|92516|M|39.03,54.31|Z|2521; Zephras Isle|N|Hippogryph Protectors & Youth slain.|US|QO|1;2|
+C Hippogryph Harassment|QID|92516|M|35.43,53.67|Z|2521; Zephras Isle|N|Hippogryph Matriarch slain.|QO|3|
+C Hippogryph Harassment|QID|92516|M|39.03,54.31|Z|2521; Zephras Isle|N|Hippogryph Protectors & Youth slain.|US|QO|1;2|
 C Restocking the Larders|QID|92553|M|37.26,50.97|Z|2521; Zephras Isle|NC|N|Small Eggs & Strider Meat.|US|QO|1;2|
 C A Little Beauty|QID|93951|M|38.74,53.08|Z|2521; Zephras Isle|NC|N|Hippogryph Down.|US|QO|1|
 C The Problem With Prideclaws|QID|92515|M|40.32,50.30|Z|2521; Zephras Isle|NC|N|10/10 Prideclaw Pelt.|US|QO|1|
@@ -186,7 +186,7 @@ T The Problem With Prideclaws|QID|92515|M|44.67,44.48|Z|2521; Zephras Isle|N|To 
 
 r Repair/Restock|M|44.67,44.51|N|At Indari Sunseam.|
 
-T Hippogryph Harrassment|QID|92516|M|44.42,44.93|Z|2521; Zephras Isle|N|To Teeri Wellwind.|
+T Hippogryph Harassment|QID|92516|M|44.42,44.93|Z|2521; Zephras Isle|N|To Teeri Wellwind.|
 
 C Meddlesome Mages|ACTIVE|94411|M|47.42,38.69|Z|2521; Zephras Isle|NC|N|High Order Apprentice defeated.|QO|1|
 C The Criminal Element|QID|92517|M|49.94,35.08|Z|2521; Zephras Isle|N|10/10 Highlands Bandit slain.|QO|1|
