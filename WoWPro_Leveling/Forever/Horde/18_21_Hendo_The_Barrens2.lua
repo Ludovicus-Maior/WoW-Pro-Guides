@@ -56,12 +56,12 @@ F Ratchet|ACTIVE|865|M|44.44,59.15|Z|1413; The Barrens|N|Fly to Ratchet.|
 T Raptor Horns|QID|865|M|62.37,37.62|Z|1413; The Barrens|N|To Mebox Mizzyrix.|
 A Smart Drinks|QID|1491|PRE|865|M|62.37,37.62|Z|1413; The Barrens|ELITE|N|[color=E6CC80]Dungeon: Wailing Caverns[/color]\nFrom Mebox Mizzyrix.\n[color=FF0000]NOTE: [/color]Skip if you wish.|DUNGEON|
 A Deepmoss Spider Eggs|QID|1069|M|62.37,37.62|Z|1413; The Barrens|N|From Mebox Mizzyrix.|
-A WANTED:Bruuz|QID|92706|M|62.60,37.55|Z|1413; The Barrens|N|From Wanted Poster.|
+A WANTED: Bruuz|QID|92706|M|62.60,37.55|Z|1413; The Barrens|N|From Wanted Poster.|
 A Trouble at the Docks|QID|959|M|63.09,37.60|Z|1413; The Barrens|ELITE|N|[color=E6CC80]Dungeon: Wailing Caverns[/color]\nFrom Crane Operator Bigglefuzz.\n[color=FF0000]NOTE: [/color]Skip if you wish.|DUNGEON|
 A The Guns of Northwatch|QID|891|M|62.29,39.03|Z|1413; The Barrens|N|From Captain Thalo'thas Brightsun.|
 F Crossroads|ACTIVE|880|M|63.09,37.16|Z|1413; The Barrens|TZ|The Crossroads||N|Fly to The Crossroads.|
 T Lost in Battle|QID|4921|M|51.97,31.59|Z|1413; The Barrens|N|To Mankrik.|
-A Her Name is Olgra|QID|95774|M|51.97,31.59|Z|1413; The Barrens|N|From Mankrik.|
+A Her Name Is Olgra|QID|95774|M|51.97,31.59|Z|1413; The Barrens|N|From Mankrik.|
 T Altered Beings|QID|880|M|52.26,31.93|Z|1413; The Barrens|N|To Tonga Runetotem.|
 ; lv 19
 A Hamuul Runetotem|QID|1489|PRE|880|M|52.26,31.93|Z|1413; The Barrens|ELITE|N|[color=E6CC80]Dungeon: Wailing Caverns[/color]\nFrom Tonga Runetotem.\n[color=FF0000]NOTE: [/color]This is a simple, 'go-talk' dungeon prequel quest. Take the quest even if you have no plans to run WC.|
@@ -327,7 +327,7 @@ C Tribes at War|QID|878|QO|2|M|43.86,52.61|Z|1413; The Barrens|N|Kill the Thornw
 R 3rd Camp/Group|ACTIVE|878|QO|3|M|43.21,49.33|CC|Z|1413; The Barrens|N|Continue north to the next camp.|
 C Tribes at War|QID|878|QO|3|M|42.68,47.67|Z|1413; The Barrens|N|Kill the Geomancers.\n[color=FF0000]NOTE: [/color]If need be, there is another camp with Geomancers, a little further north.|T|Bristleback Geomancer|
 C Consumed by Hatred|QID|899|M|43.23,55.90|Z|1413; The Barrens|L|5085 60|ITEM|5085|N|Bristlebacks.|US|
-C Her Name is Olgra|QID|95774|M|47.89,49.27|Z|1413; The Barrens|N|Kill Razormane Raiders and loot Olgra's Adornments. They seem to hang out near trees / structures.|
+C Her Name Is Olgra|QID|95774|M|47.89,49.27|Z|1413; The Barrens|N|Kill Razormane Raiders and loot Olgra's Adornments. They seem to hang out near trees / structures.|
 l Blood Shards|AVAILABLE|5052|M|43.23,55.90|Z|1413; The Barrens|L|5075 11|ITEM|5075|N|Bristlebacks for an upcoming quest.|US|
 T Tribes at War|QID|878|M|44.55,59.26|Z|1413; The Barrens|N|To Mangletooth, back at Camp Taurajo.|
 A Blood Shards of Agamaggan|QID|5052|PRE|878|M|44.55,59.26|Z|1413; The Barrens|N|From Mangletooth.|
@@ -370,7 +370,7 @@ U Fresh Zhevra Carcass|ACTIVE|882|M|60.01,30.36|Z|1413; The Barrens|N|Use the ca
 C Ishamuhale|ACTIVE|882|M|59.98,30.35|Z|1413; The Barrens|L|5101|ITEM|5101|N|Ishamuhale.|
 R The Crossroads|ACTIVE|899|M|52.63,30.98|Z|1413; The Barrens|N|Run back to the Crossroads.\n[color=FF0000]NOTE: [/color]If you maneuver well enough, you can just go over the mountain instead of around it.|
 T Consumed by Hatred|QID|899|M|51.96,31.57|Z|1413; The Barrens|N|To Mankrik.|
-T Her Name is Olgra|QID|95774|M|51.96,31.57|Z|1413; The Barrens|N|To Mankrik.|
+T Her Name Is Olgra|QID|95774|M|51.96,31.57|Z|1413; The Barrens|N|To Mankrik.|
 * Bristleback Quilboar Tusk|PRE|899|N|You can safely delete any leftovers.|U|5085|
 
 ; lv 22
